@@ -1,0 +1,13 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Sandro Francisco de Brito, Pedro H. F. Matias, Mateus Rodrigues Barbosa,
+Heibbe Cristhian B. de Oliveira, and Daniel Francisco Scalabrini-Machado
+
+The data files of this repository (the curated interaction-energy curves, the results in JSON and CSV,
+the supplementary tables, the logs, and the figures) are licensed under CC BY 4.0. You may share and
+adapt them for any purpose, provided that you give appropriate credit (cite the article and this
+repository), provide a link to the license, and indicate if changes were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The scripts and the Maple worksheets are licensed under the MIT License (file LICENSE).

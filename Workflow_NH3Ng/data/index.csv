@@ -1,0 +1,709 @@
+gas,method,basis,site,npts,Rmin,Rmax,nversions,conflict_meV,source
+Ar,ccsd,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvdz\ccsd_s1_aug-cc-pvdz.dat
+Ar,ccsd,aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvdz\ccsd_s2_aug-cc-pvdz.dat
+Ar,ccsd,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvdz\ccsd_s3_aug-cc-pvdz.dat
+Ar,ccsd,aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvtz\ccsd_s1_aug-cc-pvtz.dat
+Ar,ccsd,aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvtz\ccsd_s2_aug-cc-pvtz.dat
+Ar,ccsd,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_aug-cc-pvtz\ccsd_s3_aug-cc-pvtz.dat
+Ar,ccsd,jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvdz\ccsd_s1_jun-cc-pvdz.dat
+Ar,ccsd,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvdz\ccsd_s2_jun-cc-pvdz.dat
+Ar,ccsd,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvdz\ccsd_s3_jun-cc-pvdz.dat
+Ar,ccsd,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvtz\ccsd_s1_jun-cc-pvtz.dat
+Ar,ccsd,jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvtz\ccsd_s2_jun-cc-pvtz.dat
+Ar,ccsd,jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd_jun-cc-pvtz\ccsd_s3_jun-cc-pvtz.dat
+Ar,ccsd(t),aug-cc-pvdz,s1,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvdz\ccsd(t)_s1_aug-cc-pvdz.dat
+Ar,ccsd(t),aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvdz\ccsd(t)_s2_aug-cc-pvdz.dat
+Ar,ccsd(t),aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvdz\ccsd(t)_s3_aug-cc-pvdz.dat
+Ar,ccsd(t),aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvtz\ccsd(t)_s1_aug-cc-pvtz.dat
+Ar,ccsd(t),aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvtz\ccsd(t)_s2_aug-cc-pvtz.dat
+Ar,ccsd(t),aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_aug-cc-pvtz\ccsd(t)_s3_aug-cc-pvtz.dat
+Ar,ccsd(t),jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvdz\ccsd(t)_s1_jun-cc-pvdz.dat
+Ar,ccsd(t),jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvdz\ccsd(t)_s2_jun-cc-pvdz.dat
+Ar,ccsd(t),jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvdz\ccsd(t)_s3_jun-cc-pvdz.dat
+Ar,ccsd(t),jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvtz\ccsd(t)_s1_jun-cc-pvtz.dat
+Ar,ccsd(t),jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvtz\ccsd(t)_s2_jun-cc-pvtz.dat
+Ar,ccsd(t),jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_ccsd(t)_jun-cc-pvtz\ccsd(t)_s3_jun-cc-pvtz.dat
+Ar,mp2,aug-cc-pvdz,s1,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvdz\mp2_s1_aug-cc-pvdz.dat
+Ar,mp2,aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvdz\mp2_s2_aug-cc-pvdz.dat
+Ar,mp2,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvdz\mp2_s3_aug-cc-pvdz.dat
+Ar,mp2,aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvtz\mp2_s1_aug-cc-pvtz.dat
+Ar,mp2,aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvtz\mp2_s2_aug-cc-pvtz.dat
+Ar,mp2,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_aug-cc-pvtz\mp2_s3_aug-cc-pvtz.dat
+Ar,mp2,jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvdz\mp2_s1_jun-cc-pvdz.dat
+Ar,mp2,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvdz\mp2_s2_jun-cc-pvdz.dat
+Ar,mp2,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvdz\mp2_s3_jun-cc-pvdz.dat
+Ar,mp2,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvtz\mp2_s1_jun-cc-pvtz.dat
+Ar,mp2,jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvtz\mp2_s2_jun-cc-pvtz.dat
+Ar,mp2,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp2_jun-cc-pvtz\mp2_s3_jun-cc-pvtz.dat
+Ar,mp4,aug-cc-pvdz,s1,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvdz\mp4_s1_aug-cc-pvdz.dat
+Ar,mp4,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvdz\mp4_s2_aug-cc-pvdz.dat
+Ar,mp4,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvdz\mp4_s3_aug-cc-pvdz.dat
+Ar,mp4,aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvtz\mp4_s1_aug-cc-pvtz.dat
+Ar,mp4,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvtz\mp4_s2_aug-cc-pvtz.dat
+Ar,mp4,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_aug-cc-pvtz\mp4_s3_aug-cc-pvtz.dat
+Ar,mp4,jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvdz\mp4_s1_jun-cc-pvdz.dat
+Ar,mp4,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvdz\mp4_s2_jun-cc-pvdz.dat
+Ar,mp4,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvdz\mp4_s3_jun-cc-pvdz.dat
+Ar,mp4,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvtz\mp4_s1_jun-cc-pvtz.dat
+Ar,mp4,jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvtz\mp4_s2_jun-cc-pvtz.dat
+Ar,mp4,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ar\Ar_mp4_jun-cc-pvtz\mp4_s3_jun-cc-pvtz.dat
+Ar,sapt0,aug-cc-pvdz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvdz\sapt0_s1_aug-cc-pvdz.dat
+Ar,sapt0,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvdz\sapt0_s2_aug-cc-pvdz.dat
+Ar,sapt0,aug-cc-pvdz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvdz\sapt0_s3_aug-cc-pvdz.dat
+Ar,sapt0,aug-cc-pvqz,s1,40,3.20,9.20,3,0,CEPs\sapt0_s1_aug-cc-pvqz_Ar.dat
+Ar,sapt0,aug-cc-pvqz,s2,34,3.20,9.10,3,0,CEPs\sapt0_s2_aug-cc-pvqz_Ar.dat
+Ar,sapt0,aug-cc-pvqz,s3,34,3.20,9.10,2,0,CEPs\sapt0_s3_aug-cc-pvqz_Ar.dat
+Ar,sapt0,aug-cc-pvtz,s1,38,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvtz\sapt0_s1_aug-cc-pvtz.dat
+Ar,sapt0,aug-cc-pvtz,s2,39,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvtz\sapt0_s2_aug-cc-pvtz.dat
+Ar,sapt0,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_aug-cc-pvtz\sapt0_s3_aug-cc-pvtz.dat
+Ar,sapt0,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvdz\sapt0_s1_jun-cc-pvdz.dat
+Ar,sapt0,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvdz\sapt0_s2_jun-cc-pvdz.dat
+Ar,sapt0,jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvdz\sapt0_s3_jun-cc-pvdz.dat
+Ar,sapt0,jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvtz\sapt0_s1_jun-cc-pvtz.dat
+Ar,sapt0,jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvtz\sapt0_s2_jun-cc-pvtz.dat
+Ar,sapt0,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt0_jun-cc-pvtz\sapt0_s3_jun-cc-pvtz.dat
+Ar,sapt2,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvdz\sapt2_s1_aug-cc-pvdz.dat
+Ar,sapt2,aug-cc-pvdz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvdz\sapt2_s2_aug-cc-pvdz.dat
+Ar,sapt2,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvdz\sapt2_s3_aug-cc-pvdz.dat
+Ar,sapt2,aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvqz\sapt2_s1_aug-cc-pvqz.dat
+Ar,sapt2,aug-cc-pvqz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvqz\sapt2_s2_aug-cc-pvqz.dat
+Ar,sapt2,aug-cc-pvqz,s3,34,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvqz\sapt2_s3_aug-cc-pvqz.dat
+Ar,sapt2,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvtz\sapt2_s1_aug-cc-pvtz.dat
+Ar,sapt2,aug-cc-pvtz,s2,39,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvtz\sapt2_s2_aug-cc-pvtz.dat
+Ar,sapt2,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_aug-cc-pvtz\sapt2_s3_aug-cc-pvtz.dat
+Ar,sapt2,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvdz\sapt2_s1_jun-cc-pvdz.dat
+Ar,sapt2,jun-cc-pvdz,s2,43,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvdz\sapt2_s2_jun-cc-pvdz.dat
+Ar,sapt2,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvdz\sapt2_s3_jun-cc-pvdz.dat
+Ar,sapt2,jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvtz\sapt2_s1_jun-cc-pvtz.dat
+Ar,sapt2,jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvtz\sapt2_s2_jun-cc-pvtz.dat
+Ar,sapt2,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2_jun-cc-pvtz\sapt2_s3_jun-cc-pvtz.dat
+Ar,sapt2+,aug-cc-pvdz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvdz\sapt2+_s1_aug-cc-pvdz.dat
+Ar,sapt2+,aug-cc-pvdz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvdz\sapt2+_s2_aug-cc-pvdz.dat
+Ar,sapt2+,aug-cc-pvdz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvdz\sapt2+_s3_aug-cc-pvdz.dat
+Ar,sapt2+,aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvqz\sapt2+_s1_aug-cc-pvqz.dat
+Ar,sapt2+,aug-cc-pvqz,s2,33,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvqz\sapt2+_s2_aug-cc-pvqz.dat
+Ar,sapt2+,aug-cc-pvqz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_aug-cc-pvqz\sapt2+_s3_aug-cc-pvqz.dat
+Ar,sapt2+,aug-cc-pvtz,s1,39,3.00,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ar_sapt2+_aug-cc-pvtz\sapt2+_s1_aug-cc-pvtz.dat
+Ar,sapt2+,aug-cc-pvtz,s2,39,3.00,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ar_sapt2+_aug-cc-pvtz\sapt2+_s2_aug-cc-pvtz.dat
+Ar,sapt2+,aug-cc-pvtz,s3,65,3.00,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ar_sapt2+_aug-cc-pvtz\sapt2+_s3_aug-cc-pvtz.dat
+Ar,sapt2+,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvdz\sapt2+_s1_jun-cc-pvdz.dat
+Ar,sapt2+,jun-cc-pvdz,s2,43,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvdz\sapt2+_s2_jun-cc-pvdz.dat
+Ar,sapt2+,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvdz\sapt2+_s3_jun-cc-pvdz.dat
+Ar,sapt2+,jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvtz\sapt2+_s1_jun-cc-pvtz.dat
+Ar,sapt2+,jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvtz\sapt2+_s2_jun-cc-pvtz.dat
+Ar,sapt2+,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+_jun-cc-pvtz\sapt2+_s3_jun-cc-pvtz.dat
+Ar,sapt2+(3),aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s1_aug-cc-pvdz.dat
+Ar,sapt2+(3),aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s2_aug-cc-pvdz.dat
+Ar,sapt2+(3),aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s3_aug-cc-pvdz.dat
+Ar,sapt2+(3),aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s1_aug-cc-pvqz.dat
+Ar,sapt2+(3),aug-cc-pvqz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s2_aug-cc-pvqz.dat
+Ar,sapt2+(3),aug-cc-pvqz,s3,34,3.20,9.10,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s3_aug-cc-pvqz.dat
+Ar,sapt2+(3),aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s1_aug-cc-pvtz.dat
+Ar,sapt2+(3),aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s2_aug-cc-pvtz.dat
+Ar,sapt2+(3),aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s3_aug-cc-pvtz.dat
+Ar,sapt2+(3),jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s1_jun-cc-pvdz.dat
+Ar,sapt2+(3),jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s2_jun-cc-pvdz.dat
+Ar,sapt2+(3),jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s3_jun-cc-pvdz.dat
+Ar,sapt2+(3),jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s1_jun-cc-pvtz.dat
+Ar,sapt2+(3),jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s2_jun-cc-pvtz.dat
+Ar,sapt2+(3),jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s3_jun-cc-pvtz.dat
+Ar,sapt2+3,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvdz\sapt2+3_s1_aug-cc-pvdz.dat
+Ar,sapt2+3,aug-cc-pvdz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvdz\sapt2+3_s2_aug-cc-pvdz.dat
+Ar,sapt2+3,aug-cc-pvdz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvdz\sapt2+3_s3_aug-cc-pvdz.dat
+Ar,sapt2+3,aug-cc-pvqz,s1,33,3.20,9.20,1,0,ajustes-aug-cc-pvqz\Ar_sapt2+3_aug-cc-pvqz\sapt2+3_s1_aug-cc-pvqz.dat
+Ar,sapt2+3,aug-cc-pvqz,s2,34,3.20,9.20,2,0,ajustes-aug-cc-pvqz\Ar_sapt2+3_aug-cc-pvqz\sapt2+3_s2_aug-cc-pvqz.dat
+Ar,sapt2+3,aug-cc-pvqz,s3,34,3.20,9.10,2,0,ajustes-aug-cc-pvqz\Ar_sapt2+3_aug-cc-pvqz\sapt2+3_s3_aug-cc-pvqz.dat
+Ar,sapt2+3,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvtz\sapt2+3_s1_aug-cc-pvtz.dat
+Ar,sapt2+3,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvtz\sapt2+3_s2_aug-cc-pvtz.dat
+Ar,sapt2+3,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_aug-cc-pvtz\sapt2+3_s3_aug-cc-pvtz.dat
+Ar,sapt2+3,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvdz\sapt2+3_s1_jun-cc-pvdz.dat
+Ar,sapt2+3,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvdz\sapt2+3_s2_jun-cc-pvdz.dat
+Ar,sapt2+3,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvdz\sapt2+3_s3_jun-cc-pvdz.dat
+Ar,sapt2+3,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvtz\sapt2+3_s1_jun-cc-pvtz.dat
+Ar,sapt2+3,jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvtz\sapt2+3_s2_jun-cc-pvtz.dat
+Ar,sapt2+3,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Ar\Ar_sapt2+3_jun-cc-pvtz\sapt2+3_s3_jun-cc-pvtz.dat
+He,ccsd,aug-cc-pvdz,s1,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvdz\ccsd_s1_aug-cc-pvdz.dat
+He,ccsd,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvdz\ccsd_s2_aug-cc-pvdz.dat
+He,ccsd,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvdz\ccsd_s3_aug-cc-pvdz.dat
+He,ccsd,aug-cc-pvqz,s1,37,2.80,10.00,1,0,GN_amonia\calc2\He_\He_ccsd_aug-cc-pvqz\ccsd_s1_aug-cc-pvqz.dat
+He,ccsd,aug-cc-pvqz,s2,37,2.80,10.00,1,0,GN_amonia\calc2\He_\He_ccsd_aug-cc-pvqz\ccsd_s2_aug-cc-pvqz.dat
+He,ccsd,aug-cc-pvqz,s3,37,2.80,10.00,1,0,GN_amonia\calc2\He_\He_ccsd_aug-cc-pvqz\ccsd_s3_aug-cc-pvqz.dat
+He,ccsd,aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvtz\ccsd_s1_aug-cc-pvtz.dat
+He,ccsd,aug-cc-pvtz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvtz\ccsd_s2_aug-cc-pvtz.dat
+He,ccsd,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_aug-cc-pvtz\ccsd_s3_aug-cc-pvtz.dat
+He,ccsd,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvdz\ccsd_s1_jun-cc-pvdz.dat
+He,ccsd,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvdz\ccsd_s2_jun-cc-pvdz.dat
+He,ccsd,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvdz\ccsd_s3_jun-cc-pvdz.dat
+He,ccsd,jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvtz\ccsd_s1_jun-cc-pvtz.dat
+He,ccsd,jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvtz\ccsd_s2_jun-cc-pvtz.dat
+He,ccsd,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd_jun-cc-pvtz\ccsd_s3_jun-cc-pvtz.dat
+He,ccsd(t),aug-cc-pvdz,s1,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvdz\ccsd(t)_s1_aug-cc-pvdz.dat
+He,ccsd(t),aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvdz\ccsd(t)_s2_aug-cc-pvdz.dat
+He,ccsd(t),aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvdz\ccsd(t)_s3_aug-cc-pvdz.dat
+He,ccsd(t),aug-cc-pvqz,s1,37,2.80,10.00,1,0,GN_amonia\calc2\He_\He_ccsd(t)_aug-cc-pvqz\ccsd(t)_s1_aug-cc-pvqz.dat
+He,ccsd(t),aug-cc-pvqz,s2,36,3.00,10.00,1,0,GN_amonia\calc2\He_\He_ccsd(t)_aug-cc-pvqz\ccsd(t)_s2_aug-cc-pvqz.dat
+He,ccsd(t),aug-cc-pvqz,s3,36,3.00,10.00,1,0,GN_amonia\calc2\He_\He_ccsd(t)_aug-cc-pvqz\ccsd(t)_s3_aug-cc-pvqz.dat
+He,ccsd(t),aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvtz\ccsd(t)_s1_aug-cc-pvtz.dat
+He,ccsd(t),aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvtz\ccsd(t)_s2_aug-cc-pvtz.dat
+He,ccsd(t),aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_aug-cc-pvtz\ccsd(t)_s3_aug-cc-pvtz.dat
+He,ccsd(t),jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvdz\ccsd(t)_s1_jun-cc-pvdz.dat
+He,ccsd(t),jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvdz\ccsd(t)_s2_jun-cc-pvdz.dat
+He,ccsd(t),jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvdz\ccsd(t)_s3_jun-cc-pvdz.dat
+He,ccsd(t),jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvtz\ccsd(t)_s1_jun-cc-pvtz.dat
+He,ccsd(t),jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvtz\ccsd(t)_s2_jun-cc-pvtz.dat
+He,ccsd(t),jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_ccsd(t)_jun-cc-pvtz\ccsd(t)_s3_jun-cc-pvtz.dat
+He,mp2,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvdz\mp2_s1_aug-cc-pvdz.dat
+He,mp2,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvdz\mp2_s2_aug-cc-pvdz.dat
+He,mp2,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvdz\mp2_s3_aug-cc-pvdz.dat
+He,mp2,aug-cc-pvqz,s1,65,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp2_aug-cc-pvqz\mp2_s1_aug-cc-pvqz.dat
+He,mp2,aug-cc-pvqz,s2,65,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp2_aug-cc-pvqz\mp2_s2_aug-cc-pvqz.dat
+He,mp2,aug-cc-pvqz,s3,39,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp2_aug-cc-pvqz\mp2_s3_aug-cc-pvqz.dat
+He,mp2,aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvtz\mp2_s1_aug-cc-pvtz.dat
+He,mp2,aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvtz\mp2_s2_aug-cc-pvtz.dat
+He,mp2,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_aug-cc-pvtz\mp2_s3_aug-cc-pvtz.dat
+He,mp2,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvdz\mp2_s1_jun-cc-pvdz.dat
+He,mp2,jun-cc-pvdz,s2,48,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvdz\mp2_s2_jun-cc-pvdz.dat
+He,mp2,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvdz\mp2_s3_jun-cc-pvdz.dat
+He,mp2,jun-cc-pvtz,s1,38,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvtz\mp2_s1_jun-cc-pvtz.dat
+He,mp2,jun-cc-pvtz,s2,38,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvtz\mp2_s2_jun-cc-pvtz.dat
+He,mp2,jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_He\He_mp2_jun-cc-pvtz\mp2_s3_jun-cc-pvtz.dat
+He,mp4,aug-cc-pvdz,s1,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvdz\mp4_s1_aug-cc-pvdz.dat
+He,mp4,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvdz\mp4_s2_aug-cc-pvdz.dat
+He,mp4,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvdz\mp4_s3_aug-cc-pvdz.dat
+He,mp4,aug-cc-pvqz,s1,65,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp4_aug-cc-pvqz\mp4_s1_aug-cc-pvqz.dat
+He,mp4,aug-cc-pvqz,s2,65,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp4_aug-cc-pvqz\mp4_s2_aug-cc-pvqz.dat
+He,mp4,aug-cc-pvqz,s3,65,3.00,10.00,2,0,GN_amonia\calc4\no_sapt_He\He_mp4_aug-cc-pvqz\mp4_s3_aug-cc-pvqz.dat
+He,mp4,aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvtz\mp4_s1_aug-cc-pvtz.dat
+He,mp4,aug-cc-pvtz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvtz\mp4_s2_aug-cc-pvtz.dat
+He,mp4,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_aug-cc-pvtz\mp4_s3_aug-cc-pvtz.dat
+He,mp4,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvdz\mp4_s1_jun-cc-pvdz.dat
+He,mp4,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvdz\mp4_s2_jun-cc-pvdz.dat
+He,mp4,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvdz\mp4_s3_jun-cc-pvdz.dat
+He,mp4,jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvtz\mp4_s1_jun-cc-pvtz.dat
+He,mp4,jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvtz\mp4_s2_jun-cc-pvtz.dat
+He,mp4,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_He\He_mp4_jun-cc-pvtz\mp4_s3_jun-cc-pvtz.dat
+He,sapt0,aug-cc-pv5z,s1,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pv5z\sapt0_s1_aug-cc-pv5z.dat
+He,sapt0,aug-cc-pv5z,s2,34,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pv5z\sapt0_s2_aug-cc-pv5z.dat
+He,sapt0,aug-cc-pv5z,s3,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pv5z\sapt0_s3_aug-cc-pv5z.dat
+He,sapt0,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvdz\sapt0_s1_aug-cc-pvdz.dat
+He,sapt0,aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvdz\sapt0_s2_aug-cc-pvdz.dat
+He,sapt0,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvdz\sapt0_s3_aug-cc-pvdz.dat
+He,sapt0,aug-cc-pvqz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvqz\sapt0_s1_aug-cc-pvqz.dat
+He,sapt0,aug-cc-pvqz,s2,39,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvqz\sapt0_s2_aug-cc-pvqz.dat
+He,sapt0,aug-cc-pvqz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvqz\sapt0_s3_aug-cc-pvqz.dat
+He,sapt0,aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvtz\sapt0_s1_aug-cc-pvtz.dat
+He,sapt0,aug-cc-pvtz,s2,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvtz\sapt0_s2_aug-cc-pvtz.dat
+He,sapt0,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_aug-cc-pvtz\sapt0_s3_aug-cc-pvtz.dat
+He,sapt0,jun-cc-pvdz,s1,48,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvdz\sapt0_s1_jun-cc-pvdz.dat
+He,sapt0,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvdz\sapt0_s2_jun-cc-pvdz.dat
+He,sapt0,jun-cc-pvdz,s3,42,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvdz\sapt0_s3_jun-cc-pvdz.dat
+He,sapt0,jun-cc-pvtz,s1,36,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvtz\sapt0_s1_jun-cc-pvtz.dat
+He,sapt0,jun-cc-pvtz,s2,36,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvtz\sapt0_s2_jun-cc-pvtz.dat
+He,sapt0,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt0_jun-cc-pvtz\sapt0_s3_jun-cc-pvtz.dat
+He,sapt2,aug-cc-pv5z,s1,34,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pv5z\sapt2_s1_aug-cc-pv5z.dat
+He,sapt2,aug-cc-pv5z,s2,34,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pv5z\sapt2_s2_aug-cc-pv5z.dat
+He,sapt2,aug-cc-pv5z,s3,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pv5z\sapt2_s3_aug-cc-pv5z.dat
+He,sapt2,aug-cc-pvdz,s1,41,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvdz\sapt2_s1_aug-cc-pvdz.dat
+He,sapt2,aug-cc-pvdz,s2,42,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvdz\sapt2_s2_aug-cc-pvdz.dat
+He,sapt2,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvdz\sapt2_s3_aug-cc-pvdz.dat
+He,sapt2,aug-cc-pvqz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvqz\sapt2_s1_aug-cc-pvqz.dat
+He,sapt2,aug-cc-pvqz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvqz\sapt2_s2_aug-cc-pvqz.dat
+He,sapt2,aug-cc-pvqz,s3,39,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvqz\sapt2_s3_aug-cc-pvqz.dat
+He,sapt2,aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvtz\sapt2_s1_aug-cc-pvtz.dat
+He,sapt2,aug-cc-pvtz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvtz\sapt2_s2_aug-cc-pvtz.dat
+He,sapt2,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_aug-cc-pvtz\sapt2_s3_aug-cc-pvtz.dat
+He,sapt2,jun-cc-pvdz,s1,48,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvdz\sapt2_s1_jun-cc-pvdz.dat
+He,sapt2,jun-cc-pvdz,s2,51,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvdz\sapt2_s2_jun-cc-pvdz.dat
+He,sapt2,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvdz\sapt2_s3_jun-cc-pvdz.dat
+He,sapt2,jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvtz\sapt2_s1_jun-cc-pvtz.dat
+He,sapt2,jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvtz\sapt2_s2_jun-cc-pvtz.dat
+He,sapt2,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2_jun-cc-pvtz\sapt2_s3_jun-cc-pvtz.dat
+He,sapt2+,aug-cc-pv5z,s1,34,3.20,9.20,2,0,CEPs\sapt2+_s1_aug-cc-pv5z.dat
+He,sapt2+,aug-cc-pv5z,s2,34,3.20,9.20,1,0,CEPs\sapt2+_s2_aug-cc-pv5z.dat
+He,sapt2+,aug-cc-pv5z,s3,34,3.20,9.20,2,0,CEPs\sapt2+_s3_aug-cc-pv5z.dat
+He,sapt2+,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_aug-cc-pvdz\sapt2+_s1_aug-cc-pvdz.dat
+He,sapt2+,aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_aug-cc-pvdz\sapt2+_s2_aug-cc-pvdz.dat
+He,sapt2+,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_aug-cc-pvdz\sapt2+_s3_aug-cc-pvdz.dat
+He,sapt2+,aug-cc-pvqz,s1,39,3.00,10.00,3,0,ajustes-aug-cc-pvqz\He_sapt2+_aug-cc-pvqz\sapt2+_s1_aug-cc-pvqz.dat
+He,sapt2+,aug-cc-pvqz,s2,39,3.00,10.00,2,0,ajustes-aug-cc-pvqz\He_sapt2+_aug-cc-pvqz\sapt2+_s2_aug-cc-pvqz.dat
+He,sapt2+,aug-cc-pvqz,s3,39,3.00,10.00,3,0,ajustes-aug-cc-pvqz\He_sapt2+_aug-cc-pvqz\sapt2+_s3_aug-cc-pvqz.dat
+He,sapt2+,aug-cc-pvtz,s1,66,2.80,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\He_sapt2+_aug-cc-pvtz\sapt2+_s1_aug-cc-pvtz.dat
+He,sapt2+,aug-cc-pvtz,s2,40,2.80,10.00,2,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\He_sapt2+_aug-cc-pvtz\sapt2+_s2_aug-cc-pvtz.dat
+He,sapt2+,aug-cc-pvtz,s3,66,2.80,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\He_sapt2+_aug-cc-pvtz\sapt2+_s3_aug-cc-pvtz.dat
+He,sapt2+,jun-cc-pvdz,s1,48,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvdz\sapt2+_s1_jun-cc-pvdz.dat
+He,sapt2+,jun-cc-pvdz,s2,51,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvdz\sapt2+_s2_jun-cc-pvdz.dat
+He,sapt2+,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvdz\sapt2+_s3_jun-cc-pvdz.dat
+He,sapt2+,jun-cc-pvtz,s1,36,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvtz\sapt2+_s1_jun-cc-pvtz.dat
+He,sapt2+,jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvtz\sapt2+_s2_jun-cc-pvtz.dat
+He,sapt2+,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+_jun-cc-pvtz\sapt2+_s3_jun-cc-pvtz.dat
+He,sapt2+(3),aug-cc-pv5z,s1,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pv5z\sapt2+(3)_s1_aug-cc-pv5z.dat
+He,sapt2+(3),aug-cc-pv5z,s2,34,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pv5z\sapt2+(3)_s2_aug-cc-pv5z.dat
+He,sapt2+(3),aug-cc-pv5z,s3,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pv5z\sapt2+(3)_s3_aug-cc-pv5z.dat
+He,sapt2+(3),aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s1_aug-cc-pvdz.dat
+He,sapt2+(3),aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s2_aug-cc-pvdz.dat
+He,sapt2+(3),aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s3_aug-cc-pvdz.dat
+He,sapt2+(3),aug-cc-pvqz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s1_aug-cc-pvqz.dat
+He,sapt2+(3),aug-cc-pvqz,s2,39,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s2_aug-cc-pvqz.dat
+He,sapt2+(3),aug-cc-pvqz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s3_aug-cc-pvqz.dat
+He,sapt2+(3),aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s1_aug-cc-pvtz.dat
+He,sapt2+(3),aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s2_aug-cc-pvtz.dat
+He,sapt2+(3),aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s3_aug-cc-pvtz.dat
+He,sapt2+(3),jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s1_jun-cc-pvdz.dat
+He,sapt2+(3),jun-cc-pvdz,s2,47,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s2_jun-cc-pvdz.dat
+He,sapt2+(3),jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s3_jun-cc-pvdz.dat
+He,sapt2+(3),jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s1_jun-cc-pvtz.dat
+He,sapt2+(3),jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s2_jun-cc-pvtz.dat
+He,sapt2+(3),jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s3_jun-cc-pvtz.dat
+He,sapt2+3,aug-cc-pv5z,s1,33,3.20,9.10,1,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pv5z\sapt2+3_s1_aug-cc-pv5z.dat
+He,sapt2+3,aug-cc-pv5z,s2,34,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pv5z\sapt2+3_s2_aug-cc-pv5z.dat
+He,sapt2+3,aug-cc-pv5z,s3,33,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pv5z\sapt2+3_s3_aug-cc-pv5z.dat
+He,sapt2+3,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvdz\sapt2+3_s1_aug-cc-pvdz.dat
+He,sapt2+3,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvdz\sapt2+3_s2_aug-cc-pvdz.dat
+He,sapt2+3,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvdz\sapt2+3_s3_aug-cc-pvdz.dat
+He,sapt2+3,aug-cc-pvqz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvqz\sapt2+3_s1_aug-cc-pvqz.dat
+He,sapt2+3,aug-cc-pvqz,s2,39,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvqz\sapt2+3_s2_aug-cc-pvqz.dat
+He,sapt2+3,aug-cc-pvqz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvqz\sapt2+3_s3_aug-cc-pvqz.dat
+He,sapt2+3,aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvtz\sapt2+3_s1_aug-cc-pvtz.dat
+He,sapt2+3,aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvtz\sapt2+3_s2_aug-cc-pvtz.dat
+He,sapt2+3,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_aug-cc-pvtz\sapt2+3_s3_aug-cc-pvtz.dat
+He,sapt2+3,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvdz\sapt2+3_s1_jun-cc-pvdz.dat
+He,sapt2+3,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvdz\sapt2+3_s2_jun-cc-pvdz.dat
+He,sapt2+3,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvdz\sapt2+3_s3_jun-cc-pvdz.dat
+He,sapt2+3,jun-cc-pvtz,s1,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvtz\sapt2+3_s1_jun-cc-pvtz.dat
+He,sapt2+3,jun-cc-pvtz,s2,37,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvtz\sapt2+3_s2_jun-cc-pvtz.dat
+He,sapt2+3,jun-cc-pvtz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\He\He_sapt2+3_jun-cc-pvtz\sapt2+3_s3_jun-cc-pvtz.dat
+Kr,ccsd,aug-cc-pvdz,s1,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvdz\ccsd_s1_aug-cc-pvdz.dat
+Kr,ccsd,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvdz\ccsd_s2_aug-cc-pvdz.dat
+Kr,ccsd,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvdz\ccsd_s3_aug-cc-pvdz.dat
+Kr,ccsd,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvtz\ccsd_s1_aug-cc-pvtz.dat
+Kr,ccsd,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvtz\ccsd_s2_aug-cc-pvtz.dat
+Kr,ccsd,aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_aug-cc-pvtz\ccsd_s3_aug-cc-pvtz.dat
+Kr,ccsd,jun-cc-pvdz,s1,43,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvdz\ccsd_s1_jun-cc-pvdz.dat
+Kr,ccsd,jun-cc-pvdz,s2,44,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvdz\ccsd_s2_jun-cc-pvdz.dat
+Kr,ccsd,jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvdz\ccsd_s3_jun-cc-pvdz.dat
+Kr,ccsd,jun-cc-pvtz,s1,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvtz\ccsd_s1_jun-cc-pvtz.dat
+Kr,ccsd,jun-cc-pvtz,s2,36,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvtz\ccsd_s2_jun-cc-pvtz.dat
+Kr,ccsd,jun-cc-pvtz,s3,36,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd_jun-cc-pvtz\ccsd_s3_jun-cc-pvtz.dat
+Kr,ccsd(t),aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvdz\ccsd(t)_s1_aug-cc-pvdz.dat
+Kr,ccsd(t),aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvdz\ccsd(t)_s2_aug-cc-pvdz.dat
+Kr,ccsd(t),aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvdz\ccsd(t)_s3_aug-cc-pvdz.dat
+Kr,ccsd(t),aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvtz\ccsd(t)_s1_aug-cc-pvtz.dat
+Kr,ccsd(t),aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvtz\ccsd(t)_s2_aug-cc-pvtz.dat
+Kr,ccsd(t),aug-cc-pvtz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_aug-cc-pvtz\ccsd(t)_s3_aug-cc-pvtz.dat
+Kr,ccsd(t),jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvdz\ccsd(t)_s1_jun-cc-pvdz.dat
+Kr,ccsd(t),jun-cc-pvdz,s2,44,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvdz\ccsd(t)_s2_jun-cc-pvdz.dat
+Kr,ccsd(t),jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvdz\ccsd(t)_s3_jun-cc-pvdz.dat
+Kr,ccsd(t),jun-cc-pvtz,s1,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvtz\ccsd(t)_s1_jun-cc-pvtz.dat
+Kr,ccsd(t),jun-cc-pvtz,s2,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvtz\ccsd(t)_s2_jun-cc-pvtz.dat
+Kr,ccsd(t),jun-cc-pvtz,s3,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_ccsd(t)_jun-cc-pvtz\ccsd(t)_s3_jun-cc-pvtz.dat
+Kr,mp2,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvdz\mp2_s1_aug-cc-pvdz.dat
+Kr,mp2,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvdz\mp2_s2_aug-cc-pvdz.dat
+Kr,mp2,aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvdz\mp2_s3_aug-cc-pvdz.dat
+Kr,mp2,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvtz\mp2_s1_aug-cc-pvtz.dat
+Kr,mp2,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvtz\mp2_s2_aug-cc-pvtz.dat
+Kr,mp2,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_aug-cc-pvtz\mp2_s3_aug-cc-pvtz.dat
+Kr,mp2,jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvdz\mp2_s1_jun-cc-pvdz.dat
+Kr,mp2,jun-cc-pvdz,s2,44,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvdz\mp2_s2_jun-cc-pvdz.dat
+Kr,mp2,jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvdz\mp2_s3_jun-cc-pvdz.dat
+Kr,mp2,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvtz\mp2_s1_jun-cc-pvtz.dat
+Kr,mp2,jun-cc-pvtz,s2,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvtz\mp2_s2_jun-cc-pvtz.dat
+Kr,mp2,jun-cc-pvtz,s3,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp2_jun-cc-pvtz\mp2_s3_jun-cc-pvtz.dat
+Kr,mp4,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvdz\mp4_s1_aug-cc-pvdz.dat
+Kr,mp4,aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvdz\mp4_s2_aug-cc-pvdz.dat
+Kr,mp4,aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvdz\mp4_s3_aug-cc-pvdz.dat
+Kr,mp4,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvtz\mp4_s1_aug-cc-pvtz.dat
+Kr,mp4,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvtz\mp4_s2_aug-cc-pvtz.dat
+Kr,mp4,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_aug-cc-pvtz\mp4_s3_aug-cc-pvtz.dat
+Kr,mp4,jun-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvdz\mp4_s1_jun-cc-pvdz.dat
+Kr,mp4,jun-cc-pvdz,s2,44,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvdz\mp4_s2_jun-cc-pvdz.dat
+Kr,mp4,jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvdz\mp4_s3_jun-cc-pvdz.dat
+Kr,mp4,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvtz\mp4_s1_jun-cc-pvtz.dat
+Kr,mp4,jun-cc-pvtz,s2,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvtz\mp4_s2_jun-cc-pvtz.dat
+Kr,mp4,jun-cc-pvtz,s3,36,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Kr\Kr_mp4_jun-cc-pvtz\mp4_s3_jun-cc-pvtz.dat
+Kr,sapt0,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvdz\sapt0_s1_aug-cc-pvdz.dat
+Kr,sapt0,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvdz\sapt0_s2_aug-cc-pvdz.dat
+Kr,sapt0,aug-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvdz\sapt0_s3_aug-cc-pvdz.dat
+Kr,sapt0,aug-cc-pvqz,s1,34,3.20,9.10,3,0,CEPs\sapt0_s1_aug-cc-pvqz_Kr.dat
+Kr,sapt0,aug-cc-pvqz,s2,34,3.20,9.10,2,0,CEPs\sapt0_s2_aug-cc-pvqz_Kr.dat
+Kr,sapt0,aug-cc-pvqz,s3,43,3.20,9.20,4,0,CEPs\sapt0_s3_aug-cc-pvqz_Kr.dat
+Kr,sapt0,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvtz\sapt0_s1_aug-cc-pvtz.dat
+Kr,sapt0,aug-cc-pvtz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvtz\sapt0_s2_aug-cc-pvtz.dat
+Kr,sapt0,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_aug-cc-pvtz\sapt0_s3_aug-cc-pvtz.dat
+Kr,sapt0,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvdz\sapt0_s1_jun-cc-pvdz.dat
+Kr,sapt0,jun-cc-pvdz,s2,43,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvdz\sapt0_s2_jun-cc-pvdz.dat
+Kr,sapt0,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvdz\sapt0_s3_jun-cc-pvdz.dat
+Kr,sapt0,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvtz\sapt0_s1_jun-cc-pvtz.dat
+Kr,sapt0,jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvtz\sapt0_s2_jun-cc-pvtz.dat
+Kr,sapt0,jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt0_jun-cc-pvtz\sapt0_s3_jun-cc-pvtz.dat
+Kr,sapt2,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvdz\sapt2_s1_aug-cc-pvdz.dat
+Kr,sapt2,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvdz\sapt2_s2_aug-cc-pvdz.dat
+Kr,sapt2,aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvdz\sapt2_s3_aug-cc-pvdz.dat
+Kr,sapt2,aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvqz\sapt2_s1_aug-cc-pvqz.dat
+Kr,sapt2,aug-cc-pvqz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvqz\sapt2_s2_aug-cc-pvqz.dat
+Kr,sapt2,aug-cc-pvqz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvqz\sapt2_s3_aug-cc-pvqz.dat
+Kr,sapt2,aug-cc-pvtz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvtz\sapt2_s1_aug-cc-pvtz.dat
+Kr,sapt2,aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvtz\sapt2_s2_aug-cc-pvtz.dat
+Kr,sapt2,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_aug-cc-pvtz\sapt2_s3_aug-cc-pvtz.dat
+Kr,sapt2,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvdz\sapt2_s1_jun-cc-pvdz.dat
+Kr,sapt2,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvdz\sapt2_s2_jun-cc-pvdz.dat
+Kr,sapt2,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvdz\sapt2_s3_jun-cc-pvdz.dat
+Kr,sapt2,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvtz\sapt2_s1_jun-cc-pvtz.dat
+Kr,sapt2,jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvtz\sapt2_s2_jun-cc-pvtz.dat
+Kr,sapt2,jun-cc-pvtz,s3,36,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2_jun-cc-pvtz\sapt2_s3_jun-cc-pvtz.dat
+Kr,sapt2+,aug-cc-pvdz,s1,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvdz\sapt2+_s1_aug-cc-pvdz.dat
+Kr,sapt2+,aug-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvdz\sapt2+_s2_aug-cc-pvdz.dat
+Kr,sapt2+,aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvdz\sapt2+_s3_aug-cc-pvdz.dat
+Kr,sapt2+,aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvqz\sapt2+_s1_aug-cc-pvqz.dat
+Kr,sapt2+,aug-cc-pvqz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvqz\sapt2+_s2_aug-cc-pvqz.dat
+Kr,sapt2+,aug-cc-pvqz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_aug-cc-pvqz\sapt2+_s3_aug-cc-pvqz.dat
+Kr,sapt2+,aug-cc-pvtz,s1,70,3.00,10.00,4,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Kr_sapt2+_aug-cc-pvtz\Kr_sapt2+_aug-cc-pvtz_new_ponts\sapt2+_s1_aug-cc-pvtz.dat
+Kr,sapt2+,aug-cc-pvtz,s2,69,3.00,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Kr_sapt2+_aug-cc-pvtz\Kr_sapt2+_aug-cc-pvtz_new_ponts\sapt2+_s2_aug-cc-pvtz.dat
+Kr,sapt2+,aug-cc-pvtz,s3,45,3.00,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Kr_sapt2+_aug-cc-pvtz\Kr_sapt2+_aug-cc-pvtz_new_ponts\sapt2+_s3_aug-cc-pvtz.dat
+Kr,sapt2+,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvdz\sapt2+_s1_jun-cc-pvdz.dat
+Kr,sapt2+,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvdz\sapt2+_s2_jun-cc-pvdz.dat
+Kr,sapt2+,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvdz\sapt2+_s3_jun-cc-pvdz.dat
+Kr,sapt2+,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvtz\sapt2+_s1_jun-cc-pvtz.dat
+Kr,sapt2+,jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvtz\sapt2+_s2_jun-cc-pvtz.dat
+Kr,sapt2+,jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+_jun-cc-pvtz\sapt2+_s3_jun-cc-pvtz.dat
+Kr,sapt2+(3),aug-cc-pvdz,s1,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s1_aug-cc-pvdz.dat
+Kr,sapt2+(3),aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s2_aug-cc-pvdz.dat
+Kr,sapt2+(3),aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s3_aug-cc-pvdz.dat
+Kr,sapt2+(3),aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s1_aug-cc-pvqz.dat
+Kr,sapt2+(3),aug-cc-pvqz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s2_aug-cc-pvqz.dat
+Kr,sapt2+(3),aug-cc-pvqz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s3_aug-cc-pvqz.dat
+Kr,sapt2+(3),aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s1_aug-cc-pvtz.dat
+Kr,sapt2+(3),aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s2_aug-cc-pvtz.dat
+Kr,sapt2+(3),aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s3_aug-cc-pvtz.dat
+Kr,sapt2+(3),jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s1_jun-cc-pvdz.dat
+Kr,sapt2+(3),jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s2_jun-cc-pvdz.dat
+Kr,sapt2+(3),jun-cc-pvdz,s3,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s3_jun-cc-pvdz.dat
+Kr,sapt2+(3),jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s1_jun-cc-pvtz.dat
+Kr,sapt2+(3),jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s2_jun-cc-pvtz.dat
+Kr,sapt2+(3),jun-cc-pvtz,s3,36,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s3_jun-cc-pvtz.dat
+Kr,sapt2+3,aug-cc-pvdz,s1,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvdz\sapt2+3_s1_aug-cc-pvdz.dat
+Kr,sapt2+3,aug-cc-pvdz,s2,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvdz\sapt2+3_s2_aug-cc-pvdz.dat
+Kr,sapt2+3,aug-cc-pvdz,s3,41,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvdz\sapt2+3_s3_aug-cc-pvdz.dat
+Kr,sapt2+3,aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvqz\sapt2+3_s1_aug-cc-pvqz.dat
+Kr,sapt2+3,aug-cc-pvqz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvqz\sapt2+3_s2_aug-cc-pvqz.dat
+Kr,sapt2+3,aug-cc-pvqz,s3,35,3.20,9.20,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvqz\sapt2+3_s3_aug-cc-pvqz.dat
+Kr,sapt2+3,aug-cc-pvtz,s1,39,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvtz\sapt2+3_s1_aug-cc-pvtz.dat
+Kr,sapt2+3,aug-cc-pvtz,s2,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvtz\sapt2+3_s2_aug-cc-pvtz.dat
+Kr,sapt2+3,aug-cc-pvtz,s3,40,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_aug-cc-pvtz\sapt2+3_s3_aug-cc-pvtz.dat
+Kr,sapt2+3,jun-cc-pvdz,s1,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvdz\sapt2+3_s1_jun-cc-pvdz.dat
+Kr,sapt2+3,jun-cc-pvdz,s2,65,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvdz\sapt2+3_s2_jun-cc-pvdz.dat
+Kr,sapt2+3,jun-cc-pvdz,s3,42,3.00,10.00,2,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvdz\sapt2+3_s3_jun-cc-pvdz.dat
+Kr,sapt2+3,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvtz\sapt2+3_s1_jun-cc-pvtz.dat
+Kr,sapt2+3,jun-cc-pvtz,s2,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvtz\sapt2+3_s2_jun-cc-pvtz.dat
+Kr,sapt2+3,jun-cc-pvtz,s3,35,3.20,9.10,1,0,GN_amonia\calc5\Kr\Kr_sapt2+3_jun-cc-pvtz\sapt2+3_s3_jun-cc-pvtz.dat
+Ne,ccsd,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvdz\ccsd_s1_aug-cc-pvdz.dat
+Ne,ccsd,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvdz\ccsd_s2_aug-cc-pvdz.dat
+Ne,ccsd,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvdz\ccsd_s3_aug-cc-pvdz.dat
+Ne,ccsd,aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd_aug-cc-pvqz\ccsd_s1_aug-cc-pvqz.dat
+Ne,ccsd,aug-cc-pvqz,s2,34,3.20,9.20,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd_aug-cc-pvqz\ccsd_s2_aug-cc-pvqz.dat
+Ne,ccsd,aug-cc-pvqz,s3,34,3.20,9.20,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd_aug-cc-pvqz\ccsd_s3_aug-cc-pvqz.dat
+Ne,ccsd,aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvtz\ccsd_s1_aug-cc-pvtz.dat
+Ne,ccsd,aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvtz\ccsd_s2_aug-cc-pvtz.dat
+Ne,ccsd,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_aug-cc-pvtz\ccsd_s3_aug-cc-pvtz.dat
+Ne,ccsd,jun-cc-pvdz,s1,43,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvdz\ccsd_s1_jun-cc-pvdz.dat
+Ne,ccsd,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvdz\ccsd_s2_jun-cc-pvdz.dat
+Ne,ccsd,jun-cc-pvdz,s3,43,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvdz\ccsd_s3_jun-cc-pvdz.dat
+Ne,ccsd,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvtz\ccsd_s1_jun-cc-pvtz.dat
+Ne,ccsd,jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvtz\ccsd_s2_jun-cc-pvtz.dat
+Ne,ccsd,jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd_jun-cc-pvtz\ccsd_s3_jun-cc-pvtz.dat
+Ne,ccsd(t),aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvdz\ccsd(t)_s1_aug-cc-pvdz.dat
+Ne,ccsd(t),aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvdz\ccsd(t)_s2_aug-cc-pvdz.dat
+Ne,ccsd(t),aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvdz\ccsd(t)_s3_aug-cc-pvdz.dat
+Ne,ccsd(t),aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvqz\ccsd(t)_s1_aug-cc-pvqz.dat
+Ne,ccsd(t),aug-cc-pvqz,s2,33,3.20,9.10,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvqz\ccsd(t)_s2_aug-cc-pvqz.dat
+Ne,ccsd(t),aug-cc-pvqz,s3,33,3.20,9.10,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvqz\ccsd(t)_s3_aug-cc-pvqz.dat
+Ne,ccsd(t),aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvtz\ccsd(t)_s1_aug-cc-pvtz.dat
+Ne,ccsd(t),aug-cc-pvtz,s2,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvtz\ccsd(t)_s2_aug-cc-pvtz.dat
+Ne,ccsd(t),aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_aug-cc-pvtz\ccsd(t)_s3_aug-cc-pvtz.dat
+Ne,ccsd(t),jun-cc-pvdz,s1,43,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvdz\ccsd(t)_s1_jun-cc-pvdz.dat
+Ne,ccsd(t),jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvdz\ccsd(t)_s2_jun-cc-pvdz.dat
+Ne,ccsd(t),jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvdz\ccsd(t)_s3_jun-cc-pvdz.dat
+Ne,ccsd(t),jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvtz\ccsd(t)_s1_jun-cc-pvtz.dat
+Ne,ccsd(t),jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvtz\ccsd(t)_s2_jun-cc-pvtz.dat
+Ne,ccsd(t),jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_ccsd(t)_jun-cc-pvtz\ccsd(t)_s3_jun-cc-pvtz.dat
+Ne,mp2,aug-cc-pvdz,s1,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvdz\mp2_s1_aug-cc-pvdz.dat
+Ne,mp2,aug-cc-pvdz,s2,42,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvdz\mp2_s2_aug-cc-pvdz.dat
+Ne,mp2,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvdz\mp2_s3_aug-cc-pvdz.dat
+Ne,mp2,aug-cc-pvqz,s1,33,3.20,9.10,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_mp2_aug-cc-pvqz\mp2_s1_aug-cc-pvqz.dat
+Ne,mp2,aug-cc-pvqz,s2,34,3.20,9.10,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_mp2_aug-cc-pvqz\mp2_s2_aug-cc-pvqz.dat
+Ne,mp2,aug-cc-pvqz,s3,34,3.20,9.20,1,0,GN_amonia\calc4\no_sapt_Ne\Ne_mp2_aug-cc-pvqz\mp2_s3_aug-cc-pvqz.dat
+Ne,mp2,aug-cc-pvtz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvtz\mp2_s1_aug-cc-pvtz.dat
+Ne,mp2,aug-cc-pvtz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvtz\mp2_s2_aug-cc-pvtz.dat
+Ne,mp2,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_aug-cc-pvtz\mp2_s3_aug-cc-pvtz.dat
+Ne,mp2,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvdz\mp2_s1_jun-cc-pvdz.dat
+Ne,mp2,jun-cc-pvdz,s2,45,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvdz\mp2_s2_jun-cc-pvdz.dat
+Ne,mp2,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvdz\mp2_s3_jun-cc-pvdz.dat
+Ne,mp2,jun-cc-pvtz,s1,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvtz\mp2_s1_jun-cc-pvtz.dat
+Ne,mp2,jun-cc-pvtz,s2,35,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvtz\mp2_s2_jun-cc-pvtz.dat
+Ne,mp2,jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp2_jun-cc-pvtz\mp2_s3_jun-cc-pvtz.dat
+Ne,mp4,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvdz\mp4_s1_aug-cc-pvdz.dat
+Ne,mp4,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvdz\mp4_s2_aug-cc-pvdz.dat
+Ne,mp4,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvdz\mp4_s3_aug-cc-pvdz.dat
+Ne,mp4,aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvtz\mp4_s1_aug-cc-pvtz.dat
+Ne,mp4,aug-cc-pvtz,s2,40,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvtz\mp4_s2_aug-cc-pvtz.dat
+Ne,mp4,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_aug-cc-pvtz\mp4_s3_aug-cc-pvtz.dat
+Ne,mp4,jun-cc-pvdz,s1,43,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvdz\mp4_s1_jun-cc-pvdz.dat
+Ne,mp4,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvdz\mp4_s2_jun-cc-pvdz.dat
+Ne,mp4,jun-cc-pvdz,s3,43,2.80,10.00,2,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvdz\mp4_s3_jun-cc-pvdz.dat
+Ne,mp4,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvtz\mp4_s1_jun-cc-pvtz.dat
+Ne,mp4,jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvtz\mp4_s2_jun-cc-pvtz.dat
+Ne,mp4,jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\no_sapt_Ne\Ne_mp4_jun-cc-pvtz\mp4_s3_jun-cc-pvtz.dat
+Ne,sapt0,aug-cc-pvdz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvdz\sapt0_s1_aug-cc-pvdz.dat
+Ne,sapt0,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvdz\sapt0_s2_aug-cc-pvdz.dat
+Ne,sapt0,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvdz\sapt0_s3_aug-cc-pvdz.dat
+Ne,sapt0,aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvqz\sapt0_s1_aug-cc-pvqz.dat
+Ne,sapt0,aug-cc-pvqz,s2,33,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvqz\sapt0_s2_aug-cc-pvqz.dat
+Ne,sapt0,aug-cc-pvqz,s3,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvqz\sapt0_s3_aug-cc-pvqz.dat
+Ne,sapt0,aug-cc-pvtz,s1,39,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvtz\sapt0_s1_aug-cc-pvtz.dat
+Ne,sapt0,aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvtz\sapt0_s2_aug-cc-pvtz.dat
+Ne,sapt0,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt0_aug-cc-pvtz\sapt0_s3_aug-cc-pvtz.dat
+Ne,sapt0,jun-cc-pvdz,s1,43,2.80,10.00,3,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvdz\sapt0_s1_jun-cc-pvdz.dat
+Ne,sapt0,jun-cc-pvdz,s2,66,2.80,10.00,3,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvdz\sapt0_s2_jun-cc-pvdz.dat
+Ne,sapt0,jun-cc-pvdz,s3,66,2.80,10.00,3,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvdz\sapt0_s3_jun-cc-pvdz.dat
+Ne,sapt0,jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvtz\sapt0_s1_jun-cc-pvtz.dat
+Ne,sapt0,jun-cc-pvtz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvtz\sapt0_s2_jun-cc-pvtz.dat
+Ne,sapt0,jun-cc-pvtz,s3,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt0_jun-cc-pvtz\sapt0_s3_jun-cc-pvtz.dat
+Ne,sapt2,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvdz\sapt2_s1_aug-cc-pvdz.dat
+Ne,sapt2,aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvdz\sapt2_s2_aug-cc-pvdz.dat
+Ne,sapt2,aug-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvdz\sapt2_s3_aug-cc-pvdz.dat
+Ne,sapt2,aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvqz\sapt2_s1_aug-cc-pvqz.dat
+Ne,sapt2,aug-cc-pvqz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvqz\sapt2_s2_aug-cc-pvqz.dat
+Ne,sapt2,aug-cc-pvqz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvqz\sapt2_s3_aug-cc-pvqz.dat
+Ne,sapt2,aug-cc-pvtz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvtz\sapt2_s1_aug-cc-pvtz.dat
+Ne,sapt2,aug-cc-pvtz,s2,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvtz\sapt2_s2_aug-cc-pvtz.dat
+Ne,sapt2,aug-cc-pvtz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_aug-cc-pvtz\sapt2_s3_aug-cc-pvtz.dat
+Ne,sapt2,jun-cc-pvdz,s1,43,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvdz\sapt2_s1_jun-cc-pvdz.dat
+Ne,sapt2,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvdz\sapt2_s2_jun-cc-pvdz.dat
+Ne,sapt2,jun-cc-pvdz,s3,43,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvdz\sapt2_s3_jun-cc-pvdz.dat
+Ne,sapt2,jun-cc-pvtz,s1,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvtz\sapt2_s1_jun-cc-pvtz.dat
+Ne,sapt2,jun-cc-pvtz,s2,34,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvtz\sapt2_s2_jun-cc-pvtz.dat
+Ne,sapt2,jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2_jun-cc-pvtz\sapt2_s3_jun-cc-pvtz.dat
+Ne,sapt2+,aug-cc-pv5z,s1,37,3.20,9.20,1,0,CEPs\sapt2+_s1_aug-cc-pv5z_Ne.dat
+Ne,sapt2+,aug-cc-pv5z,s2,37,3.20,9.20,1,0,CEPs\sapt2+_s2_aug-cc-pv5z_Ne.dat
+Ne,sapt2+,aug-cc-pv5z,s3,37,3.20,9.20,1,0,CEPs\sapt2+_s3_aug-cc-pv5z_Ne.dat
+Ne,sapt2+,aug-cc-pvdz,s1,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pvdz\sapt2+_s1_aug-cc-pvdz.dat
+Ne,sapt2+,aug-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pvdz\sapt2+_s2_aug-cc-pvdz.dat
+Ne,sapt2+,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pvdz\sapt2+_s3_aug-cc-pvdz.dat
+Ne,sapt2+,aug-cc-pvqz,s1,39,3.20,9.10,3,0,ajustes-aug-cc-pvqz\Ne_sapt2+_aug-cc-pvqz\sapt2+_s1_aug-cc-pvqz.dat
+Ne,sapt2+,aug-cc-pvqz,s2,33,3.20,9.20,1,0,ajustes-aug-cc-pvqz\Ne_sapt2+_aug-cc-pvqz\sapt2+_s2_aug-cc-pvqz.dat
+Ne,sapt2+,aug-cc-pvqz,s3,33,3.20,9.20,1,0,ajustes-aug-cc-pvqz\Ne_sapt2+_aug-cc-pvqz\sapt2+_s3_aug-cc-pvqz.dat
+Ne,sapt2+,aug-cc-pvtz,s1,40,2.80,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ne_sapt2+_aug-cc-pvtz\sapt2+_s1_aug-cc-pvtz.dat
+Ne,sapt2+,aug-cc-pvtz,s2,40,2.80,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ne_sapt2+_aug-cc-pvtz\sapt2+_s2_aug-cc-pvtz.dat
+Ne,sapt2+,aug-cc-pvtz,s3,66,2.80,10.00,3,0,ajustes-aug-cc-pvtz\ajustes_GN_amonias\Ne_sapt2+_aug-cc-pvtz\sapt2+_s3_aug-cc-pvtz.dat
+Ne,sapt2+,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvdz\sapt2+_s1_jun-cc-pvdz.dat
+Ne,sapt2+,jun-cc-pvdz,s2,44,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvdz\sapt2+_s2_jun-cc-pvdz.dat
+Ne,sapt2+,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvdz\sapt2+_s3_jun-cc-pvdz.dat
+Ne,sapt2+,jun-cc-pvtz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvtz\sapt2+_s1_jun-cc-pvtz.dat
+Ne,sapt2+,jun-cc-pvtz,s2,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvtz\sapt2+_s2_jun-cc-pvtz.dat
+Ne,sapt2+,jun-cc-pvtz,s3,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+_jun-cc-pvtz\sapt2+_s3_jun-cc-pvtz.dat
+Ne,sapt2+(3),aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s1_aug-cc-pvdz.dat
+Ne,sapt2+(3),aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s2_aug-cc-pvdz.dat
+Ne,sapt2+(3),aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvdz\sapt2+(3)_s3_aug-cc-pvdz.dat
+Ne,sapt2+(3),aug-cc-pvqz,s1,33,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s1_aug-cc-pvqz.dat
+Ne,sapt2+(3),aug-cc-pvqz,s2,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s2_aug-cc-pvqz.dat
+Ne,sapt2+(3),aug-cc-pvqz,s3,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvqz\sapt2+(3)_s3_aug-cc-pvqz.dat
+Ne,sapt2+(3),aug-cc-pvtz,s1,39,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s1_aug-cc-pvtz.dat
+Ne,sapt2+(3),aug-cc-pvtz,s2,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s2_aug-cc-pvtz.dat
+Ne,sapt2+(3),aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_aug-cc-pvtz\sapt2+(3)_s3_aug-cc-pvtz.dat
+Ne,sapt2+(3),jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s1_jun-cc-pvdz.dat
+Ne,sapt2+(3),jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s2_jun-cc-pvdz.dat
+Ne,sapt2+(3),jun-cc-pvdz,s3,43,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvdz\sapt2+(3)_s3_jun-cc-pvdz.dat
+Ne,sapt2+(3),jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s1_jun-cc-pvtz.dat
+Ne,sapt2+(3),jun-cc-pvtz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s2_jun-cc-pvtz.dat
+Ne,sapt2+(3),jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+(3)_jun-cc-pvtz\sapt2+(3)_s3_jun-cc-pvtz.dat
+Ne,sapt2+3,aug-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvdz\sapt2+3_s1_aug-cc-pvdz.dat
+Ne,sapt2+3,aug-cc-pvdz,s2,41,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvdz\sapt2+3_s2_aug-cc-pvdz.dat
+Ne,sapt2+3,aug-cc-pvdz,s3,40,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvdz\sapt2+3_s3_aug-cc-pvdz.dat
+Ne,sapt2+3,aug-cc-pvqz,s1,32,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvqz\sapt2+3_s1_aug-cc-pvqz.dat
+Ne,sapt2+3,aug-cc-pvqz,s2,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvqz\sapt2+3_s2_aug-cc-pvqz.dat
+Ne,sapt2+3,aug-cc-pvqz,s3,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvqz\sapt2+3_s3_aug-cc-pvqz.dat
+Ne,sapt2+3,aug-cc-pvtz,s1,39,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvtz\sapt2+3_s1_aug-cc-pvtz.dat
+Ne,sapt2+3,aug-cc-pvtz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvtz\sapt2+3_s2_aug-cc-pvtz.dat
+Ne,sapt2+3,aug-cc-pvtz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_aug-cc-pvtz\sapt2+3_s3_aug-cc-pvtz.dat
+Ne,sapt2+3,jun-cc-pvdz,s1,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvdz\sapt2+3_s1_jun-cc-pvdz.dat
+Ne,sapt2+3,jun-cc-pvdz,s2,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvdz\sapt2+3_s2_jun-cc-pvdz.dat
+Ne,sapt2+3,jun-cc-pvdz,s3,66,2.80,10.00,2,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvdz\sapt2+3_s3_jun-cc-pvdz.dat
+Ne,sapt2+3,jun-cc-pvtz,s1,33,3.20,9.10,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvtz\sapt2+3_s1_jun-cc-pvtz.dat
+Ne,sapt2+3,jun-cc-pvtz,s2,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvtz\sapt2+3_s2_jun-cc-pvtz.dat
+Ne,sapt2+3,jun-cc-pvtz,s3,34,3.20,9.20,1,0,GN_amonia\calc5\Ne\Ne_sapt2+3_jun-cc-pvtz\sapt2+3_s3_jun-cc-pvtz.dat
+Ar,ccsd,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,ccsd,aug-cc-pvtz,mean,40,3.00,10.00,,,spline per site
+Ar,ccsd,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,ccsd,jun-cc-pvtz,mean,35,3.20,9.10,,,spline per site
+Ar,ccsd(t),aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,ccsd(t),aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,ccsd(t),jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,ccsd(t),jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,mp2,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,mp2,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,mp2,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,mp2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,mp4,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,mp4,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,mp4,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,mp4,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt0,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt0,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt0,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt0,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt0,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2,jun-cc-pvdz,mean,43,3.00,10.00,,,spline per site
+Ar,sapt2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2+,aug-cc-pvdz,mean,40,3.00,10.00,,,spline per site
+Ar,sapt2+,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2+,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+,jun-cc-pvdz,mean,43,3.00,10.00,,,spline per site
+Ar,sapt2+,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2+(3),aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+(3),aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2+(3),aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+(3),jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+(3),jun-cc-pvtz,mean,35,3.20,9.20,,,spline per site
+Ar,sapt2+3,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+3,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ar,sapt2+3,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+3,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Ar,sapt2+3,jun-cc-pvtz,mean,35,3.20,9.20,,,spline per site
+He,ccsd,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,ccsd,aug-cc-pvqz,mean,37,2.80,10.00,,,spline per site
+He,ccsd,aug-cc-pvtz,mean,41,2.80,10.00,,,spline per site
+He,ccsd,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,ccsd,jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+He,ccsd(t),aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,ccsd(t),aug-cc-pvqz,mean,36,3.00,10.00,,,spline per site
+He,ccsd(t),aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,ccsd(t),jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,ccsd(t),jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+He,mp2,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,mp2,aug-cc-pvqz,mean,65,3.00,10.00,,,spline per site
+He,mp2,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,mp2,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,mp2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+He,mp4,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,mp4,aug-cc-pvqz,mean,65,3.00,10.00,,,spline per site
+He,mp4,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,mp4,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,mp4,jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+He,sapt0,aug-cc-pv5z,mean,59,3.20,9.10,,,spline per site
+He,sapt0,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt0,aug-cc-pvqz,mean,65,3.00,10.00,,,spline per site
+He,sapt0,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,sapt0,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt0,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+He,sapt2,aug-cc-pv5z,mean,59,3.20,9.10,,,spline per site
+He,sapt2,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2,aug-cc-pvqz,mean,40,3.00,10.00,,,spline per site
+He,sapt2,aug-cc-pvtz,mean,41,2.80,10.00,,,spline per site
+He,sapt2,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2,jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+He,sapt2+,aug-cc-pv5z,mean,34,3.20,9.20,,,spline per site
+He,sapt2+,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+,aug-cc-pvqz,mean,39,3.00,10.00,,,spline per site
+He,sapt2+,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+He,sapt2+(3),aug-cc-pv5z,mean,59,3.20,9.10,,,spline per site
+He,sapt2+(3),aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+(3),aug-cc-pvqz,mean,65,3.00,10.00,,,spline per site
+He,sapt2+(3),aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+(3),jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+(3),jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+He,sapt2+3,aug-cc-pv5z,mean,59,3.20,9.10,,,spline per site
+He,sapt2+3,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+3,aug-cc-pvqz,mean,65,3.00,10.00,,,spline per site
+He,sapt2+3,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+3,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+He,sapt2+3,jun-cc-pvtz,mean,37,3.20,9.20,,,spline per site
+Kr,ccsd,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,ccsd(t),aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd(t),aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd(t),jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,ccsd(t),jun-cc-pvtz,mean,36,3.20,9.20,,,spline per site
+Kr,mp2,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,mp2,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,mp2,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,mp2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,mp4,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,mp4,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,mp4,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,mp4,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt0,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt0,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt0,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt0,jun-cc-pvdz,mean,43,3.00,10.00,,,spline per site
+Kr,sapt0,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2,aug-cc-pvtz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+,aug-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2+,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+,aug-cc-pvtz,mean,70,3.00,10.00,,,spline per site
+Kr,sapt2+,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2+,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+(3),aug-cc-pvdz,mean,41,3.00,10.00,,,spline per site
+Kr,sapt2+(3),aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+(3),aug-cc-pvtz,mean,40,3.00,10.00,,,spline per site
+Kr,sapt2+(3),jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2+(3),jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+3,aug-cc-pvdz,mean,41,3.00,10.00,,,spline per site
+Kr,sapt2+3,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Kr,sapt2+3,aug-cc-pvtz,mean,40,3.00,10.00,,,spline per site
+Kr,sapt2+3,jun-cc-pvdz,mean,65,3.00,10.00,,,spline per site
+Kr,sapt2+3,jun-cc-pvtz,mean,35,3.20,9.10,,,spline per site
+Ne,ccsd,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,ccsd,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd,jun-cc-pvtz,mean,35,3.20,9.20,,,spline per site
+Ne,ccsd(t),aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd(t),aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,ccsd(t),aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd(t),jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,ccsd(t),jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,mp2,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,mp2,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,mp2,aug-cc-pvtz,mean,41,2.80,10.00,,,spline per site
+Ne,mp2,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,mp2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,mp4,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,mp4,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,mp4,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,mp4,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt0,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt0,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt0,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt0,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt0,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2,aug-cc-pvqz,mean,34,3.20,9.20,,,spline per site
+Ne,sapt2,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2+,aug-cc-pv5z,mean,37,3.20,9.20,,,spline per site
+Ne,sapt2+,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+,aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2+,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2+(3),aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+(3),aug-cc-pvqz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2+(3),aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+(3),jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+(3),jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site
+Ne,sapt2+3,aug-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+3,aug-cc-pvqz,mean,33,3.20,9.10,,,spline per site
+Ne,sapt2+3,aug-cc-pvtz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+3,jun-cc-pvdz,mean,66,2.80,10.00,,,spline per site
+Ne,sapt2+3,jun-cc-pvtz,mean,59,3.20,9.10,,,spline per site

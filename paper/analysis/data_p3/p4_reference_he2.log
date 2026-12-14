@@ -1,0 +1,10 @@
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+He v00 c.m. (Gubbels): De 18.90 cm-1 (2.343 meV) at 3.631 A; nv 1, N 5, Jmax 4, E00 -6.058; dG90 4.565; T* 9.2; B(296.15) 20.53 (WK1 0.296); B0(iso) 8992.1 MHz, nu_s -, D0 6.06 (153 s)
+done

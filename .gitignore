@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+DVRKing/
+# outputs written by the scripts (figures and SI files of the article)
+paper/figures/*.pdf
+paper/analysis/figures/
+paper/analysis/sections/
+paper/analysis/SI_data/
+paper/analysis/data_p3/gubbels_rho111405.txt

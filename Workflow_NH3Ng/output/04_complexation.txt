@@ -1,0 +1,36 @@
+[00] check harness loaded (Maple Maple 18.00, X86 64 WINDOWS, Feb 10 2014, Build ID 922027).
+
+=====================================================================
+ 04 - COMPLEXATION THERMODYNAMICS A + B <=> AB (PSEUDO-DIATOMIC MODEL)
+=====================================================================
+
+--- 1. Translation: Lambda_A^3 Lambda_B^3 / Lambda_AB^3 = Lambda_mu^3, mu = mA mB/(mA + mB) ---
+  [ OK  ] Lambda(mA)^3 Lambda(mB)^3 / Lambda(mA+mB)^3 = Lambda(mu)^3
+  (i) q_trans = V/Lambda^3; in the ratio q_AB/(q_A q_B) the internal parts of A and B cancel (model assumption)
+  (i) and what remains is K_c = [AB]/([A][B]) = (V/Lambda_AB^3) q / ((V/Lambda_A^3)(V/Lambda_B^3)) * V = Lambda_mu^3 q.
+
+--- 2. q with energies from the dissociation limit: q = sum g_i exp(-E_i/kT), E_i < 0 ---
+  [ OK  ] d ln q/dT = <E>/(k T^2)
+  [ OK  ] dH0 = R T^2 d ln K/dT = N_A <E> - (5/2) R T  (Lambda^3 ~ T^(-3/2) and 1/kT ~ T^(-1))
+  [ OK  ] dS0 = -d(dG0)/dT (Gibbs-Helmholtz)
+  [ OK  ] dS0 = N_A <E>/T - (5/2) R + R ln K
+  [ OK  ] dCp0 = N_A var(E)/(k T^2) - (5/2) R
+  (i) The -3/2 RT comes from the relative kinetic energy the pair loses on binding, and the -RT from Delta n_gas = -1.
+      K = 38.540419 * q / (mu[u]^(3/2) T[K]^(5/2))
+  [ OK  ] K = 38.540 q/(mu^(3/2) T^(5/2)) (mu in u, T in K, p0 = 1 bar; the blind reference gives 38.5404)
+
+--- 3. Figure 9 of the article: dG with the three species at the same pressure p ---
+  [ OK  ] dG(p) = dG0 + RT ln( (pAB/p0)/((pA/p0)(pB/p0)) ) with pA = pB = pAB = p  =>  dG0 - RT ln(p/p0)
+      p = 1e-3 mbar = 1e-6 bar: -RT ln(p/p0) = 10.338 kJ/mol at 90 K and 22.974 kJ/mol at 200 K
+  (i) This dG > 0 does not mean the complex 'does not exist': at equilibrium, the complexed fraction of A is x = K pB/p0/(1 + K pB/p0).
+  [ OK  ] [AB]/[A]0 = K_c[B]/(1 + K_c[B]) solves AB = K_c A B with A + AB = A0 (B in excess)
+  [ OK  ] and K_c [B] = K pB/p0 with K_c = K kT/p0 and [B] = pB/kT (ideal gas)
+
+--- 4. Classical limit of the bound states: momenta with |p|^2/2mu < -V(r) ---
+  [ OK  ] (2 pi mu kT)^(-3/2) int_{p<pmax} e^{-p^2/2mu kT} d^3p = P(3/2, -V/kT) (regularized incomplete gamma)
+  (i) Hence K_c^cl = 4 pi int r^2 e^{-V/kT} P(3/2, -V/kT) dr over V < 0: what DVRKing checks against the quantum K_c
+  (i) (test_vdw, output/18_dvrking_tests.txt: quantum/classical ratio for an LJ with mu = 100 u).
+
+---------------------------------------------------------------------
+SCRIPT SUMMARY: 11 checks OK, 0 failures.
+---------------------------------------------------------------------

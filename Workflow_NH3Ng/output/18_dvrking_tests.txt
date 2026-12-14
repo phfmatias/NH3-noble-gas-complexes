@@ -1,0 +1,60 @@
+==============================================================================
+ 18 - DVRKING TESTS (public repository, commit 0cc8375)
+==============================================================================
+
+--- 1. rovib: Morse at J = 0 against the exact formula ---
+  [ OK  ] DVR of all J (rovib) reproduces the exact Morse to 1e-8 cm^-1 with a 90 A box
+  Morse J=0: 6 levels, max|DVR - exact| = 3.8e-12 cm-1 (box 90 A); box 30 A: top level (E = -0.049) off by 4.0e-05, others < 1e-8
+
+--- 2. virial: classical B of LJ against the Jones series (1924) ---
+  [ OK  ] B*(T*) of LJ equal to the Jones series to 1e-8 at T* = 0.8; 1; 2; 5
+  LJ B*(T*) = Jones series to 1e-8: 0.8: -3.73422536, 1.0: -2.53808134, 2.0: -0.62762529, 5.0: 0.24334350
+
+--- 3. scattering: hard sphere, delta_0 = -ka exact over many branches of pi ---
+  [ OK  ] absolute phase by node counting: hard sphere l = 0 to 1e-5 rad; l = 1, 2, 5 against tan(delta) = jh/nh
+  hard sphere: delta_0 = -ka to 2.9e-06 rad over ka <= 36 (11.5 branches)
+
+--- 4. scattering: Levinson's theorem in a Morse with 6 bound states ---
+  [ OK  ] delta_0(k -> 0)/pi = number of bound states (to 0.02)
+  Levinson (Morse, l=0): delta(0)/pi = 5.9960, bound states = 6
+
+--- 4b. potentials: the Spline wall (wall= always applied; fallback_wall= only without a repulsive point) ---
+  [ OK  ] Spline(wall=W) uses W below R0; fallback_wall=W only when the first point is not repulsive
+  Spline: wall= always applied below R0; fallback_wall= only for a non-repulsive first point
+
+--- 4c. scattering: Numerov regression at a very high wall (h^2 V/12K > 1) ---
+  [ OK  ] absolute delta_l(k) does not depend on R0 (1.7 against 2.4 A) to 1e-8 rad
+  Numerov: h^2 V/12K = 2.0 at R0 = 1.7 A; max|delta(R0 = 1.7) - delta(R0 = 2.4)| = 7.1e-12 rad
+
+--- 4e. rovib/scattering: regression of the centrifugal barrier search at high J ---
+  [ OK  ] barrier and quasibound states found when the bottom of the effective well lies above U(Rmax)
+  barrier at high J: J = 38 (well bottom above U(40 A)); top 40.14 cm-1 with Rmax = 40 and 12 A; 2 WKB quasi-bound level(s) in both
+
+--- 4d. virial: quantum hard spheres against the series in Lambda/sigma ---
+  [ OK  ] B_qm/B_cl of hard spheres = 1 + (3/4) x + x^2/(2 pi) to 2e-3 (x = 0.13)
+  quantum hard spheres, Lambda/sigma = 0.130: B/B_cl = 1.10014 ; series 1 + 3x/4 + x^2/2pi = 1.10029
+
+--- 5. complexation: quantum K_c -> classical integral over the bound states (LJ, mu = 100 u) ---
+  [ OK  ] quantum / classical K_c within 1 %
+  heavy LJ (mu=100): K_c quantum/classical = 0.9974
+
+--- 6. virial: exact quantum B (Beth-Uhlenbeck) x classical + WK1 + WK2 (LJ, mu = 4 u) ---
+  [ OK  ] test_quantum_B_semiclassical: |(Bq-Bc)/B1 - 1| < 5 % (150-600 K) and |(Bq-Bc-B1)/B2 - 1| < 20 % (150, 300 K)
+  T =   150 K: B_qm =  -76.1730  B_cl =  -78.1696  B_WK1 =   2.0473  B_WK2 =  -0.0489  (Bq-Bc)/B1 = 0.9752  (Bq-Bc-B1)/B2 = 1.037
+  T =   300 K: B_qm =  -12.4921  B_cl =  -13.0530  B_WK1 =   0.5661  B_WK2 =  -0.0050  (Bq-Bc)/B1 = 0.9907  (Bq-Bc-B1)/B2 = 1.044
+  T =   600 K: B_qm =   13.2507  B_cl =   13.0529  B_WK1 =   0.1984  B_WK2 =  -0.0007  (Bq-Bc)/B1 = 0.9971  (Bq-Bc-B1)/B2 = 0.821
+  [ OK  ] (B_qm - B_cl)/B_WK1 -> 1 as T grows   0.975 -> 0.991 -> 0.997
+  [ OK  ] the remainder (B_qm - B_cl - B_WK1)/B_WK2 lies between 0.9 and 1.1 where B_WK2 is resolved (150 and 300 K)   1.037, 1.044
+  (i) At 600 K B_WK2 = -7.1e-04 cm^3/mol (0.36 percent of B_WK1) is at the level of the k-grid error of the quantum B (~1e-3 cm^3/mol with 500 points): the ratio 0.82 there is not informative.
+
+--- 7. The older DVRKing tests (test_thermo.py) still pass ---
+  ok  test_cv_is_dU_dT
+  ok  test_factorizes_when_harmonic
+  ok  test_limits
+  ok  test_rejects_negative_Bv
+  THERMO OK
+  [ OK  ] test_thermo.py: THERMO OK
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 13 checks OK, 0 failures.   (502 s)
+------------------------------------------------------------------------------

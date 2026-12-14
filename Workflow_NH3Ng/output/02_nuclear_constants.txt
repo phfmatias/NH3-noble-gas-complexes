@@ -1,0 +1,69 @@
+[00] check harness loaded (Maple Maple 18.00, X86 64 WINDOWS, Feb 10 2014, Build ID 922027).
+
+=====================================================================
+ 02 - NUCLEAR EQUATION AND SPECTROSCOPIC CONSTANTS FROM THE LEVELS
+=====================================================================
+
+--- 1. Radial equation: psi = F(R)/R Y_JM  =>  -hb^2/(2mu) F'' + [V + hb^2 J(J+1)/(2mu R^2)] F = E F ---
+  [ OK  ] radial part of the Laplacian of F/R: (1/R^2) d/dR (R^2 d/dR (F/R)) = F''/R
+  [ OK  ] angular part: (1/sin) d/dth (sin dY/dth) = -J(J+1) Y for Y_20 (J = 2)
+  [ OK  ] H (F/R) Y = [(-hb^2/2mu F'' + (V + hb^2 J(J+1)/(2mu R^2)) F)/R] Y  (J = 2)
+  [ERRATUM CONFIRMED] eq. 15 of the article, with dF/dR instead of d2F/dR2, is NOT the radial equation
+                      discrepancy = 1/2*hb^2/R*(3*diff(F(R),R)*cos(th)^2-3*diff(diff(F(R),R),R)*cos(th)^2-diff(F(R),R)+diff(diff(F(R),R),R))/mu
+
+--- 2. Rotational constant: Be = hb^2/(2 mu Re^2) = h/(8 pi^2 c mu Re^2) in cm^-1 ---
+  [ OK  ] hb^2/(2 mu Re^2)/(h c) = h/(8 pi^2 c mu Re^2)  (hb = h/(2 pi))
+  (i) The article writes Be = h N_A/(8 pi^2 c mu Re^2): correct if mu is a MOLAR mass (kg/mol), since mu_molecule = mu/N_A.
+      hbar^2/(2 u A^2) = 16.857629191640 cm^-1  (Be = 16.857629/(mu[u] Re[A]^2))
+  [ OK  ] hbar^2/(2 u A^2) = 16.857629 cm^-1 (the usual 16.8576)
+
+--- 3. Inversion: E(v,J) = we u - wexe u^2 + weye u^3 + [Be - ae u + ge u^2] J(J+1),  u = v + 1/2 ---
+      we = 23/24*d3+47/8*d1-31/8*d2
+      wexe = 3/4*d3+13/4*d1-11/4*d2
+      weye = 1/6*d3+1/2*d1-1/2*d2
+      ae = 1/2*D2-3/2*D1-1/2*d2+3/2*d1
+      ge = 1/4*D2-1/2*D1-1/4*d2+1/2*d1
+  [ OK  ] weye = [3 d1 - 3 d2 + d3]/6   (article: 'omega_e gamma_e', it is omega_e y_e)
+  [ OK  ] wexe = [13 d1 - 11 d2 + 3 d3]/4
+  [ OK  ] we = [141 d1 - 93 d2 + 23 d3]/24
+  [ OK  ] alfa_e = [-12 D1 + 4 D2 + 4 we - 23 weye]/8   (sign + on D2)
+  [ERRATUM CONFIRMED] the article's formula for alfa_e, with -4(eps21 - eps01), is NOT the solution
+                      discrepancy = D2
+  [ OK  ] gama_e = [-2 D1 + D2 + 2 wexe - 9 weye]/4   (same as the article)
+  [ OK  ] Be = [E(0,1) - E(0,0)]/2 + alfa_e/2 - gama_e/4
+  [ERRATUM CONFIRMED] eq. 17 of the article: with + alfa_e (v+1/2) J(J+1) the spacing D1 - d1 differs from that of eq. 16 (ge = 0)
+                      discrepancy = 4*ae
+  [ OK  ] positive control: with - alfa_e (v+1/2) J(J+1) eq. 17 agrees with eq. 16 (ge = 0)
+  [ OK  ] with Morse levels (J = 0) the formulas return exact we, wexe and weye = 0
+  [ OK  ] with centrifugal distortion in the levels: alfa_e -> alfa_e + 2 bc, gama_e exact, Be -> Be - 2 Dc
+  (i) With D ~ 4 Be^3/we^2 ~ 2e-6 cm^-1 (Ar), the deviation of Be and of alfa_e stays below the rounding bound.
+
+--- 4. Application to the levels of the student's LEVEL runs (fort.7, 4 decimals): Table 4 of the article ---
+      Ar: weye = 0.07222  wexe = 4.10102  we = 39.07855  alfa_e = 0.00730  gama_e = -0.00062  Be = 0.09436
+      Ar: with the printed formula for alfa_e: -54.6263 (the article lists 0.0073)
+      Ar: |ours - Table 4| = 1.7e-05 2.5e-05 4.6e-05 0.0e+00 2.5e-05
+  [ OK  ] Ar: the 5 constants (correct formulas) reproduce Table 4 within the rounding bound
+  [ OK  ] Ar: the printed formula for alfa_e would give an absurd value (|alfa_e| > 1 cm^-1): the error is only a typo
+      Ar: wexe/we = 10.4943 %
+      Kr: weye = 0.02945  wexe = 3.07938  we = 38.44414  alfa_e = 0.00475  gama_e = -0.00025  Be = 0.07524
+      Kr: with the printed formula for alfa_e: -58.8418 (the article lists 0.0046)
+      Kr: |ours - Table 4| = 5.0e-05 2.5e-05 3.8e-05 1.5e-04 5.0e-05
+  [ OK  ] Kr: the 5 constants (correct formulas) reproduce Table 4 within the rounding bound
+  [ OK  ] Kr: the printed formula for alfa_e would give an absurd value (|alfa_e| > 1 cm^-1): the error is only a typo
+      Kr: wexe/we = 8.0100 %
+  [ OK  ] wexe/we = 10.49 percent (Ar) and 8.01 (Kr), as in the text of the article
+
+--- 5. How much the rounding of the levels (4 decimals, |error| <= 5e-5 cm^-1) weighs on each constant ---
+      weye    = [-1/6, 1/2, -1/2, 1/6, 0, 0, 0] ;  sum |coef| = 4/3 ;  error bound = 6.67e-05 cm^-1
+      wexe    = [-5/4, 13/4, -11/4, 3/4, 0, 0, 0] ;  sum |coef| = 8 ;  error bound = 4.00e-04 cm^-1
+      we      = [-71/24, 47/8, -31/8, 23/24, 0, 0, 0] ;  sum |coef| = 41/3 ;  error bound = 6.83e-04 cm^-1
+      alfa_e  = [-1, 3/2, -1/2, 0, 1, -3/2, 1/2] ;  sum |coef| = 6 ;  error bound = 3.00e-04 cm^-1
+      gama_e  = [-1/4, 1/2, -1/4, 0, 1/4, -1/2, 1/4] ;  sum |coef| = 2 ;  error bound = 1.00e-04 cm^-1
+  [ OK  ] the error bound of alfa_e (4 decimals in the levels) is larger than 3 percent of Ar's own alfa_e (0.0073)
+      gama_e bound / |gama_e|: Ar 0.16 ; Kr 0.40
+  (i) gama_e has at most one significant digit for Ar and none reliable for Kr. Script 13 redoes
+  (i) everything with the DVR levels at full precision and compares with a Dunham fit to all levels.
+
+---------------------------------------------------------------------
+SCRIPT SUMMARY: 23 checks OK, 0 failures.
+---------------------------------------------------------------------

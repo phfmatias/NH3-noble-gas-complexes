@@ -1,0 +1,21 @@
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+Ar done (22 s)
+He 30.00 K: Bcl -75.97 WK1 13.831 WK2 -2.3219 Bq -63.97 (38 s)
+He 40.00 K: Bcl -42.50 WK1 7.374 WK2 -0.7905 Bq -35.79 (46 s)
+He 50.00 K: Bcl -24.66 WK1 4.746 WK2 -0.3656 Bq -20.23 (55 s)
+He 60.00 K: Bcl -13.67 WK1 3.393 WK2 -0.2021 Bq -10.45 (64 s)
+He 75.00 K: Bcl -3.42 WK1 2.305 WK2 -0.1016 Bq -1.21 (75 s)
+He 100.00 K: Bcl 5.99 WK1 1.444 WK2 -0.0436 Bq 7.39 (102 s)
+He 125.00 K: Bcl 11.14 WK1 1.022 WK2 -0.0229 Bq 12.14 (131 s)
+He 150.00 K: Bcl 14.30 WK1 0.778 WK2 -0.0135 Bq 15.07 (161 s)
+He 200.00 K: Bcl 17.83 WK1 0.512 WK2 -0.0057 Bq 18.33 (200 s)
+He 250.00 K: Bcl 19.61 WK1 0.374 WK2 -0.0029 Bq 19.98 (250 s)
+He 296.15 K: Bcl 20.53 WK1 0.296 WK2 -0.0018 Bq 20.82 (302 s)
+done

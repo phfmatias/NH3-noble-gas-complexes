@@ -1,0 +1,16 @@
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+Ar v00 c.m.: De 111.23 cm-1 (13.791 meV) at 3.814 A; nv 7, N 120, Jmax 31, E00 -91.778; dG90 2.144; T* 40.9; B(296.15) -26.01 (WK1 0.223); B0(iso) 2791.3 MHz, nu_s 32.76, D0 91.78 (249 s)
+Ar v00 N   : De 109.75 cm-1 (13.608 meV) at 3.825 A; nv 7, N 120, Jmax 31, E00 -90.452; dG90 2.154; T* 40.6; B(296.15) -25.04 (WK1 0.222); B0(iso) 2775.5 MHz, nu_s 32.46, D0 90.45 (44 s)
+Ne v00 c.m.: De 44.38 cm-1 (5.503 meV) at 3.597 A; nv 4, N 34, Jmax 15, E00 -30.156; dG90 3.542; T* 19.0; B(296.15) 11.85 (WK1 0.152); B0(iso) 3896.4 MHz, nu_s 19.42, D0 30.13 (159 s)
+Ne v00 N   : De 43.77 cm-1 (5.427 meV) at 3.607 A; nv 4, N 32, Jmax 14, E00 -29.664; dG90 3.630; T* 18.7; B(296.15) 12.30 (WK1 0.151); B0(iso) 3871.9 MHz, nu_s 19.19, D0 29.64 (36 s)
+Kr v00 c.m.: De 135.74 cm-1 (16.830 meV) at 3.929 A; nv 9, N 183, Jmax 39, E00 -116.424; dG90 1.745; T* 48.9; B(296.15) -47.26 (WK1 0.234); B0(iso) 2238.1 MHz, nu_s 33.79, D0 116.42 (256 s)
+Kr v00 N   : De 133.94 cm-1 (16.606 meV) at 3.940 A; nv 9, N 182, Jmax 39, E00 -114.771; dG90 1.759; T* 48.5; B(296.15) -45.97 (WK1 0.232); B0(iso) 2225.8 MHz, nu_s 33.50, D0 114.77 (55 s)
+He V0 (SAPT2+/a5Z): De 19.75 cm-1 (2.449 meV) at 3.727 A; nv 1, N 5, Jmax 4, E00 -6.162; dG90 4.563; T* 9.3; B(296.15) 23.60 (WK1 0.321); B0(iso) 8611.2 MHz, nu_s -, D0 6.16 (212 s)
+done

@@ -1,0 +1,77 @@
+[00] check harness loaded (Maple Maple 18.00, X86 64 WINDOWS, Feb 10 2014, Build ID 922027).
+
+=====================================================================
+ 05 - SECOND VIRIAL COEFFICIENT: CLASSICAL, QUADRATURES, WIGNER-KIRKWOOD, QUANTUM
+=====================================================================
+
+--- 1. Mayer: B = -2 pi N_A int_0^inf (e^{-V/kT} - 1) R^2 dR (per molecule: N_A = 1) ---
+  [ OK  ] hard sphere of diameter sig: B = (2/3) pi sig^3
+  [ OK  ] square well (depth eps, range lam sig): B = (2/3) pi sig^3 [1 - (lam^3 - 1)(e^{eps/kT} - 1)]
+
+--- 2. The regions of the article: B1 (core) + B2 + B3 (Gauss) + B4 (tail) ---
+  (i) B1 = -2 pi int_0^R1 (0 - 1) R^2 dR = (2/3) pi R1^3 only if e^{-V/kT} = 0 on [0, R1]: R1 has to be on the wall.
+  [ OK  ] int_Rt^inf (C6/kT)^n/n! R^(2-6n) dR = (C6/kT)^n/n! Rt^(3-6n)/(6n-3), n = 1..4
+  [ OK  ] B4 of the article (1st order, e^{-V/kT} ~ 1 - V/kT) = -2 pi C6/(3 kT Rt^3)
+  (i) The first neglected term is -2 pi (C6/kT)^2/(18 Rt^9): DVRKing sums the whole series (40 terms).
+
+--- 3. Gauss-Legendre on [a, b] and Monte Carlo ---
+  [ OK  ] 6 Gauss-Legendre nodes: sum of the weights = 2
+  [ OK  ] with R(x) = (a+b)/2 + (b-a)/2 x, the 6-node rule is exact for degree 11 (int_2^5 R^11 dR)
+  [CTRL ] control: degree 12 is no longer exact (the error of the 6-node rule shows up)
+          discrepancy = 1
+  [ERRATUM CONFIRMED] eqs. 22-23 of the article: with x_i^2 (unmapped node) instead of R(x_i)^2 the rule does NOT integrate R^2 on [a,b]
+                      discrepancy = -32.00000000
+  (i) The printed sum runs from i = 0 to 6: seven terms for a 'six-point' rule (and from 0 to 10 for the ten-point one).
+  [ OK  ] MC with the sum from i = 1 to n-1 (eq. 24): E[(b-a)/n sum_{i=1}^{n-1} f(X_i)] = (n-1)/n int_a^b f (bias of -1/n)
+      simulation, f = R^2 on [0,1], n = 4, sum from 1 to 3, 20000 repetitions: mean = 0.25018 +- 0.00091 ; (n-1)/n I = 0.25000 ; I = 0.33333
+  [ OK  ] the simulation gives (n-1)/n I (within 4 standard errors) and departs from I (by more than 20 standard errors)
+  (i) The correct estimator is (b-a)/n sum_{i=1}^{n} f(X_i), unbiased, with standard error (b-a) sd(f)/sqrt(n).
+
+--- 4. Wigner-Kirkwood hbar^2: diagonal density of the oscillator (Mehler) expanded in hbar ---
+  [ OK  ] rho/rho_cl = 1 - (b^2 hb^2/12m) V'' + (b^3 hb^2/24m) V'^2 + O(hb^4)  [Mehler, exact]
+  [CTRL ] control: with 1/24 in the V'' term the expansion does not agree
+          discrepancy = -1/24*b^2*w^2*hb^2
+  (i) In 3D the kernel is a product of three 1D ones (anisotropic oscillator): V'' -> Laplacian, V'^2 -> |grad V|^2.
+  [ OK  ] d/dr[e^{-bU} r^2 U'] = e^{-bU} r^2 lap(U) - b e^{-bU} U'^2 r^2 (identity: the boundary term vanishes at 0 and at inf)
+  [ OK  ] B1 = +(pi hb^2 b^3/(12 mu)) int e^{-bV} V'^2 R^2 dR  (J2 = that integral; per molecule)
+  (i) For identical pairs of mass m, mu = m/2: B1 = pi hb^2 b^3/(6m) J2 = h^2/(24 pi m (kT)^3) J2 (Hirschfelder-Curtiss-Bird).
+  [ OK  ] h^2/(24 pi m) = pi hb^2/(6 m) with hb = h/(2 pi)
+      LJ, kT = eps, [0.5; 12]: int e^{-bV} lap V r^2 = 65.626232106405 ; b int e^{-bV} V'^2 r^2 = 65.626135655724 ; boundary = 0.000096450682
+  [ OK  ] integration-by-parts identity, numerical (LJ): left-hand side = boundary + right-hand side (< 1e-12)
+  (i) The boundary term at R = 12 (r^2 V' ~ 6 C6/R^5) vanishes when the upper limit goes to infinity: the identity is exact.
+  [ OK  ] [u/(2 sinh(u/2))]^3 = 1 - u^2/8 + 17 u^4/1920 + O(u^6)
+  [ OK  ] 3D oscillator: B(1) = (pi hb^2 b^3/12 mu) int e^{-bV} V'^2 R^2 dR reproduces the u^2 term of the exact partition function
+  [ OK  ] 3D oscillator: B(2) = -(pi hb^4 b^4/240 mu^2) int e^{-bV}[V''^2 + 2V'^2/R^2 + 10bV'^3/9R - 5b^2V'^4/36] R^2 dR reproduces the u^4 term
+  [CTRL ] control: with 1/120 instead of 1/240 the u^4 term does not agree
+          discrepancy = -17/1920*Pi^(3/2)*hb^4*b^(5/2)/mu^(3/2)*w*2^(1/2)
+  (i) In DVRKing the same term is checked against the exact quantum B of a light LJ (output/18_dvrking_tests.txt).
+
+--- 5. Born phase of V = -C6/R^6: delta_l = (C6 k^4/K) int_0^inf j_l(x)^2 x^-4 dx ---
+  [ OK  ] l = 2: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/315*Pi
+  [ OK  ] l = 3: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/3465*Pi
+  [ OK  ] l = 4: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/15015*Pi
+  [ OK  ] l = 5: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/45045*Pi
+  [ OK  ] l = 6: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/109395*Pi
+  [ OK  ] l = 7: int j_l^2 x^-4 dx = 3 pi/[(2l+5)(2l+3)(2l+1)(2l-1)(2l-3)] = 1/230945*Pi
+  (i) (For l <= 1 the integral diverges at x -> 0: the Born approximation of the tail only holds for high l.)
+
+--- 6. Beth-Uhlenbeck (distinguishable) integrated by parts and the bound part ---
+  [ OK  ] integration by parts with delta(inf) = 0 (model delta with delta(0) = n0 pi)
+  (i) The boundary term is -delta_l(0)/pi = -n_l by Levinson's theorem (cited, not tested here; DVRKing checks it
+  (i) numerically, output/15_virial.txt): it replaces sum (2l+1) e^{-bE} by sum (2l+1)(e^{-bE} - 1).
+  (i) B12 = -(N_A/2) Lam^3 [sum_b (2l+1)(e^{-bE_b} - 1) + (2a/pi) sum_l (2l+1) int k delta_l e^{-a k^2} dk],
+  (i) Lam^3 = (4 pi b K)^(3/2), a = b K. The bound part -(N_A/2) Lam^3 sum (2l+1) e^{-bE} = -(N_A/2) K_c (script 04).
+  [ OK  ] Lam_mu^3 = (h^2/(2 pi mu kT))^(3/2) = (4 pi b K)^(3/2) with K = hb^2/(2 mu), b = 1/kT
+  [ OK  ] p/kT = s - K_c xA xB s^2 + O(s^3): the complex contributes B12 = -K_c/2 (per molecule) to the cross virial
+
+--- 7. Anisotropy: <e^{-bV}>_sites >= e^{-b<V>} (Jensen) => B_aniso <= B(mean V) ---
+  [ OK  ] Jensen: with v1 = v2 = v3 the difference is zero
+  [ OK  ] the Hessian of (1/3) sum e^{-v_i} is diagonal with entries e^{-v_i}/3 > 0 (convex)
+      example (Ar, kT ~ 10 meV, V = -14.5; -12.6; -13.5 meV): <e^{-bV}> - e^{-b<V>} = 1.1682e-02 > 0
+  [ OK  ] in the example the difference is positive: the anisotropic B is more negative
+  (i) The mean over the 3 sites as a quadrature over the sphere is an approximation (equal weights, 3 orientations): script 15
+  (i) measures the size of the effect with the curves of each site, not the exact anisotropy.
+
+---------------------------------------------------------------------
+SCRIPT SUMMARY: 32 checks OK, 0 failures.
+---------------------------------------------------------------------

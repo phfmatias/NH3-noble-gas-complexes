@@ -1,0 +1,70 @@
+Ar: angular fit rms <= 2.56e+01 cm-1; v00: 109.75 cm-1 (13.608 meV) at 3.825 A (7.227 a0); C6t = 384875.6 cm-1 A^6
+  validation, isotropic jk = 00 levels (isotopic masses): -90.45 -57.99 -33.51 (paper: -91.7, -58.9, -34.1)
+  validation, c.m. frame (d = 0.0659 A): v00 111.23 cm-1 at 7.207 a0 (2015 Table III: 111.5 at 7.20); jk = 00 levels -91.78 -59.01 -34.26 (paper: -91.7, -58.9, -34.1)
+  sites (cm-1 at A): 103.2 at 3.802; 89.3 at 3.961; 108.8 at 3.988
+  three-site mean: 98.90 cm-1 at 3.936 A; three-site V0: 106.63 cm-1 at 3.962 A; exact v00: 109.75 at 3.825
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+  v00     : nv 7, N 120, E00 -90.452, dG(90) 2.154, B(238.15/296.15) -44.12/-25.04, WK1(296) 0.222; iso: B0 2775.5 MHz, nu_s 32.464, D0 90.452 (105 s)
+  V0_3site: nv 7, N 117, E00 -87.301, dG(90) 2.177, B(238.15/296.15) -38.66/-19.57, WK1(296) 0.240; iso: B0 2587.9 MHz, nu_s 32.298, D0 87.301 (129 s)
+  mean3   : nv 7, N 113, E00 -81.074, dG(90) 2.262, B(238.15/296.15) -36.73/-18.86, WK1(296) 0.210; iso: B0 2617.0 MHz, nu_s 29.832, D0 81.073 (153 s)
+  B12(238.15 K): full surface -47.65 (11x4 grid -47.65); v00 -44.12; difference -3.53 cm3/mol
+  B12(253.15 K): full surface -41.44 (11x4 grid -41.44); v00 -38.17; difference -3.27 cm3/mol
+  B12(273.15 K): full surface -34.44 (11x4 grid -34.44); v00 -31.44; difference -3.00 cm3/mol
+  B12(296.15 K): full surface -27.78 (11x4 grid -27.78); v00 -25.04; difference -2.74 cm3/mol
+  anchor sapt0/aug-cc-pvtz: site depths 106.1 92.0 101.0 cm-1 (+2.9% +3.0% -7.2% vs CCSD(T) surface)
+  anchor sapt2/aug-cc-pvtz: site depths 104.9 82.3 94.6 cm-1 (+1.7% -7.8% -13.1% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pvtz: site depths 114.7 96.9 104.4 cm-1 (+11.1% +8.6% -4.1% vs CCSD(T) surface)
+  anchor sapt2+(3)/aug-cc-pvtz: site depths 102.0 81.9 95.7 cm-1 (-1.1% -8.2% -12.0% vs CCSD(T) surface)
+  anchor sapt2+3/aug-cc-pvtz: site depths 101.5 84.8 102.1 cm-1 (-1.6% -5.0% -6.2% vs CCSD(T) surface)
+  anchor ccsd(t)/aug-cc-pvtz: site depths 87.2 74.3 94.1 cm-1 (-15.5% -16.8% -13.5% vs CCSD(T) surface)
+  anchor sapt0/aug-cc-pvqz: site depths 117.0 102.0 110.9 cm-1 (+13.5% +14.2% +1.9% vs CCSD(T) surface)
+  anchor sapt2/aug-cc-pvqz: site depths 117.5 92.9 105.1 cm-1 (+13.9% +4.0% -3.5% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pvqz: site depths 130.0 110.7 116.3 cm-1 (+26.0% +24.0% +6.9% vs CCSD(T) surface)
+  anchor sapt2+(3)/aug-cc-pvqz: site depths 113.1 91.3 104.7 cm-1 (+9.6% +2.2% -3.8% vs CCSD(T) surface)
+  anchor sapt2+3/aug-cc-pvqz: site depths 113.0 95.5 112.8 cm-1 (+9.6% +7.0% +3.7% vs CCSD(T) surface)
+Ne: angular fit rms <= 4.67e+01 cm-1; v00: 43.77 cm-1 (5.427 meV) at 3.607 A (6.817 a0); C6t = 120339.9 cm-1 A^6
+  sites (cm-1 at A): 36.9 at 3.656; 32.2 at 3.791; 44.1 at 3.764
+  three-site mean: 37.44 cm-1 at 3.746 A; three-site V0: 42.44 cm-1 at 3.748 A; exact v00: 43.77 at 3.607
+  v00     : nv 4, N 32, E00 -29.664, dG(90) 3.630, B(238.15/296.15) 7.68/12.30, WK1(296) 0.151; iso: B0 3871.9 MHz, nu_s 19.193, D0 29.636 (169 s)
+  V0_3site: nv 4, N 32, E00 -28.276, dG(90) 3.602, B(238.15/296.15) 12.95/17.51, WK1(296) 0.169; iso: B0 3588.9 MHz, nu_s 18.877, D0 28.248 (181 s)
+  mean3   : nv 3, N 30, E00 -24.880, dG(90) 3.687, B(238.15/296.15) 12.87/16.97, WK1(296) 0.148; iso: B0 3575.3 MHz, nu_s 16.705, D0 24.855 (193 s)
+  B12(238.15 K): full surface 6.12 (11x4 grid 6.12); v00 7.70; difference -1.57 cm3/mol
+  B12(253.15 K): full surface 7.63 (11x4 grid 7.63); v00 9.13; difference -1.51 cm3/mol
+  B12(273.15 K): full surface 9.33 (11x4 grid 9.33); v00 10.76; difference -1.43 cm3/mol
+  B12(296.15 K): full surface 10.95 (11x4 grid 10.95); v00 12.31; difference -1.35 cm3/mol
+  anchor sapt0/aug-cc-pvqz: site depths 29.4 29.2 35.9 cm-1 (-20.2% -9.3% -18.5% vs CCSD(T) surface)
+  anchor sapt2/aug-cc-pvqz: site depths 27.4 23.8 31.5 cm-1 (-25.8% -26.2% -28.5% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pvqz: site depths 39.5 38.0 45.0 cm-1 (+7.1% +18.0% +2.0% vs CCSD(T) surface)
+  anchor sapt2+(3)/aug-cc-pvqz: site depths 34.3 31.2 40.9 cm-1 (-7.2% -3.2% -7.2% vs CCSD(T) surface)
+  anchor sapt2+3/aug-cc-pvqz: site depths 34.4 31.8 42.3 cm-1 (-6.8% -1.2% -4.1% vs CCSD(T) surface)
+  anchor ccsd(t)/aug-cc-pvqz: site depths 31.3 29.4 41.5 cm-1 (-15.2% -8.7% -6.0% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pv5z: site depths 44.2 40.5 47.5 cm-1 (+19.7% +25.8% +7.7% vs CCSD(T) surface)
+Kr: angular fit rms <= 3.90e+01 cm-1; v00: 133.94 cm-1 (16.606 meV) at 3.940 A (7.445 a0); C6t = 547481.5 cm-1 A^6
+  sites (cm-1 at A): 133.3 at 3.884; 112.2 at 4.063; 131.0 at 4.108
+  three-site mean: 122.95 cm-1 at 4.042 A; three-site V0: 129.83 cm-1 at 4.076 A; exact v00: 133.94 at 3.940
+  v00     : nv 9, N 182, E00 -114.771, dG(90) 1.759, B(238.15/296.15) -73.69/-45.97, WK1(296) 0.232; iso: B0 2225.8 MHz, nu_s 33.498, D0 114.772 (227 s)
+  V0_3site: nv 8, N 179, E00 -110.709, dG(90) 1.778, B(238.15/296.15) -67.77/-40.14, WK1(296) 0.247; iso: B0 2079.5 MHz, nu_s 33.269, D0 110.709 (257 s)
+  mean3   : nv 8, N 173, E00 -105.041, dG(90) 1.857, B(238.15/296.15) -65.97/-39.69, WK1(296) 0.219; iso: B0 2113.0 MHz, nu_s 31.227, D0 105.042 (287 s)
+  B12(238.15 K): full surface -78.42 (11x4 grid -78.42); v00 -73.69; difference -4.73 cm3/mol
+  B12(253.15 K): full surface -69.34 (11x4 grid -69.34); v00 -65.00; difference -4.34 cm3/mol
+  B12(273.15 K): full surface -59.16 (11x4 grid -59.16); v00 -55.23; difference -3.93 cm3/mol
+  B12(296.15 K): full surface -49.53 (11x4 grid -49.53); v00 -45.97; difference -3.56 cm3/mol
+  anchor sapt0/aug-cc-pvtz: site depths 140.0 114.4 123.4 cm-1 (+5.0% +1.9% -5.8% vs CCSD(T) surface)
+  anchor sapt2/aug-cc-pvtz: site depths 139.5 104.4 116.2 cm-1 (+4.7% -7.0% -11.3% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pvtz: site depths 149.4 120.0 126.3 cm-1 (+12.1% +6.9% -3.6% vs CCSD(T) surface)
+  anchor sapt2+(3)/aug-cc-pvtz: site depths 133.2 101.3 115.4 cm-1 (-0.0% -9.8% -11.9% vs CCSD(T) surface)
+  anchor sapt2+3/aug-cc-pvtz: site depths 132.0 105.7 124.9 cm-1 (-1.0% -5.8% -4.7% vs CCSD(T) surface)
+  anchor ccsd(t)/aug-cc-pvtz: site depths 111.9 91.7 113.5 cm-1 (-16.0% -18.3% -13.3% vs CCSD(T) surface)
+  anchor sapt0/aug-cc-pvqz: site depths 155.7 129.2 135.2 cm-1 (+16.8% +15.1% +3.2% vs CCSD(T) surface)
+  anchor sapt2/aug-cc-pvqz: site depths 157.3 119.8 129.9 cm-1 (+18.0% +6.8% -0.8% vs CCSD(T) surface)
+  anchor sapt2+/aug-cc-pvqz: site depths 170.6 139.5 140.8 cm-1 (+28.0% +24.3% +7.5% vs CCSD(T) surface)
+  anchor sapt2+(3)/aug-cc-pvqz: site depths 147.8 114.6 126.2 cm-1 (+10.9% +2.1% -3.7% vs CCSD(T) surface)
+  anchor sapt2+3/aug-cc-pvqz: site depths 147.3 121.3 137.8 cm-1 (+10.5% +8.0% +5.2% vs CCSD(T) surface)
+done in 290 s

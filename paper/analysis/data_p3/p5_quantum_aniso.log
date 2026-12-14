@@ -1,0 +1,15 @@
+Ar: B 9.944 C 6.228 cm-1, d 0.0659 A; 296.15 K: Bcl_an -27.78; radial 0.2276 orbital 0.0018 rotB 0.0621 rotC 0.0443; trans 0.2293 rot 0.1065 total 0.3358 cm3/mol (24 s)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+  check (isotropic about N): rot/trans 0.02037, expected 0.02037; rotC 1.8e-16; trans 0.2232 vs B_1 0.2232
+  check l <= 8: trans 0.2293 rot 0.1064; 60x24, dR 0.005: trans 0.2293 rot 0.1065, Bcl_an -27.779 (164 s)
+Ne: B 9.944 C 6.228 cm-1, d 0.0659 A; 296.15 K: Bcl_an 10.95; radial 0.1531 orbital 0.0016 rotB 0.0348 rotC 0.0246; trans 0.1547 rot 0.0593 total 0.2140 cm3/mol (188 s)
+Kr: B 9.944 C 6.228 cm-1, d 0.0659 A; 296.15 K: Bcl_an -49.53; radial 0.2386 orbital 0.0016 rotB 0.0737 rotC 0.0533; trans 0.2402 rot 0.1270 total 0.3673 cm3/mol (208 s)
+He: B 10.053 C 6.297 cm-1, d 0.0655 A; 296.15 K: Bcl_an 19.82; radial 0.2990 orbital 0.0042 rotB 0.0296 rotC 0.0193; trans 0.3031 rot 0.0489 total 0.3520 cm3/mol (238 s)
+He 100.00: an 4.35, trans 1.515, rot 0.340 238.15: an 18.47, trans 0.410, rot 0.070 296.15: an 19.82, trans 0.303, rot 0.049
+Ne 100.00: an -36.45, trans 1.034, rot 0.536 238.15: an 6.12, trans 0.217, rot 0.087 296.15: an 10.95, trans 0.155, rot 0.059
+Ar 100.00: an -252.53, trans 3.346, rot 2.154 238.15: an -47.65, trans 0.356, rot 0.174 296.15: an -27.78, trans 0.229, rot 0.106
+Kr 100.00: an -404.63, trans 4.577, rot 3.253 238.15: an -78.42, trans 0.386, rot 0.214 296.15: an -49.53, trans 0.240, rot 0.127
+done (238 s)

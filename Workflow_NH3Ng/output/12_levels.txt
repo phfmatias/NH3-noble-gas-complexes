@@ -1,0 +1,149 @@
+==============================================================================
+ 12 - ROVIBRATIONAL LEVELS BY DVR FOR ALL J, AND THE QUASIBOUND LEVELS
+==============================================================================
+
+--- 1. DVR (DVRKing) x LEVEL (student) with the ILJ parameters of the LEVEL inputs ---
+  He (mu = 3.240906 u): J=0 DVR -4.8181
+     LEVEL J=0         -3.7641
+     LEVEL J=1         -3.2563
+     max|DVR - LEVEL|: J=0 1.1e+00, J=1 1.0e+00 cm^-1 (LEVEL printed with 4 decimals); levels: J=0 1/1, J=1 1/1
+     with the student's LEVEL grid (RMIN = 3.15 A, RMAX = 20 A): J=0 -3.7641 ; max|DVR - LEVEL| = 3.6e-05 ; V(3.15 A) = 30.7 cm^-1
+     with the LEVEL grid: J=1 -3.2563 ; E(0,1) - E(0,0) = 0.5078 cm^-1 (LEVEL: 0.5078)
+  [CTRL ] He: with the correct grid the DVR does NOT reproduce LEVEL (difference > 0.1 cm^-1)   1.054 cm^-1
+  [ OK  ] He: with RMIN = 3.15 A (hard wall where V = 31 cm^-1) the DVR reproduces LEVEL in all decimals   3.6e-05
+  (i) He: the student's LEVEL truncated the grid inside the region the wave function occupies: the level rises 1.054 cm^-1
+  Ne (mu = 9.235919 u): J=0 DVR -26.8444 -9.1452 -1.4502 -0.0007
+     LEVEL J=0         -26.4386 -8.7024 -1.2816
+     LEVEL J=1         -26.1956 -8.5169 -1.1712
+     max|DVR - LEVEL|: J=0 4.4e-01, J=1 4.4e-01 cm^-1 (LEVEL printed with 4 decimals); levels: J=0 4/3, J=1 3/3
+     with the student's LEVEL grid (RMIN = 3.15 A, RMAX = 20 A): J=0 -26.4386 -8.7024 -1.2816 ; max|DVR - LEVEL| = 4.2e-05 ; V(3.15 A) = 62.5 cm^-1
+     with the LEVEL grid: J=1 -26.1956 -8.5169 -1.1712 ; E(0,1) - E(0,0) = 0.2430 cm^-1 (LEVEL: 0.2430)
+  [CTRL ] Ne: with the correct grid the DVR does NOT reproduce LEVEL (difference > 0.1 cm^-1)   0.443 cm^-1
+  [ OK  ] Ne: with RMIN = 3.15 A (hard wall where V = 62 cm^-1) the DVR reproduces LEVEL in all decimals   4.2e-05
+  (i) Ne: the student's LEVEL truncated the grid inside the region the wave function occupies: the level rises 0.406 cm^-1
+  Ar (mu = 11.940195 u): J=0 DVR -87.8202 -56.7090 -33.1499 -16.7096 -6.6310 -1.6679 -0.1112
+     LEVEL J=0         -87.8202 -56.7090 -33.1499 -16.7096 -6.6310 -1.6679 -0.1112
+     LEVEL J=1         -87.6391 -56.5450 -33.0055 -16.5879 -6.5359 -1.6038 -0.0835
+     max|DVR - LEVEL|: J=0 4.0e-05, J=1 4.6e-05 cm^-1 (LEVEL printed with 4 decimals); levels: J=0 7/7, J=1 7/7
+  [ OK  ] Ar: DVR reproduces the student's LEVEL to 1e-4 cm^-1 (the rounding of fort.7), J = 0 and 1
+  Kr (mu = 14.153953 u): J=0 DVR -115.2243 -82.8432 -56.3558 -35.5854 -20.2492 -9.8820 -3.7557 -0.8708 -0.0418
+     LEVEL J=0         -115.2243 -82.8432 -56.3558 -35.5854 -20.2492 -9.8820 -3.7557 -0.8708 -0.0418
+     LEVEL J=1         -115.0787 -82.7081 -56.2322 -35.4747 -20.1532 -9.8027 -3.6952 -0.8315 -0.0269
+     max|DVR - LEVEL|: J=0 4.4e-05, J=1 4.3e-05 cm^-1 (LEVEL printed with 4 decimals); levels: J=0 9/9, J=1 9/9
+  [ OK  ] Kr: DVR reproduces the student's LEVEL to 1e-4 cm^-1 (the rounding of fort.7), J = 0 and 1
+
+--- 2. DVR convergence: grid (N) and box (Rmax) for the shallowest level of J = 0 ---
+  He: 1 levels; shallowest = -4.760123 cm^-1; |production (Rmax=60, N=1610) - reference (120 A, 4200)|: < 1e-10 (others), 2.5e-12 (shallowest)
+  [ OK  ] He: the production grid converges the levels (except the shallowest) to 1e-6 cm^-1 and the shallowest to 1 % of its binding   0.0e+00 ; 2.5e-12
+     short box (25 A): shallowest level off by 1.7e-12 cm^-1
+  Ne: 4 levels; shallowest = -0.011920 cm^-1; |production (Rmax=60, N=1610) - reference (120 A, 4200)|: < 1e-10 (others), 1.3e-05 (shallowest)
+  [ OK  ] Ne: the production grid converges the levels (except the shallowest) to 1e-6 cm^-1 and the shallowest to 1 % of its binding   3.9e-12 ; 1.3e-05
+     short box (25 A): shallowest level off by 5.4e-03 cm^-1
+  Ar: 7 levels; shallowest = -0.101526 cm^-1; |production (Rmax=60, N=1610) - reference (120 A, 4200)|: < 1e-10 (others), 2.2e-12 (shallowest)
+  [ OK  ] Ar: the production grid converges the levels (except the shallowest) to 1e-6 cm^-1 and the shallowest to 1 % of its binding   3.5e-12 ; 2.2e-12
+     short box (25 A): shallowest level off by 1.6e-04 cm^-1
+  Kr: 9 levels; shallowest = -0.035502 cm^-1; |production (Rmax=60, N=1610) - reference (120 A, 4200)|: < 1e-10 (others), 1.1e-08 (shallowest)
+  [ OK  ] Kr: the production grid converges the levels (except the shallowest) to 1e-6 cm^-1 and the shallowest to 1 % of its binding   2.2e-12 ; 1.1e-08
+     short box (25 A): shallowest level off by 2.1e-03 cm^-1
+
+--- 3. Levels for all J for the isotropic means (script 11) ---
+  He ILJ        :  1 vibrational levels at J=0; max bound J =   3;     4 (v,J) states,      16 with (2J+1); E(0,0) = -4.7601, E(0,1)-E(0,0) = 0.54718 cm^-1
+  He Ryd6       :  1 vibrational levels at J=0; max bound J =   3;     4 (v,J) states,      16 with (2J+1); E(0,0) = -4.7529, E(0,1)-E(0,0) = 0.54766 cm^-1
+  He spline     :  1 vibrational levels at J=0; max bound J =   3;     4 (v,J) states,      16 with (2J+1); E(0,0) = -4.7449, E(0,1)-E(0,0) = 0.54725 cm^-1
+  He V0_Legendre:  1 vibrational levels at J=0; max bound J =   4;     5 (v,J) states,      25 with (2J+1); E(0,0) = -6.1579, E(0,1)-E(0,0) = 0.57027 cm^-1
+     (12 s)
+     J=0, spline: -4.745
+     J=0, ILJ - spline: -0.015 ; Ryd6 - spline: -0.008
+  [ OK  ] He: ILJ and spline (both with a -C6/R^6 tail) give the same number of vibrational levels at J = 0   ILJ 1, spline 1, Ryd6 1
+  [ OK  ] He: Ryd6 and spline agree on the ground level to 0.5 % of the well (Ryd6 fits the points to 1e-2 meV)   -0.008 cm^-1
+  Ne ILJ        :  4 vibrational levels at J=0; max bound J =  15;    34 (v,J) states,     414 with (2J+1); E(0,0) = -29.2830, E(0,1)-E(0,0) = 0.25002 cm^-1
+  Ne Ryd6       :  3 vibrational levels at J=0; max bound J =  15;    33 (v,J) states,     413 with (2J+1); E(0,0) = -29.3338, E(0,1)-E(0,0) = 0.25013 cm^-1
+  Ne spline     :  4 vibrational levels at J=0; max bound J =  15;    34 (v,J) states,     414 with (2J+1); E(0,0) = -29.3359, E(0,1)-E(0,0) = 0.25006 cm^-1
+  Ne V0_Legendre:  4 vibrational levels at J=0; max bound J =  15;    35 (v,J) states,     417 with (2J+1); E(0,0) = -30.9383, E(0,1)-E(0,0) = 0.24526 cm^-1
+     (39 s)
+     J=0, spline: -29.336 -10.294 -1.761 -0.008
+     J=0, ILJ - spline: +0.053 -0.134 -0.113 ; Ryd6 - spline: +0.002 -0.013 +0.002
+  [ OK  ] Ne: ILJ and spline (both with a -C6/R^6 tail) give the same number of vibrational levels at J = 0   ILJ 4, spline 4, Ryd6 3
+  (i) Ne: Ryd6 (exponential tail) loses the shallowest level, bound by 0.0085 cm^-1 in the spline.
+  [ OK  ] Ne: Ryd6 and spline agree on the ground level to 0.5 % of the well (Ryd6 fits the points to 1e-2 meV)   0.002 cm^-1
+  Ar ILJ        :  7 vibrational levels at J=0; max bound J =  31;   120 (v,J) states,    2728 with (2J+1); E(0,0) = -87.4852, E(0,1)-E(0,0) = 0.18124 cm^-1
+  Ar Ryd6       :  7 vibrational levels at J=0; max bound J =  31;   118 (v,J) states,    2720 with (2J+1); E(0,0) = -88.2788, E(0,1)-E(0,0) = 0.18157 cm^-1
+  Ar spline     :  7 vibrational levels at J=0; max bound J =  31;   120 (v,J) states,    2728 with (2J+1); E(0,0) = -88.2797, E(0,1)-E(0,0) = 0.18154 cm^-1
+  Ar V0_Legendre:  7 vibrational levels at J=0; max bound J =  31;   121 (v,J) states,    2743 with (2J+1); E(0,0) = -88.7041, E(0,1)-E(0,0) = 0.17587 cm^-1
+     (77 s)
+     J=0, spline: -88.280 -56.435 -32.524 -16.081 -6.231 -1.522 -0.097
+     J=0, ILJ - spline: +0.794 +0.068 -0.329 -0.408 -0.268 -0.090 -0.004 ; Ryd6 - spline: +0.001 +0.005 -0.012 -0.007 +0.012 -0.008 +0.079
+  [ OK  ] Ar: ILJ and spline (both with a -C6/R^6 tail) give the same number of vibrational levels at J = 0   ILJ 7, spline 7, Ryd6 7
+  [ OK  ] Ar: Ryd6 and spline agree on the ground level to 0.5 % of the well (Ryd6 fits the points to 1e-2 meV)   0.001 cm^-1
+  Kr ILJ        :  9 vibrational levels at J=0; max bound J =  39;   190 (v,J) states,    5404 with (2J+1); E(0,0) = -114.6656, E(0,1)-E(0,0) = 0.14571 cm^-1
+  Kr Ryd6       :  8 vibrational levels at J=0; max bound J =  40;   188 (v,J) states,    5468 with (2J+1); E(0,0) = -116.1752, E(0,1)-E(0,0) = 0.14627 cm^-1
+  Kr spline     :  9 vibrational levels at J=0; max bound J =  40;   191 (v,J) states,    5485 with (2J+1); E(0,0) = -116.1768, E(0,1)-E(0,0) = 0.14625 cm^-1
+  Kr V0_Legendre:  9 vibrational levels at J=0; max bound J =  40;   193 (v,J) states,    5513 with (2J+1); E(0,0) = -113.9671, E(0,1)-E(0,0) = 0.14052 cm^-1
+     (95 s)
+     J=0, spline: -116.177 -82.742 -55.574 -34.496 -19.190 -9.096 -3.327 -0.727 -0.028
+     J=0, ILJ - spline: +1.511 +0.445 -0.286 -0.673 -0.742 -0.574 -0.311 -0.097 ; Ryd6 - spline: +0.002 +0.008 -0.002 -0.013 -0.002 +0.014 -0.012 +0.056
+  [ OK  ] Kr: ILJ and spline (both with a -C6/R^6 tail) give the same number of vibrational levels at J = 0   ILJ 9, spline 9, Ryd6 8
+  (i) Kr: Ryd6 (exponential tail) loses the shallowest level, bound by 0.0279 cm^-1 in the spline.
+  [ OK  ] Kr: Ryd6 and spline agree on the ground level to 0.5 % of the well (Ryd6 fits the points to 1e-2 meV)   0.002 cm^-1
+  [ OK  ] number of vibrational levels grows from 1 (He) to 9 (Kr), as in the article   {'He': 1, 'Ne': 4, 'Ar': 7, 'Kr': 9}
+
+--- 4. Quasibound levels: E > 0 behind the centrifugal barrier (potential: spline of the mean) ---
+  He: 2 quasibound levels (J from 4 to 5)
+      (time: 2 s)
+     J=  4 v=0  barrier 1.608 | WKB: E = 0.5170, Gamma = 8.40e-03 | phase: E = 0.4060, Gamma = 2.47e-03  | tau = 2.15e+03 ps
+     J=  5 v=0  barrier 2.904 | WKB: E = 2.8389, Gamma = 5.28e-01 | phase: E = nan, Gamma = nan (<= resolution) | tau = 1.01e+01 ps
+     resolved by the phase: 1 ; max |E_WKB - E_phase|/barrier = 0.069 ; log10(G_WKB/G_phase): 0.53 to 0.53
+  [ OK  ] He: WKB and phase agree on the position of the resolved quasibound levels (|dE| < 10 % of the barrier)
+  (i) He: with only one bound vibrational level, the WKB width differs from the phase one by a factor of 3.4; the phase one is used
+  Ne: 10 quasibound levels (J from 6 to 20)
+      (time: 9 s)
+     J=  6 v=2  barrier 0.727 | WKB: E = 0.5731, Gamma = 5.86e-02 | phase: E = nan, Gamma = nan (<= resolution) | tau = 9.07e+01 ps
+     J= 10 v=1  barrier 2.984 | WKB: E = 0.0142, Gamma = 1.40e-17 | phase: E = nan, Gamma = nan (<= resolution) | tau = 3.78e+17 ps
+     J= 11 v=1  barrier 3.891 | WKB: E = 1.9317, Gamma = 3.92e-04 | phase: E = 1.8830, Gamma = 2.73e-04  | tau = 1.94e+04 ps
+     J= 12 v=1  barrier 4.959 | WKB: E = 3.9401, Gamma = 5.87e-02 | phase: E = 3.8330, Gamma = 3.75e-02  | tau = 1.42e+02 ps
+     J= 13 v=1  barrier 6.200 | WKB: E = 5.9734, Gamma = 3.67e-01 | phase: E = nan, Gamma = nan (<= resolution) | tau = 1.45e+01 ps
+     J= 16 v=0  barrier 11.080 | WKB: E = 3.4529, Gamma = 9.42e-09 | phase: E = 3.3730, Gamma = 6.47e-09  | tau = 8.20e+08 ps
+     J= 17 v=0  barrier 13.132 | WKB: E = 7.3274, Gamma = 7.31e-05 | phase: E = 7.2218, Gamma = 5.80e-05  | tau = 9.15e+04 ps
+     J= 18 v=0  barrier 15.418 | WKB: E = 11.3542, Gamma = 6.40e-03 | phase: E = 11.2031, Gamma = 5.17e-03  | tau = 1.03e+03 ps
+     J= 19 v=0  barrier 17.954 | WKB: E = 15.5035, Gamma = 9.89e-02 | phase: E = 15.2660, Gamma = 7.19e-02  | tau = 7.39e+01 ps
+     J= 20 v=0  barrier 20.755 | WKB: E = 19.7245, Gamma = 4.82e-01 | phase: E = nan, Gamma = nan (<= resolution) | tau = 1.10e+01 ps
+     resolved by the phase: 5 ; max |E_WKB - E_phase|/barrier = 0.022 ; log10(G_WKB/G_phase): 0.09 to 0.20
+  [ OK  ] Ne: WKB and phase agree on the position of the resolved quasibound levels (|dE| < 10 % of the barrier)
+  [ OK  ] Ne: and on the width within a factor of 3 (WKB is approximate near the barrier top)   0.09 to 0.20
+  Ar: 39 quasibound levels (J from 3 to 43)
+      (time: 48 s)
+     J=  3 v=6  barrier 0.042 | WKB: E = 0.0401, Gamma = 1.35e-02 | phase: E = nan, Gamma = nan (<= resolution) | tau = 3.92e+02 ps
+     J= 13 v=4  barrier 2.356 | WKB: E = 1.6032, Gamma = 2.83e-03 | phase: E = 1.5798, Gamma = 2.16e-03  | tau = 2.46e+03 ps
+     J= 19 v=3  barrier 6.946 | WKB: E = 5.2192, Gamma = 3.73e-03 | phase: E = 5.1693, Gamma = 2.89e-03  | tau = 1.84e+03 ps
+     J= 23 v=2  barrier 11.977 | WKB: E = 5.3181, Gamma = 8.75e-09 | phase: E = 5.2750, Gamma = 7.07e-09  | tau = 7.51e+08 ps
+     J= 27 v=1  barrier 18.920 | WKB: E = 3.3240, Gamma = 3.84e-21 | phase: E = 3.2741, Gamma = 8.48e-15 (<= resolution) | tau = 1.38e+21 ps
+     J= 29 v=1  barrier 23.197 | WKB: E = 11.8023, Gamma = 4.63e-09 | phase: E = 11.7362, Gamma = 3.91e-09  | tau = 1.36e+09 ps
+     J= 32 v=1  barrier 30.722 | WKB: E = 25.1945, Gamma = 3.20e-03 | phase: E = 25.0681, Gamma = 2.66e-03  | tau = 2.00e+03 ps
+     J= 34 v=1  barrier 36.534 | WKB: E = 34.3797, Gamma = 2.00e-01 | phase: E = 34.1206, Gamma = 1.51e-01  | tau = 3.51e+01 ps
+     J= 37 v=0  barrier 46.548 | WKB: E = 33.3861, Gamma = 6.70e-06 | phase: E = 33.2681, Gamma = 6.03e-06  | tau = 8.81e+05 ps
+     J= 41 v=0  barrier 62.579 | WKB: E = 58.3518, Gamma = 1.02e-01 | phase: E = 58.0568, Gamma = 8.41e-02  | tau = 6.31e+01 ps
+     resolved by the phase: 24 ; max |E_WKB - E_phase|/barrier = 0.012 ; log10(G_WKB/G_phase): -0.06 to 0.14
+  [ OK  ] Ar: WKB and phase agree on the position of the resolved quasibound levels (|dE| < 10 % of the barrier)
+  [ OK  ] Ar: and on the width within a factor of 3 (WKB is approximate near the barrier top)   -0.06 to 0.14
+  Kr: 63 quasibound levels (J from 2 to 56)
+      (time: 82 s)
+     J=  2 v=8  barrier 0.009 | WKB: E = 0.0068, Gamma = 4.12e-03 | phase: E = nan, Gamma = nan (<= resolution) | tau = 1.29e+03 ps
+     J= 18 v=5  barrier 3.857 | WKB: E = 3.0913, Gamma = 8.70e-03 | phase: E = 3.0572, Gamma = 6.61e-03  | tau = 8.04e+02 ps
+     J= 26 v=3  barrier 11.057 | WKB: E = 2.5065, Gamma = 1.32e-17 | phase: E = 2.4814, Gamma = 5.09e-15 (<= resolution) | tau = 4.02e+17 ps
+     J= 31 v=3  barrier 18.286 | WKB: E = 16.1735, Gamma = 2.65e-02 | phase: E = 16.0705, Gamma = 2.04e-02  | tau = 2.60e+02 ps
+     J= 36 v=1  barrier 28.026 | WKB: E = 4.3673, Gamma = 7.45e-30 | phase: E = 4.3220, Gamma = 1.24e-14 (<= resolution) | tau = 7.13e+29 ps
+     J= 39 v=2  barrier 35.220 | WKB: E = 33.5755, Gamma = 2.09e-01 | phase: E = 33.3573, Gamma = 1.55e-01  | tau = 3.43e+01 ps
+     J= 42 v=1  barrier 43.521 | WKB: E = 33.2204, Gamma = 2.00e-05 | phase: E = 33.1301, Gamma = 1.84e-05  | tau = 2.89e+05 ps
+     J= 46 v=0  barrier 56.458 | WKB: E = 35.0939, Gamma = 2.91e-10 | phase: E = 35.0111, Gamma = 2.87e-10  | tau = 1.85e+10 ps
+     J= 50 v=0  barrier 71.747 | WKB: E = 60.3112, Gamma = 2.20e-04 | phase: E = 60.1783, Gamma = 2.14e-04  | tau = 2.48e+04 ps
+     resolved by the phase: 37 ; max |E_WKB - E_phase|/barrier = 0.011 ; log10(G_WKB/G_phase): -0.02 to 0.15
+  [ OK  ] Kr: WKB and phase agree on the position of the resolved quasibound levels (|dE| < 10 % of the barrier)
+  [ OK  ] Kr: and on the width within a factor of 3 (WKB is approximate near the barrier top)   -0.02 to 0.15
+  (i) Long-lived quasibound levels (Gamma << kT/h) count as complexes at equilibrium: script 14 measures their weight.
+
+--- 5. Writing data/levels.json ---
+  [ OK  ] data/levels.json written
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 27 checks OK, 0 failures.   (418 s)
+------------------------------------------------------------------------------

@@ -1,0 +1,64 @@
+A. validation against the published values
+  Kr SAPT0/aQZ mean: De = 16.7713 meV (paper 16.7713); E(0,0) = -116.1768 (paper -116.1768); N = 191 (191); dG(90) = 1.7113 (1.711)
+  Ar SAPT0/aQZ: B12(296.15) mean = -24.18 (paper -24.18); V0 = -22.57 (paper -22.57)
+  validation OK (37 s)
+B. single selection rule: SAPT curves in the largest basis set of each gas
+  He sapt0     aug-cc-pv5z: mean   1.639 meV at 3.800 A (-33.1%); V0   1.927 meV at 3.782 A (-21.3%)
+  He sapt2     aug-cc-pv5z: mean   1.364 meV at 3.902 A (-44.3%); V0   1.722 meV at 3.841 A (-29.7%)
+  He sapt2+    aug-cc-pv5z: mean   2.011 meV at 3.763 A (-17.9%); V0   2.449 meV at 3.727 A ( -0.0%)
+  He sapt2+(3) aug-cc-pv5z: mean   1.848 meV at 3.808 A (-24.6%); V0   2.287 meV at 3.761 A ( -6.7%)
+  He sapt2+3   aug-cc-pv5z: mean   1.883 meV at 3.796 A (-23.1%); V0   2.353 meV at 3.744 A ( -4.0%)
+    rule on the mean selects sapt2+
+    rule on the V0 selects sapt2+
+  Ne sapt2+    aug-cc-pv5z: mean   5.377 meV at 3.660 A ( -3.1%); V0   5.731 meV at 3.698 A ( +3.3%)
+    rule on the mean selects sapt2+
+    rule on the V0 selects sapt2+
+  Ar sapt0     aug-cc-pvqz: mean  13.297 meV at 3.862 A ( -2.2%); V0  13.673 meV at 3.916 A ( +0.5%)
+  Ar sapt2     aug-cc-pvqz: mean  12.637 meV at 3.893 A ( -7.1%); V0  13.098 meV at 3.944 A ( -3.7%)
+  Ar sapt2+    aug-cc-pvqz: mean  14.299 meV at 3.846 A ( +5.1%); V0  14.464 meV at 3.905 A ( +6.4%)
+  Ar sapt2+(3) aug-cc-pvqz: mean  12.449 meV at 3.919 A ( -8.5%); V0  13.000 meV at 3.959 A ( -4.4%)
+  Ar sapt2+3   aug-cc-pvqz: mean  13.037 meV at 3.890 A ( -4.1%); V0  13.837 meV at 3.923 A ( +1.7%)
+    rule on the mean selects sapt0
+    rule on the V0 selects sapt0
+  Kr sapt0     aug-cc-pvqz: mean  16.771 meV at 3.970 A ( -5.2%); V0  16.891 meV at 4.034 A ( -4.6%)
+  Kr sapt2     aug-cc-pvqz: mean  16.166 meV at 3.995 A ( -8.7%); V0  16.403 meV at 4.056 A ( -7.3%)
+  Kr sapt2+    aug-cc-pvqz: mean  17.913 meV at 3.953 A ( +1.2%); V0  17.748 meV at 4.024 A ( +0.3%)
+  Kr sapt2+(3) aug-cc-pvqz: mean  15.535 meV at 4.031 A (-12.2%); V0  15.881 meV at 4.082 A (-10.3%)
+  Kr sapt2+3   aug-cc-pvqz: mean  16.402 meV at 3.996 A ( -7.3%); V0  17.085 meV at 4.038 A ( -3.5%)
+    rule on the mean selects sapt2+
+    rule on the V0 selects sapt2+
+C. both isotropic potentials of the selected levels (and SAPT0/aQZ of Kr)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+  He sapt2+/aug-cc-pv5z mean: De 2.011 meV, Rm 3.763, nv 1, N 4, Jmax 3, E00 -4.7449, dE10 nan, dG(90) 4.898, B(296.15) 24.32 (49 s)
+  He sapt2+/aug-cc-pv5z V0  : De 2.449 meV, Rm 3.727, nv 1, N 5, Jmax 4, E00 -6.1619, dE10 nan, dG(90) 4.563, B(296.15) 23.60 (86 s)
+DVRKing\DVRKing\virial.py:123: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)[0]
+  Ne sapt2+/aug-cc-pv5z mean: De 5.377 meV, Rm 3.660, nv 4, N 34, Jmax 15, E00 -29.3359, dE10 19.041, dG(90) 3.545, B(296.15) 13.92 (173 s)
+  Ne sapt2+/aug-cc-pv5z V0  : De 5.731 meV, Rm 3.698, nv 4, N 34, Jmax 15, E00 -31.1227, dE10 20.327, dG(90) 3.528, B(296.15) 14.55 (195 s)
+  Ar sapt0/aug-cc-pvqz mean: De 13.297 meV, Rm 3.862, nv 7, N 120, Jmax 31, E00 -88.2797, dE10 31.844, dG(90) 2.167, B(296.15) -24.18 (246 s)
+  Ar sapt0/aug-cc-pvqz V0  : De 13.673 meV, Rm 3.916, nv 7, N 120, Jmax 31, E00 -90.4165, dE10 33.177, dG(90) 2.145, B(296.15) -22.57 (270 s)
+  Kr sapt2+/aug-cc-pvqz mean: De 17.913 meV, Rm 3.953, nv 9, N 197, Jmax 41, E00 -124.5475, dE10 35.103, dG(90) 1.620, B(296.15) -54.04 (327 s)
+  Kr sapt2+/aug-cc-pvqz V0  : De 17.748 meV, Rm 4.024, nv 9, N 192, Jmax 41, E00 -122.7672, dE10 35.717, dG(90) 1.640, B(296.15) -49.11 (354 s)
+  Kr sapt0/aug-cc-pvqz mean: De 16.771 meV, Rm 3.970, nv 9, N 191, Jmax 40, E00 -116.1768, dE10 33.435, dG(90) 1.711, B(296.15) -48.99 (412 s)
+  Kr sapt0/aug-cc-pvqz V0  : De 16.891 meV, Rm 4.034, nv 9, N 187, Jmax 40, E00 -116.5574, dE10 34.312, dG(90) 1.712, B(296.15) -46.02 (437 s)
+D. isotopic masses (14NH3, 4He, 20Ne, 40Ar, 84Kr): B0, first stretch spacing, D0
+  He sapt2+/aug-cc-pv5z mean: B0 = 8203.4 MHz, nu_s = - cm-1, D0 = 4.745 cm-1
+  He sapt2+/aug-cc-pv5z V0  : B0 = 8611.2 MHz, nu_s = - cm-1, D0 = 6.162 cm-1
+  Ne sapt2+/aug-cc-pv5z mean: B0 = 3764.1 MHz, nu_s = 19.058 cm-1, D0 = 29.308 cm-1
+  Ne sapt2+/aug-cc-pv5z V0  : B0 = 3698.4 MHz, nu_s = 20.345 cm-1, D0 = 31.093 cm-1
+  Ar sapt0/aug-cc-pvqz mean: B0 = 2721.4 MHz, nu_s = 31.845 cm-1, D0 = 88.279 cm-1
+  Ar sapt0/aug-cc-pvqz V0  : B0 = 2648.8 MHz, nu_s = 33.178 cm-1, D0 = 90.416 cm-1
+  Kr sapt2+/aug-cc-pvqz mean: B0 = 2213.9 MHz, nu_s = 35.102 cm-1, D0 = 124.548 cm-1
+  Kr sapt2+/aug-cc-pvqz V0  : B0 = 2137.2 MHz, nu_s = 35.717 cm-1, D0 = 122.768 cm-1
+  Kr sapt0/aug-cc-pvqz mean: B0 = 2192.2 MHz, nu_s = 33.434 cm-1, D0 = 116.177 cm-1
+  Kr sapt0/aug-cc-pvqz V0  : B0 = 2123.6 MHz, nu_s = 34.311 cm-1, D0 = 116.558 cm-1
+done in 573 s; wrote paper\analysis\data_p3\p3_results.json

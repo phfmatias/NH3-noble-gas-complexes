@@ -1,0 +1,220 @@
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+DVRKing\DVRKing\virial.py:123: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)[0]
+==============================================================================
+ 15 - CROSS SECOND VIRIAL COEFFICIENT B12(T)
+==============================================================================
+
+--- 1. Figure 10(a) (NH3-Ar) redone with exact integration and the student's parameters ---
+  ILJ                    exact:  -44.281  -38.263  -31.461  -24.975
+  Ryd 6                  exact:  -41.666  -35.808  -29.192  -22.890
+  LJ (fit of the mean)   exact:  -52.263  -45.792  -38.453  -31.434
+  LJ (mean of the sites) exact:  -55.499  -48.822  -41.258  -34.027
+  article LJ                  -48.366  -42.022  -34.828  -27.942
+  article LJ (MC)             -48.028  -41.538  -34.657  -27.907
+  article ILJ                 -40.413  -34.532  -27.878  -21.526
+  article ILJ (MC)            -42.245  -36.061  -29.598  -23.238
+  article Ryd 6               -41.258  -35.345  -28.652  -22.256
+  article Ryd 6 (MC)          -40.915  -34.829  -28.472  -22.216
+  |exact - article|: ILJ quadrature 3.868 ; ILJ MC 2.202 ; Ryd6 quadrature 0.634 cm^3/mol
+  article ILJ - exact: +3.868 +3.731 +3.583 +3.449 cm^3/mol
+  [ OK  ] Ryd6: the article's quadrature reproduces the exact integral to 1 cm^3/mol   0.634
+  [ OK  ] ILJ: the article's quadrature lies above the exact integral of the same ILJ by more than 1 cm^3/mol at all T (error of the region scheme; section 8)   3.45 to 3.87
+  [CTRL ] ILJ: the student's Monte Carlo is off by more than 1 cm^3/mol (the bias of n-1 terms + noise)   2.202
+  article's LJ vs exact LJ: fit of the mean 3.897 ; mean of the sites 7.133
+  (i) The article's 'LJ' is the most negative of the three because the fitted LJ deepens the tail (large C6 = 4 eps s^6), not because it is better: it is the worst fit to the points (script 11).
+
+--- 2. The 'Pirani' values of Figure 10(b): classical ILJ with eps = 13.60 meV, Rm = 3.83 A ---
+  best beta = 10.75 : B = -40.13 -34.35 -27.76 -21.45 (article: -39.63 -34.30 -28.30 -21.97) ; max |diff| = 0.543
+  beta = 9 (the value 'for noble gases' quoted in the article): -44.95 -38.95 -32.11 -25.57
+  [ OK  ] the 'Pirani' points are the classical B of an isotropic ILJ with Pirani's parameters (to 1 cm^3/mol)   beta = 10.75
+
+--- 3. Classical B12 (cm^3/mol) of the curated isotropic means ---
+  He:  T =    50.00    75.00   100.00   150.00   200.00   238.15   253.15   273.15   296.15   400.00   500.00   700.00  1000.00
+     spline    -15.47     3.40    11.77    19.09    22.12    23.33    23.66    24.02    24.32    24.96    25.02    24.61    23.73
+     ILJ       -15.24     3.56    11.89    19.17    22.18    23.38    23.71    24.06    24.36    24.99    25.04    24.63    23.74
+     Ryd6      -13.65     4.57    12.59    19.53    22.35    23.44    23.74    24.04    24.30    24.77    24.70    24.11    23.04
+     V0        -23.10    -0.90     8.84    17.36    20.93    22.38    22.78    23.22    23.60    24.47    24.65    24.37    23.58
+     wall below 3.20 A (V = 26.9 cm^-1): ILJ used
+     used (ILJ)                               V(2.8 A) =      307 cm^-1 ; B(100, 296, 1000 K) =    11.77    24.32    23.73
+     exponential (b = 8.77 A^-1)              V(2.8 A) =      899 cm^-1 ; B(100, 296, 1000 K) =    12.50    26.53    28.23
+  [CTRL ] He: the ill-conditioned exponential (b = 8.8 A^-1) would give B(296 K) more than 5 % different   9.1 %
+     graft sapt2+ aug-cc-pvtz (from 2.8 A)    V(2.8 A) =      303 cm^-1 ; B(100, 296, 1000 K) =    11.85    24.33    23.47
+  [ OK  ] He: the wall used agrees with the graft sapt2+ aug-cc-pvtz (from 2.8 A) to 1 % in B(296 K)   0.03 %
+     graft sapt2+ aug-cc-pvqz (from 3.0 A)    V(2.8 A) =      308 cm^-1 ; B(100, 296, 1000 K) =    11.76    24.35    24.08
+  [ OK  ] He: the wall used agrees with the graft sapt2+ aug-cc-pvqz (from 3.0 A) to 1 % in B(296 K)   0.08 %
+     B_WK1(296 K): wall used 0.323 vs exponential 0.603 cm^3/mol
+     Boyle temperature (B = 0, spline): 70 K
+  Ne:  T =    50.00    75.00   100.00   150.00   200.00   238.15   253.15   273.15   296.15   400.00   500.00   700.00  1000.00
+     spline   -131.18   -60.59   -31.76    -6.72     4.33     9.24    10.69    12.35    13.92    18.41    20.62    22.66    23.59
+     ILJ      -132.62   -61.53   -32.45    -7.17     4.00     8.96    10.43    12.11    13.70    18.25    20.49    22.57    23.52
+     Ryd6     -127.17   -57.96   -29.83    -5.51     5.16     9.86    11.26    12.84    14.34    18.58    20.63    22.44    23.15
+     V0       -139.82   -63.59   -32.99    -6.73     4.73     9.77    11.26    12.95    14.55    19.08    21.28    23.26    24.11
+     wall below 3.20 A (V = 27.1 cm^-1): ILJ used
+     used (ILJ)                               V(2.8 A) =      613 cm^-1 ; B(100, 296, 1000 K) =   -31.76    13.92    23.59
+     exponential (b = 16.37 A^-1)             V(2.8 A) =    18918 cm^-1 ; B(100, 296, 1000 K) =   -31.01    16.43    29.23
+  [CTRL ] Ne: the ill-conditioned exponential (b = 16.4 A^-1) would give B(296 K) more than 5 % different   18.0 %
+     graft sapt2+ aug-cc-pvtz (from 2.8 A)    V(2.8 A) =      605 cm^-1 ; B(100, 296, 1000 K) =   -31.65    14.06    23.51
+  [ OK  ] Ne: the wall used agrees with the graft sapt2+ aug-cc-pvtz (from 2.8 A) to 1 % in B(296 K)   0.99 %
+     B_WK1(296 K): wall used 0.165 vs exponential 0.437 cm^3/mol
+     Boyle temperature (B = 0, spline): 180 K
+  Ar:  T =    50.00    75.00   100.00   150.00   200.00   238.15   253.15   273.15   296.15   400.00   500.00   700.00  1000.00
+     spline  -1033.49  -407.79  -233.84  -111.16   -63.54   -43.30   -37.35   -30.61   -24.18    -5.63     4.06    14.19    20.90
+     ILJ     -1024.88  -407.23  -234.19  -111.66   -63.98   -43.70   -37.73   -30.97   -24.53    -5.94     3.74    13.79    20.35
+     Ryd6    -1020.87  -399.39  -227.55  -106.98   -60.42   -40.70   -34.90   -28.36   -22.12    -4.18     5.12    14.72    20.89
+     V0      -1099.25  -423.78  -240.12  -112.21   -63.00   -42.18   -36.06   -29.15   -22.57    -3.65     6.16    16.29    22.86
+     wall below 3.20 A (V = 313.4 cm^-1): exponential used
+     used (exponential)                       V(2.8 A) =     4289 cm^-1 ; B(100, 296, 1000 K) =  -233.84   -24.18    20.90
+     ILJ                                      V(2.8 A) =     2597 cm^-1 ; B(100, 296, 1000 K) =  -233.84   -24.21    20.45
+  [ OK  ] Ar: at 296 K B does not depend on the wall (exponential vs ILJ, < 1 %)   0.12 %
+     graft sapt0 aug-cc-pvtz (from 3.0 A)     V(2.8 A) =     2484 cm^-1 ; B(100, 296, 1000 K) =  -233.84   -24.21    20.39
+  [ OK  ] Ar: the wall used agrees with the graft sapt0 aug-cc-pvtz (from 3.0 A) to 1 % in B(296 K)   0.12 %
+     Boyle temperature (B = 0, spline): 458 K
+  Kr:  T =    50.00    75.00   100.00   150.00   200.00   238.15   253.15   273.15   296.15   400.00   500.00   700.00  1000.00
+     spline  -2226.99  -734.95  -397.53  -185.42  -109.30   -78.01   -68.91   -58.68   -48.99   -21.31    -7.01     7.87    17.74
+     ILJ     -2186.23  -732.75  -398.83  -187.14  -110.75   -79.28   -70.11   -59.81   -50.05   -22.11    -7.67     7.37    17.32
+     Ryd6    -2209.54  -723.40  -388.88  -179.66  -104.99   -74.39   -65.51   -55.53   -46.09   -19.17    -5.32     9.02    18.43
+     V0      -2277.56  -743.21  -399.08  -183.82  -106.85   -75.27   -66.09   -55.78   -46.02   -18.16    -3.81    11.04    20.76
+     wall below 3.20 A (V = 641.7 cm^-1): exponential used
+     used (exponential)                       V(2.8 A) =     5438 cm^-1 ; B(100, 296, 1000 K) =  -397.53   -48.99    17.74
+     ILJ                                      V(2.8 A) =     4210 cm^-1 ; B(100, 296, 1000 K) =  -397.53   -48.99    17.66
+  [ OK  ] Kr: at 296 K B does not depend on the wall (exponential vs ILJ, < 1 %)   0.00 %
+     graft sapt0 aug-cc-pvtz (from 3.0 A)     V(2.8 A) =     3981 cm^-1 ; B(100, 296, 1000 K) =  -397.53   -48.99    17.63
+  [ OK  ] Kr: the wall used agrees with the graft sapt0 aug-cc-pvtz (from 3.0 A) to 1 % in B(296 K)   0.00 %
+     Boyle temperature (B = 0, spline): 594 K
+
+--- 4. Quantum corrections: Wigner-Kirkwood and the exact quantum B (Beth-Uhlenbeck) ---
+  He: B_WK1 =    4.473    2.257    1.447    0.805    0.542    0.430    0.396    0.359    0.323    0.220    0.166    0.109    0.071
+      B_WK2 =   -0.239   -0.069   -0.031   -0.011   -0.005   -0.003   -0.003   -0.002   -0.002   -0.001   -0.001   -0.000   -0.000
+      B_cl + WK1 + WK2 =   -11.24     5.59    13.19    19.88    22.66    23.76    24.05    24.37    24.65    25.18    25.18    24.72    23.80
+  [ OK  ] He: positive quantum correction (B_WK1 > 0), decreasing with T
+  Ne: B_WK1 =    4.981    1.851    1.015    0.482    0.300    0.228    0.208    0.186    0.165    0.107    0.079    0.051    0.032
+      B_WK2 =   -0.186   -0.035   -0.012   -0.003   -0.001   -0.001   -0.001   -0.001   -0.000   -0.000   -0.000   -0.000   -0.000
+      B_cl + WK1 + WK2 =  -126.39   -58.78   -30.76    -6.24     4.63     9.46    10.90    12.53    14.09    18.52    20.70    22.71    23.62
+  [ OK  ] Ne: positive quantum correction (B_WK1 > 0), decreasing with T
+  Ar: B_WK1 =   39.280    7.506    2.902    0.958    0.496    0.347    0.308    0.267    0.231    0.140    0.100    0.063    0.041
+      B_WK2 =   -2.137   -0.207   -0.049   -0.008   -0.002   -0.001   -0.001   -0.001   -0.001   -0.000   -0.000   -0.000   -0.000
+      B_cl + WK1 + WK2 =  -996.35  -400.49  -230.99  -110.21   -63.05   -42.96   -37.04   -30.34   -23.95    -5.49     4.16    14.25    20.94
+  [ OK  ] Ar: positive quantum correction (B_WK1 > 0), decreasing with T
+  Kr: B_WK1 =   85.969   12.495    4.191    1.189    0.565    0.377    0.329    0.280    0.237    0.133    0.090    0.053    0.032
+      B_WK2 =   -4.354   -0.315   -0.065   -0.010   -0.003   -0.001   -0.001   -0.001   -0.001   -0.000   -0.000   -0.000   -0.000
+      B_cl + WK1 + WK2 = -2145.37  -722.77  -393.40  -184.24  -108.74   -77.63   -68.58   -58.40   -48.76   -21.17    -6.92     7.92    17.77
+  [ OK  ] Kr: positive quantum correction (B_WK1 > 0), decreasing with T
+  He T =  50.00 K: B_qm =  -11.2612 ; B_cl =  -15.4714 ; B_cl+WK1 =  -10.9988 ; +WK2 =  -11.2378 ; (Bq-Bc)/WK1 = 0.941  [207 l]
+      (time: 9 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.010 cm^-1): 1.00/1(1), 1.00/1(1), 1.00/1(1), 1.00/1(1)
+  [ OK  ] He 50 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] He 50 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder -0.0235
+  He T = 100.00 K: B_qm =   13.1862 ; B_cl =   11.7696 ; B_cl+WK1 =   13.2166 ; +WK2 =   13.1854 ; (Bq-Bc)/WK1 = 0.979  [293 l]
+      (time: 29 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.010 cm^-1): 1.00/1(1), 1.00/1(1), 1.00/1(1), 1.00/1(1)
+  [ OK  ] He 100 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] He 100 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0008
+  He T = 200.00 K: B_qm =   22.6592 ; B_cl =   22.1182 ; B_cl+WK1 =   22.6606 ; +WK2 =   22.6554 ; (Bq-Bc)/WK1 = 0.997  [414 l]
+      (time: 43 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.010 cm^-1): 1.00/1(1), 1.00/1(1), 1.00/1(1), 1.00/1(1)
+  [ OK  ] He 200 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] He 200 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0038
+  He T = 296.15 K: B_qm =   24.6536 ; B_cl =   24.3246 ; B_cl+WK1 =   24.6475 ; +WK2 =   24.6455 ; (Bq-Bc)/WK1 = 1.019  [504 l]
+      (time: 54 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.010 cm^-1): 1.00/1(1), 1.00/1(1), 1.00/1(1), 1.00/1(1)
+  [ OK  ] He 296 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] He 296 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0081
+  Ne T = 100.00 K: B_qm =  -30.7517 ; B_cl =  -31.7648 ; B_cl+WK1 =  -30.7498 ; +WK2 =  -30.7621 ; (Bq-Bc)/WK1 = 0.998  [494 l]
+      (time: 57 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.021 cm^-1): 3.99/4(3), 3.00/3(3), 3.00/3(3), 3.00/3(3)
+  [ OK  ] Ne 100 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] Ne 100 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0103
+  Ne T = 296.15 K: B_qm =   14.0921 ; B_cl =   13.9241 ; B_cl+WK1 =   14.0890 ; +WK2 =   14.0886 ; (Bq-Bc)/WK1 = 1.018  [850 l]
+      (time: 97 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.021 cm^-1): 3.99/4(3), 3.00/3(3), 3.00/3(3), 3.00/3(3)
+  [ OK  ] Ne 296 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] Ne 296 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0035
+  Ar T = 238.15 K: B_qm =  -42.9352 ; B_cl =  -43.3047 ; B_cl+WK1 =  -42.9578 ; +WK2 =  -42.9590 ; (Bq-Bc)/WK1 = 1.065  [867 l]
+      (time: 98 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.075 cm^-1): 7.00/7(7), 7.00/7(6), 6.00/7(6), 6.00/6(6)
+  [ OK  ] Ar 238 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] Ar 238 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0238
+  Ar T = 296.15 K: B_qm =  -23.9423 ; B_cl =  -24.1827 ; B_cl+WK1 =  -23.9516 ; +WK2 =  -23.9522 ; (Bq-Bc)/WK1 = 1.040  [966 l]
+      (time: 112 s)
+      Levinson delta_l(k->0)/pi vs DVR bound states (l = 0..3; in parentheses, those deeper than 3|V(Rb)| = 0.075 cm^-1): 7.00/7(7), 7.00/7(6), 6.00/7(6), 6.00/6(6)
+  [ OK  ] Ar 296 K: Levinson -- delta_l(0)/pi integer, between the deep levels and all DVR levels (l = 0..3)
+  [ OK  ] Ar 296 K: B_qm = B_cl + WK1 + WK2 to 15 % of the quantum correction   remainder 0.0099
+
+--- 5. Anisotropy: <exp(-V(R,x)/kT)> over x = cos(theta) in the V0 + V1 P1 + V2 P2 model (classical) ---
+  He: V0 isotropic    -23.10    -0.90     8.84    17.36    20.93    22.38    22.78    23.22    23.60    24.47    24.65    24.37    23.58
+      anisotropic      -23.38    -1.03     8.77    17.33    20.90    22.36    22.76    23.20    23.59    24.47    24.64    24.37    23.58
+      Mayer 3 sites    -16.26     2.80    11.22    18.55    21.58    22.79    23.12    23.47    23.78    24.41    24.46    24.04    23.16
+  [ OK  ] He: anisotropic B < B of the isotropic V0 at all T (Jensen)
+  Ne: V0 isotropic   -139.82   -63.59   -32.99    -6.73     4.73     9.77    11.26    12.95    14.55    19.08    21.28    23.26    24.11
+      anisotropic     -141.15   -64.26   -33.42    -6.97     4.56     9.64    11.14    12.84    14.46    19.02    21.24    23.23    24.09
+      Mayer 3 sites   -135.83   -63.38   -33.94    -8.43     2.81     7.80     9.28    10.96    12.56    17.12    19.38    21.46    22.43
+  [ OK  ] Ne: anisotropic B < B of the isotropic V0 at all T (Jensen)
+  Ar: V0 isotropic  -1099.25  -423.78  -240.12  -112.21   -63.00   -42.18   -36.06   -29.15   -22.57    -3.65     6.16    16.29    22.86
+      anisotropic    -1120.37  -429.61  -243.12  -113.71   -64.04   -43.03   -36.86   -29.89   -23.26    -4.16     5.75    16.01    22.67
+      Mayer 3 sites  -1105.91  -427.98  -244.24  -116.38   -67.18   -46.35   -40.22   -33.30   -26.71    -7.68     2.23    12.57    19.37
+  [ OK  ] Ar: anisotropic B < B of the isotropic V0 at all T (Jensen)
+  Kr: V0 isotropic  -2277.56  -743.21  -399.08  -183.82  -106.85   -75.27   -66.09   -55.78   -46.02   -18.16    -3.81    11.04    20.76
+      anisotropic    -2355.69  -759.10  -406.03  -186.75  -108.71   -76.75   -67.47   -57.05   -47.18   -19.03    -4.52    10.51    20.38
+      Mayer 3 sites  -2543.81  -796.50  -423.69  -196.07  -115.90   -83.19   -73.70   -63.05   -52.97   -24.21    -9.36     6.14    16.51
+  [ OK  ] Kr: anisotropic B < B of the isotropic V0 at all T (Jensen)
+
+--- 6. NH3-Ar: comparison with experiment (Figure 10b) and with Pirani, cm^3/mol ---
+  T (K)                              238.15   253.15   273.15   296.15
+  experiment (Fig. 10b)              -73.01   -62.01   -52.01   -43.01
+  Pirani (Fig. 10b)                  -39.63   -34.30   -28.30   -21.97
+  article, LJ (Fig. 10b)             -48.37   -42.02   -34.83   -27.95
+  mean of 3 sites, classical         -43.30   -37.35   -30.61   -24.18
+    + quantum (WK1+WK2)              -42.96   -37.04   -30.34   -23.95
+  Legendre V0, classical             -42.18   -36.06   -29.15   -22.57
+  anisotropic (P0-P2), classical     -43.03   -36.86   -29.89   -23.26
+    + quantum (WK1 of the spline)    -42.69   -36.55   -29.63   -23.03
+  mean difference experiment - calculation: isotropic -23.65 ; anisotropic + quantum -24.54 cm^3/mol
+  anisotropic (P0-P2) - mean of 3 sites: +0.27 +0.48 +0.71 +0.93 ; Mayer 3 sites - mean of 3 sites: -3.05 -2.88 -2.70 -2.52 cm^3/mol
+  [ OK  ] the anisotropy of the 3-site model (P0-P2 or Mayer average over the 3 sites) moves B(296 K) by less than 3 cm^3/mol: it does not close the ~20 cm^3/mol gap to experiment   +0.93 and -2.52 against -18.83
+  (i) The 3-site model only samples three orientations in a plane; a full V(R, theta, phi) surface may have a larger anisotropy. With this model, however, the anisotropy does not explain the experiment.
+  (i) The quantum correction has the opposite sign (less negative B): it does not help to reach the experiment.
+
+--- 7. Bound part: B_bound = -(N_A/2) K_c; how much of B comes from the bound complexes ---
+  [ OK  ] He 50 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] He 100 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] He 238 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] He 296 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  He: T=50: B_bound = -13.453 (87.0 % of B_cl) | T=100: B_bound = -4.571 (-38.8 % of B_cl) | T=238: B_bound = -1.216 (-5.2 % of B_cl) | T=296: B_bound = -0.874 (-3.6 % of B_cl)
+  [ OK  ] Ne 50 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ne 100 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ne 238 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ne 296 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  Ne: T=50: B_bound = -91.928 (70.1 % of B_cl) | T=100: B_bound = -27.478 (86.5 % of B_cl) | T=238: B_bound = -6.837 (-74.0 % of B_cl) | T=296: B_bound = -4.870 (-35.0 % of B_cl)
+  [ OK  ] Ar 50 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ar 100 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ar 238 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Ar 296 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  Ar: T=50: B_bound = -849.571 (82.2 % of B_cl) | T=100: B_bound = -166.391 (71.2 % of B_cl) | T=238: B_bound = -34.305 (79.2 % of B_cl) | T=296: B_bound = -23.869 (98.7 % of B_cl)
+  [ OK  ] Kr 50 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Kr 100 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Kr 238 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  [ OK  ] Kr 296 K: B_bound by virial.B_bound = -(N_A/2) Lambda^3 q (complexation)
+  Kr: T=50: B_bound = -1947.950 (87.5 % of B_cl) | T=100: B_bound = -299.461 (75.3 % of B_cl) | T=238: B_bound = -56.173 (72.0 % of B_cl) | T=296: B_bound = -38.661 (78.9 % of B_cl)
+
+--- 8. The article's region scheme (B1 core + Gauss 6 and 10 + tail) and the MC, against the exact value (Ar ILJ, 296.15 K) ---
+  R1, R2, R3 = 3.0, 4.5, 8.0 A: Gauss 6+10 + tail = -24.153 ; exact = -24.975 ; error = +0.822
+  R1, R2, R3 = 3.2, 4.0, 6.0 A: Gauss 6+10 + tail = -21.103 ; exact = -24.975 ; error = +3.872
+  R1, R2, R3 = 3.4, 5.0, 10.0 A: Gauss 6+10 + tail = -19.792 ; exact = -24.975 ; error = +5.183
+  MC uniform in [3, 40] A, n =   1000: -23.203 +- 7.231 (exact -24.975)
+  MC uniform in [3, 40] A, n = 100000: -24.275 +- 0.822 (exact -24.975)
+  [ OK  ] unbiased MC (n terms) with 1e5 points agrees with the exact value within 3 standard deviations   0.764 +- 0.812
+  (i) With the sum from i = 1 to n-1 (eq. 24) the relative bias is 1/n: small for large n; the error of the article's MC (ILJ, section 1) is larger than that, so it comes from something else (small n or the interval).
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 55 checks OK, 0 failures.   (1740 s)
+------------------------------------------------------------------------------

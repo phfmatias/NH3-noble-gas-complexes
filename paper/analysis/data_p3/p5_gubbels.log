@@ -1,0 +1,18 @@
+test point: -35.04088154835 cm-1 (routine header: -35.04088154834608)
+minimum at rho_e: -35.079 cm-1 at R = 6.0950 a0, theta = 89.05, phi = 60.0 (paper: -35.08, 6.095, 89.0)
+v00 (c.m.) at rho = 112.150: eps = 19.017 cm-1 at Rm = 6.857 a0 (3.6284 A); C6 = 11.162 Eh a0^6 (30-76 a0), 11.160 (20-40 a0); C8 = 234; v00(4 a0) = 3582 cm-1
+v00 (c.m.) at rho = 111.405: eps = 18.901 cm-1 at Rm = 6.862 a0 (3.6314 A); C6 = 11.149 Eh a0^6 (30-76 a0), 11.147 (20-40 a0); C8 = 236; v00(4 a0) = 3588 cm-1
+  Loreau and van der Avoird (2015), Table III, He: Rm 6.83 a0, eps 19.17 cm-1, C6 11.61 Eh a0^6; Gubbels (2012): C6 = 39.6 Eh a0^6
+N frame: sites 13.37 at 3.803; 11.53 at 3.957; 20.28 at 3.761; three-site mean 14.79 cm-1 at 3.829 A; three-site V0 18.84 at 3.762; exact v00 18.66 at 3.641
+  anchor sapt0/aug-cc-pvqz: site depths 11.60 10.54 15.93 cm-1 (-13.2% -8.5% -21.4%)
+  anchor sapt2/aug-cc-pvqz: site depths 9.81 7.89 14.18 cm-1 (-26.6% -31.6% -30.1%)
+  anchor sapt2+/aug-cc-pvqz: site depths 14.08 12.46 20.47 cm-1 (+5.3% +8.1% +0.9%)
+  anchor sapt2+(3)/aug-cc-pvqz: site depths 13.15 11.32 19.25 cm-1 (-1.7% -1.7% -5.1%)
+  anchor sapt2+3/aug-cc-pvqz: site depths 13.13 11.48 19.88 cm-1 (-1.8% -0.4% -2.0%)
+  anchor ccsd(t)/aug-cc-pvqz: site depths 12.52 10.83 19.31 cm-1 (-6.4% -6.0% -4.8%)
+  anchor sapt0/aug-cc-pv5z: site depths 12.29 11.10 16.42 cm-1 (-8.1% -3.7% -19.0%)
+  anchor sapt2/aug-cc-pv5z: site depths 10.50 8.39 14.73 cm-1 (-21.5% -27.2% -27.4%)
+  anchor sapt2+/aug-cc-pv5z: site depths 14.98 13.11 21.01 cm-1 (+12.1% +13.7% +3.6%)
+  anchor sapt2+(3)/aug-cc-pv5z: site depths 13.84 11.83 19.64 cm-1 (+3.5% +2.6% -3.2%)
+  anchor sapt2+3/aug-cc-pv5z: site depths 13.83 12.01 20.33 cm-1 (+3.5% +4.2% +0.2%)
+done

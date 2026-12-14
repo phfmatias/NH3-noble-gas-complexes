@@ -1,0 +1,236 @@
+==============================================================================
+ 16 - HIERARCHY OF LEVELS OF CALCULATION -> OBSERVABLES (PROPAGATED UNCERTAINTY)
+==============================================================================
+
+--- He: De, Rm, levels, K(90 K), dG0(90 K), B(100 K), B(296 K) ---
+  method     basis          De/meV    Rm/A  nv     K(90K)      dG0   B(100K)   B(296K)      WK1 notes
+  sapt0      jun-cc-pvdz    0.0806   4.878   0  (no bound state)
+  sapt0      aug-cc-pvdz    1.1108   3.968   1  7.820e-04    5.353     28.67     30.69    0.278  C6<0
+  sapt0      jun-cc-pvtz    0.4956   4.218   1  8.619e-05    7.003     35.41     33.52    0.272 ILJ wall
+  sapt0      aug-cc-pvtz    1.4487   3.843   1  7.946e-04    5.341     18.51     26.52    0.290 
+  sapt0      aug-cc-pvqz    1.5676   3.814   1  1.402e-03    4.916     17.52     26.18    0.326 
+  sapt0      aug-cc-pv5z    1.6395   3.800   1  1.406e-03    4.914     16.85     25.98    0.316 ILJ wall
+  sapt2      jun-cc-pvdz    0.0521   5.173   0  (no bound state)
+  sapt2      aug-cc-pvdz    0.8539   4.115   1  3.467e-04    5.962     36.94     34.76    0.272  C6<0
+  sapt2      jun-cc-pvtz    0.4058   4.354   1  8.608e-05    7.004     39.12     35.82    0.268 ILJ wall
+  sapt2      aug-cc-pvtz    1.1730   3.966   1  7.857e-04    5.350     23.65     29.21    0.281 
+  sapt2      aug-cc-pvqz    1.2924   3.922   1  7.894e-04    5.346     22.15     28.49    0.303 
+  sapt2      aug-cc-pv5z    1.3640   3.902   1  7.918e-04    5.344     21.27     28.22    0.306 ILJ wall
+  sapt2+     jun-cc-pvdz    0.0558   5.135   0  (no bound state)
+  sapt2+     aug-cc-pvdz    1.2130   3.992   1  7.860e-04    5.349     30.14     31.84    0.281  C6<0
+  sapt2+     jun-cc-pvtz    0.4817   4.282   1  8.619e-05    7.003     36.78     34.58    0.269 ILJ wall
+  sapt2+     aug-cc-pvtz    1.7348   3.822   1  1.417e-03    4.908     14.73     25.48    0.297 
+  sapt2+     aug-cc-pvqz    1.9240   3.778   1  1.431e-03    4.901     12.63     24.68    0.341 
+  sapt2+     aug-cc-pv5z    2.0105   3.763   1  1.437e-03    4.898     11.77     24.32    0.323 ILJ wall <- article
+  sapt2+(3)  jun-cc-pvdz    0.0567   5.174   0  (no bound state)
+  sapt2+(3)  aug-cc-pvdz    1.1734   4.015   1  7.850e-04    5.350     30.18     32.02    0.280  C6<0
+  sapt2+(3)  jun-cc-pvtz    0.4592   4.311   1  8.616e-05    7.004     37.71     35.14    0.268 ILJ wall
+  sapt2+(3)  aug-cc-pvtz    1.6263   3.858   1  1.411e-03    4.912     16.32     26.29    0.293 
+  sapt2+(3)  aug-cc-pvqz    1.7825   3.821   1  1.421e-03    4.906     14.68     25.64    0.329 
+  sapt2+(3)  aug-cc-pv5z    1.8481   3.808   1  1.425e-03    4.904     14.08     25.45    0.318 ILJ wall
+  sapt2+3    jun-cc-pvdz    0.0570   5.168   0  (no bound state)
+  sapt2+3    aug-cc-pvdz    1.1806   4.011   1  7.853e-04    5.350     29.95     31.86    0.279  C6<0
+  sapt2+3    jun-cc-pvtz    0.4627   4.305   1  8.616e-05    7.004     37.44     34.92    0.267 ILJ wall
+  sapt2+3    aug-cc-pvtz    1.6468   3.849   1  1.412e-03    4.911     15.87     26.00    0.292 
+  sapt2+3    aug-cc-pvqz    1.8121   3.809   1  1.423e-03    4.905     14.10     25.30    0.331 
+  sapt2+3    aug-cc-pv5z    1.8829   3.796   1  1.428e-03    4.902     13.42     25.06    0.317 ILJ wall
+  mp2        jun-cc-pvdz    0.0457   5.350   0  (no bound state)
+  mp2        aug-cc-pvdz    0.7717   4.179   1  3.461e-04    5.963     37.10     35.20    0.268  C6<0
+  mp2        jun-cc-pvtz    0.3428   4.455   1  8.603e-05    7.005     41.36     37.15    0.264 ILJ wall
+  mp2        aug-cc-pvtz    1.0100   4.050   1  7.813e-04    5.354     26.40     30.66    0.276 
+  mp2        aug-cc-pvqz    1.1032   4.008   1  7.837e-04    5.351     25.41     30.13    0.291 
+  mp4        jun-cc-pvdz    0.0599   5.193   0  (no bound state)
+  mp4        aug-cc-pvdz    1.1229   4.056   1  7.853e-04    5.350     26.01     30.99    0.279 
+  mp4        jun-cc-pvtz    0.4333   4.341   1  8.609e-05    7.004     39.98     36.28    0.270 ILJ wall
+  mp4        aug-cc-pvtz    1.4948   3.906   1  1.402e-03    4.916     19.11     27.62    0.291 
+  mp4        aug-cc-pvqz    1.6332   3.870   1  1.411e-03    4.911     17.11     26.82    0.318 
+  ccsd       jun-cc-pvdz    0.0590   5.173   0  (no bound state)
+  ccsd       aug-cc-pvdz    1.0139   4.077   1  7.812e-04    5.354     28.09     31.74    0.277 
+  ccsd       jun-cc-pvtz    0.3966   4.355   1  8.603e-05    7.005     40.78     36.56    0.271 ILJ wall
+  ccsd       aug-cc-pvtz    1.3110   3.938   1  7.906e-04    5.345     22.26     28.79    0.287 
+  ccsd       aug-cc-pvqz    1.4237   3.904   1  7.944e-04    5.341     20.58     28.01    0.290 
+  ccsd(t)    jun-cc-pvdz    0.0603   5.184   0  (no bound state)
+  ccsd(t)    aug-cc-pvdz    1.1748   4.038   1  7.870e-04    5.348     25.10     30.60    0.281 
+  ccsd(t)    jun-cc-pvtz    0.4435   4.326   1  8.610e-05    7.004     39.62     36.08    0.271 ILJ wall
+  ccsd(t)    aug-cc-pvtz    1.5803   3.884   1  1.408e-03    4.913     17.85     27.11    0.293 
+  ccsd(t)    aug-cc-pvqz    1.7293   3.849   1  1.418e-03    4.908     15.74     26.28    0.323 
+  SAPT in aug-cc-pVTZ..5Z (15 curves): De    from 1.173 to 2.011 (mean 1.65)
+  SAPT in aug-cc-pVTZ..5Z (15 curves): K90   from 0.0007857 to 0.001437 (mean 0.001252)
+  SAPT in aug-cc-pVTZ..5Z (15 curves): dG90  from 4.898 to 5.35 (mean 5.024)
+  SAPT in aug-cc-pVTZ..5Z (15 curves): B296  from 24.32 to 29.21 (mean 26.19)
+  CCSD(T)/aug-cc-pvqz: De = 1.7293 meV, B(296 K) = 26.28 ; experimental (Pirani) De = 2.45 meV
+  [ OK  ] He: at least one curve per SAPT method (5 methods) with bound states
+
+--- Ne: De, Rm, levels, K(90 K), dG0(90 K), B(100 K), B(296 K) ---
+  method     basis          De/meV    Rm/A  nv     K(90K)      dG0   B(100K)   B(296K)      WK1 notes
+  sapt0      jun-cc-pvdz    0.4027   4.484   1  1.619e-04    6.531     47.50     43.02    0.107 
+  sapt0      aug-cc-pvdz    2.3869   3.909   3  2.430e-03    4.505      9.26     27.44    0.128 
+  sapt0      jun-cc-pvtz    2.9287   3.831   3  3.409e-03    4.251      0.77     24.42    0.139 ILJ wall
+  sapt0      aug-cc-pvtz    3.4539   3.781   3  4.059e-03    4.121     -6.11     21.78    0.138 
+  sapt0      aug-cc-pvqz    3.8782   3.736   3  4.921e-03    3.977    -12.02     19.73    0.147 ILJ wall
+  sapt2      jun-cc-pvdz    0.3653   4.593   1  1.617e-04    6.532     50.34     45.30    0.106 
+  sapt2      aug-cc-pvdz    1.9696   4.032   2  2.009e-03    4.647     16.78     31.37    0.124 
+  sapt2      jun-cc-pvtz    2.5200   3.928   3  3.042e-03    4.336      6.72     27.59    0.154 
+  sapt2      aug-cc-pvtz    2.9749   3.877   3  3.844e-03    4.162      0.59     24.94    0.133 
+  sapt2      aug-cc-pvqz    3.3747   3.822   3  4.047e-03    4.123     -5.30     22.72    0.142 ILJ wall
+  sapt2+     jun-cc-pvdz    0.4784   4.496   1  2.882e-04    6.100     46.84     43.66    0.107 
+  sapt2+     aug-cc-pvdz    2.6146   3.927   3  3.055e-03    4.333      6.72     27.36    0.131 
+  sapt2+     jun-cc-pvtz    3.4379   3.813   3  4.784e-03    3.998     -6.62     22.38    0.144 ILJ wall
+  sapt2+     aug-cc-pvtz    4.2795   3.741   3  6.019e-03    3.826    -17.46     18.53    0.146 
+  sapt2+     aug-cc-pvqz    4.9883   3.685   3  7.395e-03    3.672    -27.09     15.37    0.160 ILJ wall
+  sapt2+     aug-cc-pv5z    5.3768   3.660   4  8.756e-03    3.545    -31.76     13.92    0.165 ILJ wall <- article
+  sapt2+(3)  jun-cc-pvdz    0.4396   4.550   1  2.877e-04    6.101     48.88     44.88    0.107 
+  sapt2+(3)  aug-cc-pvdz    2.3692   3.981   3  2.436e-03    4.503     10.36     29.08    0.128 
+  sapt2+(3)  jun-cc-pvtz    3.0620   3.874   3  3.878e-03    4.155     -1.53     24.58    0.140 ILJ wall
+  sapt2+(3)  aug-cc-pvtz    3.7746   3.810   3  4.915e-03    3.978    -11.00     21.12    0.141 
+  sapt2+(3)  aug-cc-pvqz    4.3491   3.757   3  6.071e-03    3.819    -19.20     18.33    0.152 ILJ wall
+  sapt2+3    jun-cc-pvdz    0.4416   4.547   1  2.877e-04    6.101     48.71     44.74    0.106 
+  sapt2+3    aug-cc-pvdz    2.3916   3.975   3  3.012e-03    4.344      9.92     28.82    0.128 
+  sapt2+3    jun-cc-pvtz    3.0986   3.866   3  3.978e-03    4.136     -2.17     24.23    0.140 ILJ wall
+  sapt2+3    aug-cc-pvtz    3.8387   3.798   3  5.062e-03    3.955    -11.97     20.65    0.141 
+  sapt2+3    aug-cc-pvqz    4.4441   3.744   3  6.112e-03    3.814    -20.56     17.73    0.152 ILJ wall
+  mp2        jun-cc-pvdz    0.3101   4.693   1  1.614e-04    6.534     53.36     46.73    0.104 
+  mp2        aug-cc-pvdz    1.7342   4.090   2  1.821e-03    4.721     20.11     32.75    0.121 
+  mp2        jun-cc-pvtz    2.1507   4.006   3  2.406e-03    4.512     12.03     29.72    0.141 
+  mp2        aug-cc-pvtz    2.5662   3.947   3  3.056e-03    4.333      6.20     27.23    0.129 
+  mp2        aug-cc-pvqz    2.8835   3.897   3  3.829e-03    4.164      0.91     25.20    0.135 ILJ wall
+  mp4        jun-cc-pvdz    0.4077   4.593   1  2.873e-04    6.102     50.20     45.26    0.106 
+  mp4        aug-cc-pvdz    2.2258   4.003   3  2.413e-03    4.510     12.19     29.66    0.126 
+  mp4        jun-cc-pvtz    2.8753   3.900   3  3.831e-03    4.164      0.69     25.67    0.162 
+  mp4        aug-cc-pvtz    3.5674   3.832   3  4.844e-03    3.988     -8.53     21.96    0.139 
+  ccsd       jun-cc-pvdz    0.3718   4.610   1  1.618e-04    6.532     51.06     45.56    0.106 
+  ccsd       aug-cc-pvdz    1.8572   4.051   2  1.833e-03    4.715     18.73     32.07    0.123 
+  ccsd       jun-cc-pvtz    2.3117   3.961   3  2.428e-03    4.505     10.15     28.90    0.148 
+  ccsd       aug-cc-pvtz    2.8141   3.900   3  3.158e-03    4.309      3.38     26.07    0.132 
+  ccsd       aug-cc-pvqz    3.1730   3.852   3  3.900e-03    4.151     -2.12     24.04    0.140 ILJ wall
+  ccsd(t)    jun-cc-pvdz    0.4333   4.564   1  2.876e-04    6.102     49.32     44.85    0.106 
+  ccsd(t)    aug-cc-pvdz    2.2721   3.991   3  2.420e-03    4.508     11.65     29.42    0.127 
+  ccsd(t)    jun-cc-pvtz    2.9462   3.888   3  3.847e-03    4.161     -0.17     25.02    0.138 ILJ wall
+  ccsd(t)    aug-cc-pvtz    3.6522   3.821   3  4.871e-03    3.984     -9.42     21.63    0.140 
+  ccsd(t)    aug-cc-pvqz    4.1938   3.771   3  6.006e-03    3.828    -17.41     18.90    0.150 ILJ wall
+  SAPT in aug-cc-pVTZ..5Z (11 curves): De    from 2.975 to 5.377 (mean 4.067)
+  SAPT in aug-cc-pVTZ..5Z (11 curves): K90   from 0.003844 to 0.008756 (mean 0.005564)
+  SAPT in aug-cc-pVTZ..5Z (11 curves): dG90  from 3.545 to 4.162 (mean 3.908)
+  SAPT in aug-cc-pVTZ..5Z (11 curves): B296  from 13.92 to 24.94 (mean 19.53)
+  CCSD(T)/aug-cc-pvqz: De = 4.1938 meV, B(296 K) = 18.90 ; experimental (Pirani) De = 5.55 meV
+  [ OK  ] Ne: at least one curve per SAPT method (5 methods) with bound states
+
+--- Ar: De, Rm, levels, K(90 K), dG0(90 K), B(100 K), B(296 K) ---
+  method     basis          De/meV    Rm/A  nv     K(90K)      dG0   B(100K)   B(296K)      WK1 notes
+  sapt0      jun-cc-pvdz    2.2082   4.507   3  3.590e-03    4.213     19.01     43.75    0.113 
+  sapt0      aug-cc-pvdz    8.5107   4.040   6  2.611e-02    2.728   -122.77     -0.23    0.170 
+  sapt0      jun-cc-pvtz    9.5363   3.985   6  3.096e-02    2.600   -144.20     -5.76    0.182 
+  sapt0      aug-cc-pvtz   12.0633   3.895   7  4.493e-02    2.322   -200.89    -17.92    0.207 
+  sapt0      aug-cc-pvqz   13.2972   3.862   7  5.522e-02    2.167   -233.84    -24.18    0.231  <- article
+  sapt2      jun-cc-pvdz    2.1294   4.549   3  3.245e-03    4.288     22.00     45.46    0.112 
+  sapt2      aug-cc-pvdz    7.6862   4.110   6  2.266e-02    2.834   -106.74      4.62    0.161 
+  sapt2      jun-cc-pvtz    8.9921   4.024   6  2.896e-02    2.650   -133.17     -2.81    0.174 
+  sapt2      aug-cc-pvtz   11.2886   3.935   7  4.196e-02    2.373   -183.47    -14.05    0.197 
+  sapt2      aug-cc-pvqz   12.6373   3.893   7  4.989e-02    2.243   -217.91    -21.03    0.219 
+  sapt2+     jun-cc-pvdz    2.1586   4.537   3  3.249e-03    4.287     21.86     45.27    0.113 
+  sapt2+     aug-cc-pvdz    8.2869   4.073   6  2.533e-02    2.751   -116.23      2.19    0.168 
+  sapt2+     jun-cc-pvtz    9.3824   4.002   6  2.970e-02    2.632   -137.82     -3.82    0.180 
+  sapt2+     aug-cc-pvtz   12.6816   3.890   7  4.957e-02    2.248   -214.37    -19.95    0.214 
+  sapt2+     aug-cc-pvqz   14.2987   3.846   7  6.300e-02    2.069   -259.40    -28.15    0.245 
+  sapt2+(3)  jun-cc-pvdz    2.0272   4.577   3  3.136e-03    4.314     25.15     46.99    0.112 
+  sapt2+(3)  aug-cc-pvdz    7.6712   4.119   6  2.234e-02    2.845   -104.06      5.76    0.162 
+  sapt2+(3)  jun-cc-pvtz    8.5252   4.056   6  2.580e-02    2.737   -120.58      0.89    0.170 
+  sapt2+(3)  aug-cc-pvtz   11.2649   3.953   7  4.192e-02    2.374   -181.96    -13.11    0.199 
+  sapt2+(3)  aug-cc-pvqz   12.4491   3.919   7  4.910e-02    2.255   -212.73    -19.33    0.216 
+  sapt2+3    jun-cc-pvdz    2.0464   4.570   3  3.140e-03    4.313     24.48     46.56    0.111 
+  sapt2+3    aug-cc-pvdz    7.8292   4.104   6  2.286e-02    2.827   -107.33      4.69    0.163 
+  sapt2+3    jun-cc-pvtz    8.7389   4.039   6  2.750e-02    2.689   -125.29     -0.62    0.171 
+  sapt2+3    aug-cc-pvtz   11.6946   3.929   7  4.349e-02    2.346   -192.04    -15.53    0.202 
+  sapt2+3    aug-cc-pvqz   13.0366   3.890   7  5.390e-02    2.185   -227.56    -22.52    0.224 
+  mp2        jun-cc-pvdz    1.8511   4.635   3  3.103e-03    4.322     28.34     48.54    0.110 
+  mp2        aug-cc-pvdz    6.8143   4.173   6  1.947e-02    2.947    -89.63      9.74    0.154 
+  mp2        jun-cc-pvtz    7.7222   4.106   6  2.315e-02    2.818   -107.99      4.15    0.162 
+  mp2        aug-cc-pvtz    9.7689   4.008   6  3.315e-02    2.549   -151.11     -6.52    0.183 
+  mp4        jun-cc-pvdz    1.8697   4.619   3  2.920e-03    4.367     29.68     48.96    0.111 
+  mp4        aug-cc-pvdz    6.9813   4.164   5  1.942e-02    2.949    -88.97     10.23    0.157 
+  mp4        jun-cc-pvtz    7.8289   4.100   6  2.327e-02    2.814   -107.79      4.40    0.164 
+  mp4        aug-cc-pvtz   10.4109   3.989   6  3.702e-02    2.467   -163.92     -9.10    0.191 
+  ccsd       jun-cc-pvdz    1.6410   4.661   3  2.511e-03    4.480     35.66     51.26    0.109 
+  ccsd       aug-cc-pvdz    5.6108   4.233   5  1.434e-02    3.176    -56.99     19.40    0.145 
+  ccsd       jun-cc-pvtz    6.0442   4.181   5  1.527e-02    3.129    -65.99     16.00    0.148 
+  ccsd       aug-cc-pvtz    7.8057   4.076   6  2.218e-02    2.850   -100.17      6.41    0.165 
+  ccsd(t)    jun-cc-pvdz    1.9096   4.612   3  3.112e-03    4.320     28.70     48.59    0.111 
+  ccsd(t)    aug-cc-pvdz    7.0069   4.162   5  1.944e-02    2.948    -88.95     10.25    0.157 
+  ccsd(t)    jun-cc-pvtz    7.8333   4.099   6  2.288e-02    2.827   -107.37      4.53    0.164 
+  ccsd(t)    aug-cc-pvtz   10.4022   3.989   6  3.685e-02    2.470   -162.96     -8.83    0.191 
+  SAPT in aug-cc-pVTZ..5Z (10 curves): De    from 11.26 to 14.3 (mean 12.47)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): K90   from 0.04192 to 0.063 (mean 0.0493)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): dG90  from 2.069 to 2.374 (mean 2.258)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): B296  from -28.15 to -13.11 (mean -19.58)
+  CCSD(T)/aug-cc-pvtz: De = 10.4022 meV, B(296 K) = -8.83 ; experimental (Pirani) De = 13.60 meV
+  [ OK  ] Ar: at least one curve per SAPT method (5 methods) with bound states
+
+--- Kr: De, Rm, levels, K(90 K), dG0(90 K), B(100 K), B(296 K) ---
+  method     basis          De/meV    Rm/A  nv     K(90K)      dG0   B(100K)   B(296K)      WK1 notes
+  sapt0      jun-cc-pvdz    3.3460   4.563   4  7.003e-03    3.713     -6.14     40.03    0.109 
+  sapt0      aug-cc-pvdz   10.1492   4.165   7  4.092e-02    2.392   -184.11    -10.44    0.166 
+  sapt0      jun-cc-pvtz   11.7721   4.100   8  5.221e-02    2.209   -232.23    -21.39    0.180 
+  sapt0      aug-cc-pvtz   15.1511   4.004   8  8.172e-02    1.874   -334.45    -39.38    0.217 
+  sapt0      aug-cc-pvqz   16.7713   3.970   9  1.016e-01    1.711   -397.53    -48.99    0.237  <- article
+  sapt2      jun-cc-pvdz    3.3081   4.602   4  6.996e-03    3.713     -5.76     40.88    0.108 
+  sapt2      aug-cc-pvdz    9.3390   4.228   7  3.600e-02    2.487   -152.34     -1.17    0.157  C6<0
+  sapt2      jun-cc-pvtz   11.2147   4.134   8  4.821e-02    2.269   -219.24    -18.63    0.173 
+  sapt2      aug-cc-pvtz   14.3524   4.040   8  7.396e-02    1.949   -313.15    -36.18    0.206 
+  sapt2      aug-cc-pvqz   16.1658   3.995   9  9.364e-02    1.772   -376.56    -45.86    0.227 
+  sapt2+     jun-cc-pvdz    3.2174   4.602   4  6.851e-03    3.729     -2.21     41.97    0.108 
+  sapt2+     aug-cc-pvdz    9.8965   4.197   7  3.742e-02    2.459   -161.53     -3.14    0.164  C6<0
+  sapt2+     jun-cc-pvtz   11.4116   4.120   8  4.825e-02    2.268   -218.73    -18.23    0.176 
+  sapt2+     aug-cc-pvtz   15.8107   4.000   9  8.695e-02    1.828   -358.09    -42.87    0.225 
+  sapt2+     aug-cc-pvqz   17.9131   3.953   9  1.148e-01    1.620   -440.12    -54.04    0.251 
+  sapt2+(3)  jun-cc-pvdz    3.0173   4.641   4  6.340e-03    3.787      3.84     44.61    0.107 
+  sapt2+(3)  aug-cc-pvdz    9.1654   4.244   7  3.330e-02    2.546   -148.01      0.13    0.157 
+  sapt2+(3)  jun-cc-pvtz   10.3806   4.180   7  4.215e-02    2.369   -191.77    -11.79    0.167 
+  sapt2+(3)  aug-cc-pvtz   14.0269   4.066   8  7.180e-02    1.971   -298.90    -32.59    0.205 
+  sapt2+(3)  aug-cc-pvqz   15.5350   4.031   8  8.558e-02    1.840   -351.59    -40.97    0.222 
+  sapt2+3    jun-cc-pvdz    3.0564   4.631   4  6.358e-03    3.785      2.64     43.94    0.106 
+  sapt2+3    aug-cc-pvdz    9.3977   4.227   7  3.578e-02    2.492   -153.70     -1.48    0.159 
+  sapt2+3    jun-cc-pvtz   10.6970   4.157   7  4.401e-02    2.337   -200.39    -14.11    0.168 
+  sapt2+3    aug-cc-pvtz   14.6647   4.037   8  7.611e-02    1.927   -319.35    -36.47    0.210 
+  sapt2+3    aug-cc-pvqz   16.4016   3.996   9  9.536e-02    1.759   -382.91    -46.17    0.230 
+  mp2        jun-cc-pvdz    2.8763   4.675   4  5.944e-03    3.835      5.53     45.53    0.106 
+  mp2        aug-cc-pvdz    8.3175   4.291   7  2.999e-02    2.624   -140.18      1.33    0.150 
+  mp2        jun-cc-pvtz    9.7651   4.212   7  3.900e-02    2.428   -180.88     -9.44    0.161 
+  mp2        aug-cc-pvtz   12.6257   4.105   8  5.901e-02    2.118   -257.88    -25.32    0.191 
+  mp4        jun-cc-pvdz    2.7579   4.684   4  5.817e-03    3.852     10.43     47.33    0.106 
+  mp4        aug-cc-pvdz    8.3557   4.292   7  2.969e-02    2.632   -136.69      2.67    0.151 
+  mp4        jun-cc-pvtz    9.5596   4.222   7  3.732e-02    2.461   -171.12     -6.76    0.160 
+  mp4        aug-cc-pvtz   13.0677   4.098   8  6.360e-02    2.062   -268.32    -26.73    0.197 
+  ccsd       jun-cc-pvdz    2.3919   4.732   4  4.579e-03    4.031     20.33     50.95    0.103 
+  ccsd       aug-cc-pvdz    6.6813   4.366   6  2.062e-02    2.904    -90.86     14.91    0.138 
+  ccsd       jun-cc-pvtz    7.3133   4.310   6  2.344e-02    2.809   -107.60      9.37    0.141 
+  ccsd       aug-cc-pvtz    9.7002   4.190   7  3.671e-02    2.473   -162.94     -4.46    0.164 
+  ccsd(t)    jun-cc-pvdz    2.7895   4.680   4  5.831e-03    3.850      9.60     47.05    0.106 
+  ccsd(t)    aug-cc-pvdz    8.3198   4.292   7  2.938e-02    2.640   -134.87      3.17    0.151 
+  ccsd(t)    jun-cc-pvtz    9.4400   4.226   7  3.663e-02    2.475   -167.02     -5.74    0.159 
+  ccsd(t)    aug-cc-pvtz   12.8789   4.102   8  6.006e-02    2.105   -261.01    -25.25    0.195 
+  SAPT in aug-cc-pVTZ..5Z (10 curves): De    from 14.03 to 17.91 (mean 15.68)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): K90   from 0.0718 to 0.1148 (mean 0.08815)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): dG90  from 1.62 to 1.971 (mean 1.825)
+  SAPT in aug-cc-pVTZ..5Z (10 curves): B296  from -54.04 to -32.59 (mean -42.35)
+  CCSD(T)/aug-cc-pvtz: De = 12.8789 meV, B(296 K) = -25.25 ; experimental (Pirani) De = 17.70 meV
+  [ OK  ] Kr: at least one curve per SAPT method (5 methods) with bound states
+
+--- Summary: sensitivity of the observables to De along the hierarchy ---
+  He (32 curves with De > 30 % of experiment): d ln K(90 K)/dDe = 0.1348 per cm^-1 (1/kT = 0.0160) ; dB(296 K)/dDe = -8.52 cm^3/mol per meV
+  [ OK  ] He: few bound states -> ln K responds to the well more strongly than 1/kT (states appear and disappear)   8.43 times 1/kT
+  [ OK  ] He: B(296 K) becomes more negative with the well (dB/dDe < 0)
+  Ne (36 curves with De > 30 % of experiment): d ln K(90 K)/dDe = 0.0534 per cm^-1 (1/kT = 0.0160) ; dB(296 K)/dDe = -5.27 cm^3/mol per meV
+  [ OK  ] Ne: few bound states -> ln K responds to the well more strongly than 1/kT (states appear and disappear)   3.34 times 1/kT
+  [ OK  ] Ne: B(296 K) becomes more negative with the well (dB/dDe < 0)
+  Ar (32 curves with De > 30 % of experiment): d ln K(90 K)/dDe = 0.0208 per cm^-1 (1/kT = 0.0160) ; dB(296 K)/dDe = -5.34 cm^3/mol per meV
+  [ OK  ] Ar: ln K grows with the well with a slope between 0.5 and 1.5 times 1/kT (at 90 K)   1.30
+  [ OK  ] Ar: B(296 K) becomes more negative with the well (dB/dDe < 0)
+  Kr (32 curves with De > 30 % of experiment): d ln K(90 K)/dDe = 0.0182 per cm^-1 (1/kT = 0.0160) ; dB(296 K)/dDe = -6.15 cm^3/mol per meV
+  [ OK  ] Kr: ln K grows with the well with a slope between 0.5 and 1.5 times 1/kT (at 90 K)   1.14
+  [ OK  ] Kr: B(296 K) becomes more negative with the well (dB/dDe < 0)
+  (i) An error of 1 meV in the well (8 cm^-1) changes K(90 K) by a factor ~exp(8/62.6) = 1.14 and B(296 K) by dB/dDe: this is the scale of the uncertainty that the level of calculation transmits to the properties.
+  (793 s)
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 12 checks OK, 0 failures.   (798 s)
+------------------------------------------------------------------------------

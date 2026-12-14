@@ -1,0 +1,43 @@
+[00] check harness loaded (Maple Maple 18.00, X86 64 WINDOWS, Feb 10 2014, Build ID 922027).
+
+=====================================================================
+ 03 - ROVIBRATIONAL PARTITION FUNCTION: MULHOLLAND, (2J+1), TRUNCATION
+=====================================================================
+
+--- 1. Euler-Maclaurin for q_rot(x) = sum_{J>=0} (2J+1) exp(-x J(J+1)) ---
+  [ OK  ] integral: int_0^inf (2J+1) e^{-x J(J+1)} dJ = 1/x
+      Euler-Maclaurin: q_rot = 1/x+1/3+1/15*x+4/315*x^2+1/315*x^3+4/3465*x^4
+  [ OK  ] q_rot = 1/x + 1/3 + x/15 + 4 x^2/315 + x^3/315 + O(x^4) (Mulholland)
+  [ERRATUM CONFIRMED] the series of the CO spreadsheet (1/60 and -1/720) is NOT Mulholland's
+                      discrepancy = -1/252*x^2+23/5040*x^3
+      x = 0.01: direct sum = 100.334001273027474 ; Mulholland (4 terms + x^3) = 100.334001273015873 ; spreadsheet = 100.334001665277778
+      x = 0.10: direct sum = 10.340130280194153 ; Mulholland (4 terms + x^3) = 10.340130158730159 ; spreadsheet = 10.340165277777778
+      x = 0.50: direct sum = 2.370336904751403 ; Mulholland (4 terms + x^3) = 2.370238095238095 ; spreadsheet = 2.370659722222222
+      (sum - Mulholland)/(4 x^4/3465) = 1.0522 (x = 0.1) ; 1.0253 (x = 0.05) ; 1.0099 (x = 0.02)
+  [ OK  ] what remains of the sum after Mulholland is the next term, 4 x^4/3465: the ratio tends to 1 (to 2 percent at x = 0.02)
+  (i) For NH3-Ar at 100 K, x = c2 B/T = 1.4388*0.09/100 ~ 1.3e-3: the two series agree; that is not the problem.
+
+--- 2. The sum WITHOUT (2J+1), as printed in eq. 18 of the article ---
+      int_0^inf e^{-x J(J+1)} dJ = -1/2*Pi^(1/2)*exp(1/4*x)*(erf(1/2*x^(1/2))-1)/x^(1/2)
+  [ OK  ] without (2J+1): the leading term is (1/2) sqrt(pi/x) (and not 1/x)
+      NH3-Ar at 100 K (x = 1.304e-03): ratio (with 2J+1)/(without 2J+1) = 31.3, i.e. RT ln = 2.86 kJ/mol
+  [ OK  ] omitting the (2J+1) changes q by a factor > 20 for NH3-Ar at 100 K
+  (i) There is no way to tell from Figure 9 whether the student's code omitted the (2J+1); script 14 tests both hypotheses.
+
+--- 3. Truncated sum: sum_{J=0}^{Jm} (2J+1) e^{-x J(J+1)}  and the error of the limit Jm -> infinity ---
+  [ OK  ] int_0^{Jm+1} (2J+1) e^{-x J(J+1)} dJ = [1 - e^{-x (Jm+1)(Jm+2)}]/x
+  (i) The fraction of the infinite sum above the cutoff is exp(-x (Jm+1)(Jm+2)) = exp(-E_rot(Jm+1)/kT): it is only negligible
+  (i) when the rotational energy of the first J without a bound state (of the order of De) is large compared to kT.
+      NH3-Ar, T = 100 K: E_rot(Jm+1) between |E00| = 87.8 and De = 106.3 cm^-1 -> fraction above the cutoff: 0.22 to 0.28
+  [ OK  ] NH3-Ar at 100 K: more than 15 percent of the infinite sum over J comes from J without a bound state
+
+--- 4. Thermodynamics from ln q: U = <E>, Cv = var(E)/kT^2, S = k ln q + U/T ---
+  [ OK  ] -d ln q/d beta = <E>
+  [ OK  ] d^2 ln q/d beta^2 = <E^2> - <E>^2
+  [ OK  ] Cv = dU/dT = var(E)/(k T^2)
+  [ OK  ] S = k ln q + U/T satisfies dS/dT = Cv/T
+  (i) DVRKing (dvr.thermo and complexation.partition) uses exactly these moments, with no finite difference in T.
+
+---------------------------------------------------------------------
+SCRIPT SUMMARY: 12 checks OK, 0 failures.
+---------------------------------------------------------------------

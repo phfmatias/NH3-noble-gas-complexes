@@ -1,0 +1,4 @@
+# Versions used to check the scripts (Python 3.14.3). gfortran is also needed for p5_gubbels.py.
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9

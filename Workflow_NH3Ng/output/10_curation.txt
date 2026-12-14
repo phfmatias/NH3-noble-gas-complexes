@@ -1,0 +1,114 @@
+==============================================================================
+ 10 - INVENTORY AND CURATION OF THE STUDENT'S PECs (Trab_Gn_amonia)
+==============================================================================
+
+--- 1. Reading of all PEC files ---
+  PEC files read: 1364
+  [ OK  ] all files read have increasing R and finite energies
+
+--- 2. Identical content under different gases (swapped label) ---
+  swapped label: GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pv5z\sapt2+_s1_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s1_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\comparacoes\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cdisp\ajuste_ILJ\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cdisp\ajuste_ILJ_Medio\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cdisp\ajuste_simples\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cele\ajuste_ILJ\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cele\ajuste_simples\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cind\ajuste_ILJ\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio2\Cind\ajuste_simples\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\sitio2\C_disp\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pv5z\sapt2+_s2_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s2_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\comparacoes\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cdisp\ajuste_ILJ\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cdisp\ajuste_ILJ_medio\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cdisp\ajuste_simples\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cele\ajuste_ILJ\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cele\ajuste_simples\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cind\ajuste_ILJ\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: ajustes_Cind_Cdisp\amonia-Ne\comparacoes_Cdisp_Cind_Cele-SAPTS\Sitio3\Cind\ajuste_simples\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  swapped label: GN_amonia\calc5\Ne\Ne_sapt2+_aug-cc-pv5z\sapt2+_s3_aug-cc-pv5z.dat  (content = He from CEPs\sapt2+_s3_aug-cc-pv5z.dat)
+  [ OK  ] files with swapped gas label detected and excluded   20 file(s)
+  (i) Criterion: the owner of the content is the gas of the highest-priority source (CEPs > ajustes > calc5 ...).
+
+--- 3. Duplicate versions of the same curve: agreement at the common points ---
+  distinct (gas, method, basis, site) curves: 531
+  curves with conflicting versions (|dE| > 1e-04 meV at a common point): 0
+  (i) In a conflict, the highest-priority version prevails; the others are only recorded above.
+  [ OK  ] the article's best case He sapt2+/aug-cc-pv5z s1 comes from the CEPs folder   CEPs\sapt2+_s1_aug-cc-pv5z.dat
+  [ OK  ] the article's best case He sapt2+/aug-cc-pv5z s2 comes from the CEPs folder   CEPs\sapt2+_s2_aug-cc-pv5z.dat
+  [ OK  ] the article's best case He sapt2+/aug-cc-pv5z s3 comes from the CEPs folder   CEPs\sapt2+_s3_aug-cc-pv5z.dat
+  [ OK  ] the article's best case Ne sapt2+/aug-cc-pv5z s1 comes from the CEPs folder   CEPs\sapt2+_s1_aug-cc-pv5z_Ne.dat
+  [ OK  ] the article's best case Ne sapt2+/aug-cc-pv5z s2 comes from the CEPs folder   CEPs\sapt2+_s2_aug-cc-pv5z_Ne.dat
+  [ OK  ] the article's best case Ne sapt2+/aug-cc-pv5z s3 comes from the CEPs folder   CEPs\sapt2+_s3_aug-cc-pv5z_Ne.dat
+  [ OK  ] the article's best case Ar sapt0/aug-cc-pvqz s1 comes from the CEPs folder   CEPs\sapt0_s1_aug-cc-pvqz_Ar.dat
+  [ OK  ] the article's best case Ar sapt0/aug-cc-pvqz s2 comes from the CEPs folder   CEPs\sapt0_s2_aug-cc-pvqz_Ar.dat
+  [ OK  ] the article's best case Ar sapt0/aug-cc-pvqz s3 comes from the CEPs folder   CEPs\sapt0_s3_aug-cc-pvqz_Ar.dat
+  [ OK  ] the article's best case Kr sapt0/aug-cc-pvqz s1 comes from the CEPs folder   CEPs\sapt0_s1_aug-cc-pvqz_Kr.dat
+  [ OK  ] the article's best case Kr sapt0/aug-cc-pvqz s2 comes from the CEPs folder   CEPs\sapt0_s2_aug-cc-pvqz_Kr.dat
+  [ OK  ] the article's best case Kr sapt0/aug-cc-pvqz s3 comes from the CEPs folder   CEPs\sapt0_s3_aug-cc-pvqz_Kr.dat
+
+--- 4. Isotropic mean of the 3 sites, on a common grid (cubic spline per site) ---
+  means built: 177 (combinations with all 3 sites)
+  He sapt2+/aug-cc-pv5z: CEPs files with 34/34/34 points; equal grids (0 rows with R differing between sites); row-by-row mean x mean on the common grid: max|dE| = 0.0000 meV
+  [ OK  ] He: equal grids -> the two means coincide (< 1e-6 meV)   1.3e-14
+  Ne sapt2+/aug-cc-pv5z: CEPs files with 37/37/37 points; equal grids (0 rows with R differing between sites); row-by-row mean x mean on the common grid: max|dE| = 0.0000 meV
+  [ OK  ] Ne: equal grids -> the two means coincide (< 1e-6 meV)   2.4e-14
+  Ar sapt0/aug-cc-pvqz: CEPs files with 34/34/34 points; DIFFERENT grids (20 rows with R differing between sites); row-by-row mean x mean on the common grid: max|dE| = 0.0039 meV
+  [ OK  ] Ar: different grids -> the row-by-row mean mixes distinct R, but the effect is small (1e-4 < |dE| < 0.05 meV)   0.0039 meV
+  Kr sapt0/aug-cc-pvqz: CEPs files with 34/34/34 points; DIFFERENT grids (17 rows with R differing between sites); row-by-row mean x mean on the common grid: max|dE| = 0.0113 meV
+  [ OK  ] Kr: different grids -> the row-by-row mean mixes distinct R, but the effect is small (1e-4 < |dE| < 0.05 meV)   0.0113 meV
+
+--- 5. Physical sanity: order of the wells He < Ne < Ar < Kr at the same level of calculation ---
+  [ OK  ] De(He) < De(Ne) < De(Ar) < De(Kr) in all combinations with the 4 gases   0 violations
+  [CTRL ] control: the excluded file has a He well (1.857 meV), incompatible with the gas of the label (Ne)
+
+--- 6. Matrix: well depth De (meV) of the isotropic mean by gas, method and basis  ('-' = missing site) ---
+                    jundz        augdz        juntz        augtz        augqz        aug5z
+  He
+  sapt0            0.0806       1.1079       0.4952       1.4406       1.5668       1.6395
+  sapt2            0.0520       0.8534       0.4040       1.1698       1.2906       1.3640
+  sapt2+           0.0557       1.2128       0.4813       1.7324       1.9216       2.0032
+  sapt2+(3)        0.0566       1.1727       0.4591       1.6193       1.7803       1.8477
+  sapt2+3          0.0570       1.1803       0.4627       1.6365       1.8117       1.8829
+  mp2              0.0455       0.7710       0.3414       1.0043       1.1030            -
+  mp4              0.0599       1.1180       0.4316       1.4946       1.6296            -
+  ccsd             0.0589       1.0126       0.3949       1.3059       1.3935            -
+  ccsd(t)          0.0603       1.1704       0.4427       1.5793       1.7177            -
+  Ne
+  sapt0            0.4024       2.3864       2.9202       3.4504       3.8625            -
+  sapt2            0.3653       1.9639       2.5147       2.9706       3.3700            -
+  sapt2+           0.4784       2.6091       3.4363       4.2558       4.9852       5.3750
+  sapt2+(3)        0.4374       2.3670       3.0566       3.7736       4.3282            -
+  sapt2+3          0.4392       2.3877       3.0892       3.8387       4.4174            -
+  mp2              0.3100       1.7338       2.1505       2.5501       2.8835            -
+  mp4              0.4076       2.2258       2.8753       3.5565            -            -
+  ccsd             0.3718       1.8463       2.3033       2.8141       3.1545            -
+  ccsd(t)          0.4322       2.2716       2.9451       3.6474       4.1844            -
+  Ar
+  sapt0            2.2079       8.4760       9.5314      12.0624      13.2490            -
+  sapt2            2.1184       7.6846       8.9796      11.2505      12.6355            -
+  sapt2+           2.1520       8.2726       9.3823      12.6784      14.2124            -
+  sapt2+(3)        2.0251       7.6650       8.4867      11.2042      12.4373            -
+  sapt2+3          2.0426       7.8289       8.7038      11.6671      13.0330            -
+  mp2              1.8461       6.8038       7.7216       9.7674            -            -
+  mp4              1.8682       6.9620       7.8289      10.4076            -            -
+  ccsd             1.6360       5.5958       6.0394       7.7946            -            -
+  ccsd(t)          1.9091       6.9847       7.8333      10.3989            -            -
+  Kr
+  sapt0            3.3367      10.1230      11.7721      15.1504      16.7361            -
+  sapt2            3.3081       9.3219      11.1840      14.2920      16.1648            -
+  sapt2+           3.2174       9.8963      11.4007      15.8107      17.8230            -
+  sapt2+(3)        3.0064       9.1232      10.3714      13.9889      15.4961            -
+  sapt2+3          3.0502       9.3820      10.6559      14.6134      16.4010            -
+  mp2              2.8729       8.3161       9.7623      12.6248            -            -
+  mp4              2.7564       8.3546       9.5496      13.0675            -            -
+  ccsd             2.3865       6.6654       7.3118       9.6980            -            -
+  ccsd(t)          2.7873       8.3188       9.4257      12.8788            -            -
+  (i) De here is the lowest value of the mean on the grid (without interpolating the minimum); the fit comes in script 11.
+
+--- 7. Writing to data/ ---
+  [ OK  ] data/ written: one CSV per curve and per mean, plus the index   531 curves + 177 means
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 21 checks OK, 0 failures.   (2 s)
+------------------------------------------------------------------------------

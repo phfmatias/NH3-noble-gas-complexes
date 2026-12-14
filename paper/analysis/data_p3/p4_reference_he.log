@@ -1,0 +1,13 @@
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+He v00 c.m. (Gubbels): De 18.90 cm-1 (2.343 meV) at 3.631 A; nv 1, N 5, Jmax 4, E00 -6.058; dG90 4.565; T* 9.2; B(296.15) 20.53 (WK1 0.296); B0(iso) 8992.1 MHz, nu_s -, D0 6.06 (184 s)
+He N (Gubbels): De 18.66 cm-1 (2.314 meV) at 3.641 A; nv 1, N 5, Jmax 4, E00 -5.933; dG90 4.567; T* 9.2; B(296.15) 20.82 (WK1 0.297); B0(iso) 8926.7 MHz, nu_s -, D0 5.93 (27 s)
+He V0_3site (Gubbels): De 18.84 cm-1 (2.335 meV) at 3.762 A; nv 1, N 5, Jmax 4, E00 -5.730; dG90 4.567; T* 9.2; B(296.15) 25.38 (WK1 0.342); B0(iso) 8375.6 MHz, nu_s -, D0 5.73 (26 s)
+He mean3 (Gubbels): De 14.79 cm-1 (1.833 meV) at 3.830 A; nv 1, N 4, Jmax 3, E00 -4.170; dG90 4.903; T* 7.7; B(296.15) 25.56 (WK1 0.296); B0(iso) 7830.7 MHz, nu_s -, D0 4.17 (28 s)
+done

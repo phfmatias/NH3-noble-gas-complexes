@@ -1,0 +1,178 @@
+==============================================================================
+ 11 - FITS OF THE PECs (ILJ, RYD6, LJ) AND THE C6 OF THE COMPONENTS
+==============================================================================
+
+--- 1. Reproduction of the student's fits (same files, unweighted least squares) ---
+  He 5Z s1 ILJ                         eps = 1.85935731  Rm = 3.71706806  beta = 7.63557076  chi2 = 0.0014761294 (34 pts)
+  [ OK  ] He 5Z s1 ILJ: spreadsheet parameters reproduced (rel. < 2e-6) and chi2   max rel = 3.2e-09
+  He 5Z s2 ILJ                         eps = 1.62314027  Rm = 3.85646155  beta = 7.78517430  chi2 = 0.00032856913 (34 pts)
+  [ OK  ] He 5Z s2 ILJ: spreadsheet parameters reproduced (rel. < 2e-6) and chi2   max rel = 1.4e-09
+  He 5Z s3 ILJ                         eps = 2.57200423  Rm = 3.72957631  beta = 10.77484625  chi2 = 0.015445283 (34 pts)
+  [ OK  ] He 5Z s3 ILJ: spreadsheet parameters reproduced (rel. < 2e-6) and chi2   max rel = 1.3e-07
+  He 5Z mean ILJ                       eps = 2.00432582  Rm = 3.76352608  beta = 8.99453016  chi2 = 0.00035138983 (34 pts)
+  [ OK  ] He 5Z mean ILJ: spreadsheet parameters reproduced (rel. < 2e-6) and chi2   max rel = 2.2e-09
+  He QZ mean ILJ (top of spreadsheet)  eps = 1.92020601  Rm = 3.78005816  beta = 8.99177468  chi2 = 0.0002576143 (33 pts)
+  [ OK  ] He QZ mean ILJ (top of spreadsheet): spreadsheet parameters reproduced (rel. < 2e-6)   max rel = 1.4e-09
+  Ne 5Z mean ILJ                       eps = 5.35838196  Rm = 3.65753962  beta = 9.48695173  chi2 = 0.0085055639 (37 pts)
+  [ OK  ] Ne 5Z mean ILJ: spreadsheet parameters reproduced (rel. < 2e-6)   max rel = 1.2e-09
+  Ne QZ mean ILJ (top; LEVEL input)    eps = 4.97218097  Rm = 3.68378001  beta = 9.43057701  chi2 = 0.0036956369 (33 pts)
+  [ OK  ] Ne QZ mean ILJ (top; LEVEL input): spreadsheet parameters reproduced (rel. < 2e-6)   max rel = 1.5e-09
+  Ar mean ILJ (LEVEL input)            eps = 13.18107757  Rm = 3.86538685  beta = 8.56674467  chi2 = 0.17078977 (34 pts)
+  [ OK  ] Ar mean ILJ (LEVEL input): spreadsheet parameters reproduced (rel. < 2e-6) and chi2   max rel = 4.9e-09
+  Kr mean ILJ (LEVEL input)            eps = 16.57325542  Rm = 3.97821890  beta = 8.20913850  chi2 = 0.75336101 (34 pts)
+  [ OK  ] Kr mean ILJ (LEVEL input): spreadsheet parameters reproduced (rel. < 2e-6)   max rel = 5.0e-08
+  He 5Z s1 Ryd6: De = 1.85799696 Re = 3.71298483 c = [ 1.784476e+00 -9.848160e-01  7.330351e-01 -2.100598e-01  3.781515e-02
+ -1.682149e-09]  chi2 = 1.21474e-05
+  [ OK  ] He 5Z s1 Ryd6: De, Re and c1..c5 of the spreadsheet reproduced (rel. < 1e-4; c6 ~ 0 is poorly determined)   c6 = -1.68e-09 (spreadsheet -7.2e-07)
+  (i) The 'He' row at the top of the spreadsheet (1.9202 meV) is SAPT2+/aug-cc-pVQZ, not the aV5Z the article uses for He.
+  (i) The 'Ne' row at the top (4.9722 meV; LEVEL input for Ne) is also aug-cc-pVQZ: the 3 Ne levels in the article are not from aV5Z.
+  (i) The LEVEL input for He used De = mean of the sites (2.0182 meV), Re of SITE 3 (3.72958 A) and the mean beta.
+  [ OK  ] LEVEL input (He): De = mean of the per-site De (1.8594; 1.6231; 2.5720)
+  [CTRL ] LEVEL input (He): the Re used (3.72958) is NOT the mean of the sites (3.76770) nor that of the fit of the mean   Re(site 3) = 3.72958; mean = 3.76770; fit of the mean = 3.76353
+
+--- 2. Fits of the curated isotropic means (best cases): ILJ, Ryd6, LJ ---
+  He sapt2+/aug-cc-pv5z (34 pts, 3.20-9.20 A)
+     spline: Rm = 3.7627 A, De = 2.01052 meV
+     ILJ : eps = 2.00432 meV, Rm = 3.76353 A, beta = 8.9946 ; rms = 3.21e-03 meV, max|res| = 1.07e-02
+     Ryd6: De = 2.01109 meV, Re = 3.76218 A, c1 = 1.8901 ; rms = 9.94e-04 meV, max|res| = 2.27e-03
+     LJ  : eps = 1.95458 meV, sigma = 3.35241 A (Rm = 3.7630) ; rms = 4.26e-02 meV, max|res| = 7.99e-02
+  [ OK  ] He: ILJ and Ryd6 fit the mean with rms < 1 % of the well; LJ worse than both   rms ILJ/Ryd6/LJ = 3.2e-03/9.9e-04/4.3e-02
+  [ OK  ] He: Ryd6 with c1 > 0 (the |c1| of eq. 14 is harmless)   c1 = 1.8901
+     tail beyond the data, V(R) in meV at R = 10, 12, 15 A:
+        spline(-C6/R^6-C8/R^8)   -7.253e-03  -2.371e-03  -6.091e-04
+        ILJ                      -6.790e-03  -2.170e-03  -5.451e-04
+        Ryd6                     -4.394e-03  -4.366e-04  -7.907e-06
+        LJ                       -1.108e-02  -3.715e-03  -9.742e-04
+  [ OK  ] He: Ryd6/spline drops by more than 10x from 10 to 15 A (exponential decay: Ryd6 has no C6 tail)   0.606 -> 0.0130
+  Ne sapt2+/aug-cc-pv5z (37 pts, 3.20-9.20 A)
+     spline: Rm = 3.6603 A, De = 5.37678 meV
+     ILJ : eps = 5.35837 meV, Rm = 3.65754 A, beta = 9.4869 ; rms = 1.52e-02 meV, max|res| = 3.50e-02
+     Ryd6: De = 5.37835 meV, Re = 3.66000 A, c1 = 1.9252 ; rms = 2.25e-03 meV, max|res| = 5.33e-03
+     LJ  : eps = 5.26098 meV, sigma = 3.26765 A (Rm = 3.6678) ; rms = 1.42e-01 meV, max|res| = 2.92e-01
+  [ OK  ] Ne: ILJ and Ryd6 fit the mean with rms < 1 % of the well; LJ worse than both   rms ILJ/Ryd6/LJ = 1.5e-02/2.3e-03/1.4e-01
+  [ OK  ] Ne: Ryd6 with c1 > 0 (the |c1| of eq. 14 is harmless)   c1 = 1.9252
+     tail beyond the data, V(R) in meV at R = 10, 12, 15 A:
+        spline(-C6/R^6-C8/R^8)   -1.514e-02  -4.942e-03  -1.268e-03
+        ILJ                      -1.513e-02  -4.850e-03  -1.222e-03
+        Ryd6                     -8.699e-03  -8.081e-04  -1.316e-05
+        LJ                       -2.559e-02  -8.576e-03  -2.249e-03
+  [ OK  ] Ne: Ryd6/spline drops by more than 10x from 10 to 15 A (exponential decay: Ryd6 has no C6 tail)   0.575 -> 0.0104
+  Ar sapt0/aug-cc-pvqz (59 pts, 3.20-9.10 A)
+     spline: Rm = 3.8618 A, De = 13.29716 meV
+     ILJ : eps = 13.14360 meV, Rm = 3.86332 A, beta = 8.6342 ; rms = 6.68e-02 meV, max|res| = 2.54e-01
+     Ryd6: De = 13.29877 meV, Re = 3.86154 A, c1 = 1.7805 ; rms = 3.86e-03 meV, max|res| = 9.84e-03
+     LJ  : eps = 12.64220 meV, sigma = 3.42909 A (Rm = 3.8490) ; rms = 3.41e-01 meV, max|res| = 1.15e+00
+  [ OK  ] Ar: ILJ and Ryd6 fit the mean with rms < 1 % of the well; LJ worse than both   rms ILJ/Ryd6/LJ = 6.7e-02/3.9e-03/3.4e-01
+  [ OK  ] Ar: Ryd6 with c1 > 0 (the |c1| of eq. 14 is harmless)   c1 = 1.7805
+     tail beyond the data, V(R) in meV at R = 10, 12, 15 A:
+        spline(-C6/R^6-C8/R^8)   -5.450e-02  -1.778e-02  -4.560e-03
+        ILJ                      -5.261e-02  -1.676e-02  -4.202e-03
+        Ryd6                     -3.870e-02  -4.804e-03  -1.234e-04
+        LJ                       -8.208e-02  -2.752e-02  -7.217e-03
+  [ OK  ] Ar: Ryd6/spline drops by more than 10x from 10 to 15 A (exponential decay: Ryd6 has no C6 tail)   0.710 -> 0.0271
+  Kr sapt0/aug-cc-pvqz (59 pts, 3.20-9.10 A)
+     spline: Rm = 3.9701 A, De = 16.77126 meV
+     ILJ : eps = 16.50619 meV, Rm = 3.97632 A, beta = 8.2673 ; rms = 1.34e-01 meV, max|res| = 4.93e-01
+     Ryd6: De = 16.77254 meV, Re = 3.97005 A, c1 = 1.7223 ; rms = 3.67e-03 meV, max|res| = 1.03e-02
+     LJ  : eps = 15.44009 meV, sigma = 3.51392 A (Rm = 3.9442) ; rms = 7.45e-01 meV, max|res| = 3.04e+00
+  [ OK  ] Kr: ILJ and Ryd6 fit the mean with rms < 1 % of the well; LJ worse than both   rms ILJ/Ryd6/LJ = 1.3e-01/3.7e-03/7.4e-01
+  [ OK  ] Kr: Ryd6 with c1 > 0 (the |c1| of eq. 14 is harmless)   c1 = 1.7223
+     tail beyond the data, V(R) in meV at R = 10, 12, 15 A:
+        spline(-C6/R^6-C8/R^8)   -8.049e-02  -2.621e-02  -6.709e-03
+        ILJ                      -7.944e-02  -2.524e-02  -6.308e-03
+        Ryd6                     -6.158e-02  -8.563e-03  -2.641e-04
+        LJ                       -1.160e-01  -3.891e-02  -1.021e-02
+  [ OK  ] Kr: Ryd6/spline drops by more than 10x from 10 to 15 A (exponential decay: Ryd6 has no C6 tail)   0.765 -> 0.0394
+
+--- 3. 'Mean of per-site parameters' x 'fit of the mean curve' x Table 2 of the article ---
+        ILJ of mean (Rm, De)       mean of ILJ/site         mean grid min.          Table 2         Pirani
+  He      3.7635     2.0043       3.7677     2.0182       3.7667     2.0234     3.77    2.02     3.70   2.45
+  [ OK  ] He: Table 2 of the article is the mean of the GRID minima of the 3 sites (Rm to 0.01 A, De to 0.4 %)   grid: 3.767 A, 2.023 meV
+  Ne      3.6575     5.3584       3.6376     5.4349       3.6333     5.4584     3.63    5.44     3.67   5.55
+  [ OK  ] Ne: Table 2 of the article is the mean of the GRID minima of the 3 sites (Rm to 0.01 A, De to 0.4 %)   grid: 3.633 A, 5.458 meV
+  Ar      3.8633    13.1436       3.8389    13.5190       3.8333    13.5806     3.83   13.58     3.83  13.60
+  [ OK  ] Ar: Table 2 of the article is the mean of the GRID minima of the 3 sites (Rm to 0.01 A, De to 0.4 %)   grid: 3.833 A, 13.581 meV
+  Kr      3.9763    16.5062       3.9461    17.1447       3.9667    17.3186     3.97   17.32     3.94  17.70
+  [ OK  ] Kr: Table 2 of the article is the mean of the GRID minima of the 3 sites (Rm to 0.01 A, De to 0.4 %)   grid: 3.967 A, 17.319 meV
+  (i) Three definitions of the mean well differ by up to 0.030 A and 4.9 % in De; the one for the potential used in the levels and in
+  (i) B(T) must be that of the fit of the mean curve (the isotropic potential), not the mean of the parameters.
+
+--- 3b. Isotropic V0 by Legendre projection (P0, P1, P2) of the 3 sites, NH3 as a symmetric top ---
+  cos(th): site 1 = -1.0000 (lone pair), site 2 = 1.0000 (H side), site 3 = 0.3769 (N-H bond, th = 67.9 degrees)
+  weight of P2 in the mean of the 3 sites = 0.5710 (spherical: 0); weight of P1 = 0.1256
+  [ OK  ] the [P0 P1 P2] matrix at the 3 sites is invertible (the projection exists)   det = -2.574
+  He: V0 (Legendre): Rm = 3.7265 A, De = 2.4490 meV (ILJ: eps = 2.4259, Rm = 3.7242, beta = 10.343) | mean 3 sites: 3.7627 A, 2.0105 meV | Pirani 3.70 A, 2.45 meV
+  Ne: V0 (Legendre): Rm = 3.6976 A, De = 5.7306 meV (ILJ: eps = 5.6730, Rm = 3.6938, beta = 10.781) | mean 3 sites: 3.6603 A, 5.3768 meV | Pirani 3.67 A, 5.55 meV
+  Ar: V0 (Legendre): Rm = 3.9159 A, De = 13.6725 meV (ILJ: eps = 13.3485, Rm = 3.9218, beta = 9.463) | mean 3 sites: 3.8618 A, 13.2972 meV | Pirani 3.83 A, 13.60 meV
+  Kr: V0 (Legendre): Rm = 4.0345 A, De = 16.8906 meV (ILJ: eps = 16.4324, Rm = 4.0487, beta = 8.945) | mean 3 sites: 3.9701 A, 16.7713 meV | Pirani 3.94 A, 17.70 meV
+  (i) V0 assumes V(R,th) = V0 + V1 P1 + V2 P2 and no dependence on phi: with 3 sites the projection is exact only in this model.
+  (i) It serves as an uncertainty range for the isotropic potential, not as a better potential.
+
+--- 4. C6 from the tails of the SAPT components (R >= 6 A): -C6/R^6 - C8/R^8 at each site ---
+  He: C6,disp = 6069.7 meV A^6 (10.16 a.u.; fit R>=7: 10.35 a.u.)  C6,ind = 453.5 meV A^6 (0.759 a.u.)
+      C6 = C6,disp + C6,ind = 10.92 a.u. = 6.523 eV A^6 ; alpha(Ng) mu(NH3)^2 = 0.464 a.u. ; E_elst/E_disp at the last point (9.2 A) = 4.8e-04, -0.0e+00, 1.9e-04
+  [ OK  ] He: C6,disp stable with the tail window (R >= 6 x R >= 7 A, < 5 %)   1.8 %
+      C6,ind per site (a.u.), tail -C6/R^6 - C8/R^8: 1.399, 0.581, 0.297 ; predicted alpha mu^2 (1+3cos^2)/2: 0.927, 0.927, 0.331
+  [ OK  ] He: mean of sites 1 and 2 (opposite sides of the C3 axis) = 2 alpha mu^2 to 15 %   0.990 x 0.927
+      E_ind(s1) - E_ind(s2) ~ R^-6.94 ; E_ind(s1) + E_ind(s2) ~ R^-6.11  (17 points, 6.0-9.2 A)
+  [ OK  ] He: the difference between the two sides of the axis falls one power faster than the sum (odd term R^-7)   exponents -6.94 and -6.11
+  [CTRL ] He: the mean of the 3 sites is NOT the spherical mean: C6,ind(3 sites) / alpha mu^2 = 1.64 (spherical: 1; weights: 1.571)
+  [ OK  ] He: E_elst/E_disp -> 0 in the tail (|ratio| < 1 % at R ~ 9 A): there is no 'C_elst' in R^-6
+  [ OK  ] He: SAPT C6 (a.u.) x Olney (a.u.): agreement to 12 %   10.92 x 11.06
+  [ OK  ] He: Pirani (eps Rm^6, eV A^6) converted to a.u. agrees with Olney to 10 %   10.53 x 11.06 a.u.
+  [CTRL ] He: the C_vdw of Table 3 of the article (12.64 eV A^6) is NOT the asymptotic C6 (6.52 eV A^6)
+  Ne: C6,disp = 12546.5 meV A^6 (21.00 a.u.; fit R>=7: 21.50 a.u.)  C6,ind = 848.8 meV A^6 (1.421 a.u.)
+      C6 = C6,disp + C6,ind = 22.42 a.u. = 13.395 eV A^6 ; alpha(Ng) mu(NH3)^2 = 0.894 a.u. ; E_elst/E_disp at the last point (9.2 A) = 4.0e-03, -3.0e-04, -1.1e-03
+  [ OK  ] Ne: C6,disp stable with the tail window (R >= 6 x R >= 7 A, < 5 %)   2.3 %
+      C6,ind per site (a.u.), tail -C6/R^6 - C8/R^8: 2.516, 1.097, 0.649 ; predicted alpha mu^2 (1+3cos^2)/2: 1.787, 1.787, 0.637
+  [ OK  ] Ne: mean of sites 1 and 2 (opposite sides of the C3 axis) = 2 alpha mu^2 to 15 %   1.806 x 1.787
+      E_ind(s1) - E_ind(s2) ~ R^-7.12 ; E_ind(s1) + E_ind(s2) ~ R^-6.19  (17 points, 6.0-9.2 A)
+  [ OK  ] Ne: the difference between the two sides of the axis falls one power faster than the sum (odd term R^-7)   exponents -7.12 and -6.19
+  [CTRL ] Ne: the mean of the 3 sites is NOT the spherical mean: C6,ind(3 sites) / alpha mu^2 = 1.59 (spherical: 1; weights: 1.571)
+  [ OK  ] Ne: E_elst/E_disp -> 0 in the tail (|ratio| < 1 % at R ~ 9 A): there is no 'C_elst' in R^-6
+  [ OK  ] Ne: SAPT C6 (a.u.) x Olney (a.u.): agreement to 12 %   22.42 x 22.28
+  [ OK  ] Ne: Pirani (eps Rm^6, eV A^6) converted to a.u. agrees with Olney to 10 %   22.76 x 22.28 a.u.
+  [CTRL ] Ne: the C_vdw of Table 3 of the article (19.44 eV A^6) is NOT the asymptotic C6 (13.40 eV A^6)
+  Ar: C6,disp = 44482.3 meV A^6 (74.44 a.u.; fit R>=7: 76.25 a.u.)  C6,ind = 3828.6 meV A^6 (6.407 a.u.)
+      C6 = C6,disp + C6,ind = 80.85 a.u. = 48.311 eV A^6 ; alpha(Ng) mu(NH3)^2 = 3.714 a.u. ; E_elst/E_disp at the last point (9.2 A) = -4.8e-04, -5.6e-04, 1.3e-04
+  [ OK  ] Ar: C6,disp stable with the tail window (R >= 6 x R >= 7 A, < 5 %)   2.4 %
+      C6,ind per site (a.u.), tail -C6/R^6 - C8/R^8: 11.518, 5.378, 2.327 ; predicted alpha mu^2 (1+3cos^2)/2: 7.428, 7.428, 2.648
+  [ OK  ] Ar: mean of sites 1 and 2 (opposite sides of the C3 axis) = 2 alpha mu^2 to 15 %   8.448 x 7.428
+      E_ind(s1) - E_ind(s2) ~ R^-7.02 ; E_ind(s1) + E_ind(s2) ~ R^-6.16  (16 points, 6.0-9.0 A)
+  [ OK  ] Ar: the difference between the two sides of the axis falls one power faster than the sum (odd term R^-7)   exponents -7.02 and -6.16
+  [CTRL ] Ar: the mean of the 3 sites is NOT the spherical mean: C6,ind(3 sites) / alpha mu^2 = 1.73 (spherical: 1; weights: 1.571)
+  [ OK  ] Ar: E_elst/E_disp -> 0 in the tail (|ratio| < 1 % at R ~ 9 A): there is no 'C_elst' in R^-6
+  [ OK  ] Ar: SAPT C6 (a.u.) x Olney (a.u.): agreement to 12 %   80.85 x 75.76
+  [ OK  ] Ar: Pirani (eps Rm^6, eV A^6) converted to a.u. agrees with Olney to 10 %   71.80 x 75.76 a.u.
+  [CTRL ] Ar: the C_vdw of Table 3 of the article (102.96 eV A^6) is NOT the asymptotic C6 (48.31 eV A^6)
+  Kr: C6,disp = 63899.0 meV A^6 (106.94 a.u.; fit R>=7: 110.46 a.u.)  C6,ind = 5703.5 meV A^6 (9.545 a.u.)
+      C6 = C6,disp + C6,ind = 116.48 a.u. = 69.602 eV A^6 ; alpha(Ng) mu(NH3)^2 = 5.627 a.u. ; E_elst/E_disp at the last point (9.1 A) = -6.8e-04, 5.2e-04, 9.9e-04
+  [ OK  ] Kr: C6,disp stable with the tail window (R >= 6 x R >= 7 A, < 5 %)   3.2 %
+      C6,ind per site (a.u.), tail -C6/R^6 - C8/R^8: 17.313, 8.236, 3.087 ; predicted alpha mu^2 (1+3cos^2)/2: 11.254, 11.254, 4.012
+  [ OK  ] Kr: mean of sites 1 and 2 (opposite sides of the C3 axis) = 2 alpha mu^2 to 15 %   12.774 x 11.254
+      E_ind(s1) - E_ind(s2) ~ R^-7.06 ; E_ind(s1) + E_ind(s2) ~ R^-6.19  (16 points, 6.1-9.1 A)
+  [ OK  ] Kr: the difference between the two sides of the axis falls one power faster than the sum (odd term R^-7)   exponents -7.06 and -6.19
+  [CTRL ] Kr: the mean of the 3 sites is NOT the spherical mean: C6,ind(3 sites) / alpha mu^2 = 1.70 (spherical: 1; weights: 1.571)
+  [ OK  ] Kr: E_elst/E_disp -> 0 in the tail (|ratio| < 1 % at R ~ 9 A): there is no 'C_elst' in R^-6
+  [CTRL ] Kr: the C_vdw of Table 3 of the article (137.00 eV A^6) is NOT the asymptotic C6 (69.60 eV A^6)
+  C6 table in a.u. (Eh a0^6): gas | C6,disp SAPT | alpha mu^2 | Olney | Pirani eps Rm^6 | C_vdw of the article | C6,disp/Olney
+    He |    10.16 |  0.464 |  11.06 |    10.53 |    21.15 | 0.918
+    Ne |    21.00 |  0.894 |  22.28 |    22.76 |    32.53 | 0.942
+    Ar |    74.44 |  3.714 |  75.76 |    71.80 |   172.31 | 0.983
+    Kr |   106.94 |  5.627 |    --- |   110.79 |   229.28 | ---
+  (i) Site 3 (cos th = 0.377) also carries the odd term; only the mean of opposite sides cancels it.
+  (i) Table 3 of the article compares C_vdw (eV A^6, fit of the attractive ILJ form in 3.2-9 A, adding C_elst) with Olney (a.u.):
+  (i) mixed units and a short-range 'effective' C6. In consistent units Pirani ~ Olney ~ SAPT.
+
+--- 4b. The Ne site 2 row of the spreadsheet (C_disp, C_ind, C_elst) is that of He site 2 ---
+  [ OK  ] spreadsheet: C_disp, C_ind, C_elst of Ne site 2 = those of He site 2 (to 1e-5 relative)
+  [ OK  ] spreadsheet, c/r^6 fit: C_ind and C_elst of Ne site 2 = those of He site 2
+  (i) Origin: the files 'amonia-Ne/.../Sitio2/...' with content identical to He (script 10, section 2). The C_vdw(Ne) = 19.44 of
+  (i) Table 3 was computed with He site 2 in place of Ne.
+
+--- 5. Writing data/fits.json ---
+  [ OK  ] data/fits.json written
+
+------------------------------------------------------------------------------
+SCRIPT SUMMARY: 62 checks OK, 0 failures.   (1 s)
+------------------------------------------------------------------------------

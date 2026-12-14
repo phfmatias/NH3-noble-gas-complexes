@@ -1,0 +1,46 @@
+He (0 s)
+DVRKing\DVRKing\virial.py:102: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val = sum(quad(g, a, b, epsabs=0, epsrel=1e-11, limit=400)[0]
+DVRKing\DVRKing\virial.py:69: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  v, _ = quad(f, a, b, epsabs=1e-12, epsrel=1e-12, limit=400)
+  check He v00 Bcl 238.15                            19.279 vs     19.279  ok
+  check He v00 WK1 238.15                             0.400 vs      0.400  ok
+  check He v00 Bcl 296.15                            20.527 vs     20.527  ok
+  check He v00 WK1 296.15                             0.296 vs      0.296  ok
+  check He V0 of the CCSD(T) sites Bcl 296.15        25.381 vs     25.381  ok
+  check He V0 sapt2+3/aug-cc-pv5z Bcl 296.15         24.098 vs     24.098  ok
+  check He full surface + B_an(1) 238.15             18.952 vs     18.952  ok
+  check He full surface + B_an(1) 296.15             20.175 vs     20.175  ok
+Ne (506 s)
+  check Ne v00 Bcl 238.15                             7.172 vs      7.172  ok
+  check Ne v00 WK1 238.15                             0.212 vs      0.212  ok
+  check Ne v00 Bcl 296.15                            11.845 vs     11.845  ok
+  check Ne v00 WK1 296.15                             0.152 vs      0.152  ok
+  check Ne V0 of the CCSD(T) sites Bcl 296.15        17.513 vs     17.513  ok
+  check Ne V0 sapt2+3/aug-cc-pvqz Bcl 296.15         17.458 vs     17.458  ok
+Ar (859 s)
+  check Ar v00 Bcl 238.15                           -45.337 vs    -45.337  ok
+  check Ar v00 WK1 238.15                             0.344 vs      0.344  ok
+  check Ar v00 Bcl 296.15                           -26.007 vs    -26.007  ok
+  check Ar v00 WK1 296.15                             0.223 vs      0.223  ok
+  check Ar V0 of the CCSD(T) sites Bcl 296.15       -19.572 vs    -19.572  ok
+  check Ar V0 sapt2+3/aug-cc-pvqz Bcl 296.15        -22.701 vs    -22.701  ok
+  check Ar full surface + B_an(1) 238.15            -47.121 vs    -47.121  ok
+  check Ar full surface + B_an(1) 296.15            -27.443 vs    -27.443  ok
+Kr (1099 s)
+  check Kr v00 Bcl 238.15                           -75.364 vs    -75.364  ok
+  check Kr v00 WK1 238.15                             0.373 vs      0.373  ok
+  check Kr v00 Bcl 296.15                           -47.262 vs    -47.262  ok
+  check Kr v00 WK1 296.15                             0.234 vs      0.234  ok
+  check Kr V0 of the CCSD(T) sites Bcl 296.15       -40.139 vs    -40.139  ok
+  check Kr V0 sapt2+3/aug-cc-pvqz Bcl 296.15        -45.964 vs    -45.964  ok
+all checks passed
+He Elias1986: 238.00: exp 15.6+-5.0, full 18.95 (diff -3.3); 253.00: exp 17.2+-5.0, full 19.35 (diff -2.1); 273.00: exp 20.1+-4.0, full 19.78 (diff 0.3); 296.20: exp 20.8+-4.0, full 20.18 (diff 0.6)
+He Glowka1992: 298.15: exp 9.2+-2.0, full 20.20 (diff -11.0); 323.15: exp 11.6+-2.0, full 20.52 (diff -8.9); 348.15: exp 13.6+-1.5, full 20.76 (diff -7.2); 373.15: exp 15.1+-1.0, full 20.94 (diff -5.8); 398.15: exp 16.9+-0.5, full 21.07 (diff -4.2); 423.15: exp 17.2+-0.5, full 21.17 (diff -4.0)
+Ar Schramm1991: 238.15: exp -73.0+-15.0, full -47.12 (diff -25.9); 253.15: exp -62.0+-10.0, full -40.98 (diff -21.0); 273.15: exp -52.0+-9.0, full -34.04 (diff -18.0); 296.15: exp -43.0+-6.0, full -27.44 (diff -15.6)
+Ar Glowka1992: 298.15: exp -39.3+-3.0, full -26.93 (diff -12.4); 323.15: exp -29.0+-3.0, full -21.10 (diff -7.9); 348.15: exp -22.5+-2.0, full -16.26 (diff -6.2); 373.15: exp -17.2+-1.5, full -12.17 (diff -5.0); 398.15: exp -13.4+-0.5, full -8.68 (diff -4.7); 423.15: exp -10.3+-0.5, full -5.67 (diff -4.6)
+done (1318 s)
